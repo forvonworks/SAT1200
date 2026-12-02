@@ -1,0 +1,195 @@
+\documentclass[a4paper]{article}
+\usepackage[a4paper,margin=0mm]{geometry}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\usepackage{tikz}
+\usetikzlibrary{fit,calc,positioning,arrows.meta}
+\usepackage[table]{xcolor}
+\usepackage[absolute]{textpos}
+\usepackage{array}
+
+\setmainfont{Libertinus Serif}
+\setsansfont{Libertinus Sans}
+\setmathfont{Libertinus Math}
+
+\definecolor{accent}{HTML}{602785}
+\definecolor{badge}{HTML}{B8A0C8}
+\definecolor{ink}{HTML}{2A2E30}
+
+\setlength{\TPHorizModule}{1mm}
+\setlength{\TPVertModule}{1mm}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\newcommand{\topicheader}[2]{%
+\begin{textblock*}{194mm}(16mm,10mm)
+\begin{tikzpicture}
+\node[fill=accent,text=white,font=\sffamily\bfseries\fontsize{13}{13}\selectfont,
+      minimum width=9mm,minimum height=9mm,inner sep=0pt] at (4.5mm,-4.5mm) {#1};
+\node[font=\sffamily\bfseries\fontsize{15}{16}\selectfont,text=ink,anchor=west] at (12mm,-4.5mm) {#2};
+\end{tikzpicture}
+\end{textblock*}
+\begin{textblock*}{194mm}(16mm,22.5mm)
+\begin{tikzpicture}
+\fill[accent] (0,0) rectangle (194mm,0.5mm);
+\end{tikzpicture}
+\end{textblock*}
+}
+
+\newcommand{\pagekicker}[1]{%
+\begin{textblock*}{100mm}(16mm,25.5mm)
+\begin{tikzpicture}
+\node[fill=ink,text=white,font=\sffamily\bfseries\fontsize{8}{8}\selectfont,
+      inner sep=2.2pt,rounded corners=1pt] {\MakeUppercase{#1}};
+\end{tikzpicture}
+\end{textblock*}
+}
+
+\newcommand{\videobanner}[1]{%
+\begin{textblock*}{178mm}(16mm,25.5mm)
+\begin{tikzpicture}
+\fill[accent] (0,0) rectangle (178mm,-10mm);
+\draw[white,line width=0.6pt] (3mm,-1.7mm) rectangle (11.5mm,-8.3mm);
+\node[white,font=\sffamily\fontsize{4}{4.4}\selectfont,align=center] at (7.25mm,-5mm) {QR\\CODE};
+\node[white,font=\sffamily\bfseries\fontsize{9.5}{11}\selectfont,anchor=west] at (16mm,-5.6mm) {WATCH THE VIDEO BEFORE YOU SOLVE};
+\node[white,font=\sffamily\fontsize{7.5}{8}\selectfont,anchor=east] at (174mm,-5.6mm) {YouTube ~\textbullet~ #1};
+\end{tikzpicture}
+\end{textblock*}
+}
+
+\newcommand{\pagefooter}[1]{%
+\begin{textblock*}{194mm}(8mm,286.41mm)
+  \begin{tikzpicture}
+    \fill[accent] (0,0) rectangle (194mm,0.6mm);
+  \end{tikzpicture}
+\end{textblock*}
+\begin{textblock*}{63.59mm}(8mm,288.27mm)
+  {\sffamily\bfseries\color{accent}\fontsize{13}{16}\selectfont SAT 1200+}
+\end{textblock*}
+\begin{textblock*}{10mm}(188mm,288.27mm)
+  \centering{\sffamily\color{accent}\fontsize{14}{16}\selectfont #1}
+\end{textblock*}
+}
+
+\newcommand{\cardbg}[4]{%
+\begin{textblock*}{#3mm}(#1mm,#2mm)
+\begin{tikzpicture}
+\fill[badge!22,rounded corners=3mm] (0,0) rectangle (#3mm,-#4mm);
+\end{tikzpicture}
+\end{textblock*}%
+}
+
+\newcommand{\pill}[3]{%
+\begin{textblock*}{160mm}(#1mm,#2mm)
+\begin{tikzpicture}
+\node[fill=accent,text=white,anchor=north west,font=\sffamily\bfseries\fontsize{10}{10}\selectfont,
+      rounded corners=8pt,inner xsep=5mm,inner ysep=1.8mm] at (0,0) {RULE ~\textperiodcentered~ #3};
+\end{tikzpicture}
+\end{textblock*}%
+}
+
+\arrayrulecolor{accent}
+\setlength{\arrayrulewidth}{0.7pt}
+\renewcommand{\arraystretch}{1.5}
+
+
+\newcommand{\sysgraph}[5]{%
+% #1 caption top, #2 line expression in x, #3 caption bottom, #4 dot list (tikz), #5 extra
+\begin{tikzpicture}[x=4.5mm,y=4.5mm]
+\node[font=\sffamily\bfseries\fontsize{9}{9}\selectfont,anchor=south west] at (-2.8,6.9) {#1};
+\begin{scope}
+\clip (-2.8,-1.9) rectangle (3.3,6.7);
+\draw[ink!35,->] (-2.8,0) -- (3.3,0);
+\draw[ink!35,->] (0,-1.9) -- (0,6.7);
+\draw[accent!70,domain=-2.6:2.6,smooth,variable=\t,line width=1.1pt] plot ({\t},{\t*\t});
+\draw[accent,domain=-3:3.4,variable=\t,line width=1.1pt] plot ({\t},{#2});
+\end{scope}
+#4
+\node[font=\sffamily\fontsize{9}{9}\selectfont,anchor=north west] at (-2.8,-2.1) {#3};
+\end{tikzpicture}}
+
+\begin{document}
+\topicheader{12}{Nonlinear Systems}
+\videobanner{Lesson 12}
+\pagefooter{164}
+\mbox{}%
+
+% ---- Line meets parabola (y=40 h=45, end 85) ----
+\cardbg{16}{40}{178}{45}
+\pill{26}{43}{Line + parabola (chiziqli-kvadrat)}
+
+\begin{textblock*}{158mm}(26mm,53.0mm)
+{\fontsize{15}{18}\selectfont $mx+n=ax^2+bx+c\ \Rightarrow$ solve for $x$, then $y=mx+n$}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,61.5mm)
+{\fontsize{13}{16}\selectfont $y=x+1,\ y=x^2-1\ \Rightarrow\ x^2-x-2=0\ \Rightarrow\ x=2$ or $-1$}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,69.5mm)
+{\fontsize{13}{16}\selectfont\color{accent} $(2,3)$ and $(-1,0)$}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,76.0mm)
+{\fontsize{10}{13}\selectfont\color{black!55}\itshape Every $x$ needs its own $y$ -- answer in pairs $(x,y)$.}
+\end{textblock*}
+
+% ---- Number of intersections (y=91 h=96, end 187) ----
+\cardbg{16}{91}{178}{96}
+\pill{26}{94}{Number of solutions (diskriminant)}
+
+\begin{textblock*}{158mm}(26mm,104.0mm)
+{\fontsize{15}{18}\selectfont $D=b^2-4ac$ of the combined quadratic}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,112.0mm)
+{\fontsize{13}{16}\selectfont $D>0$: two points \quad $D=0$: one point (tangent) \quad $D<0$: none}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,120.5mm)
+{\fontsize{13}{16}\selectfont $y=4x-4,\ y=x^2\ \Rightarrow\ x^2-4x+4=0,\ D=0\ \Rightarrow$ tangent at $(2,4)$}
+\end{textblock*}
+
+\begin{textblock*}{50mm}(26mm,131mm)
+\sysgraph{$y=x+2$}{\t+2}{$D=9>0$}{%
+\filldraw[ink] (-1,1) circle (0.5mm);
+\filldraw[ink] (2,4) circle (0.5mm);
+\node[font=\sffamily\scriptsize,anchor=east,inner sep=1.5pt] at (-1.1,1) {$(-1,1)$};
+\node[font=\sffamily\scriptsize,anchor=west,inner sep=1.5pt] at (2.1,4.0) {$(2,4)$};}{}
+\end{textblock*}
+
+\begin{textblock*}{50mm}(82mm,131mm)
+\sysgraph{$y=4x-4$}{4*\t-4}{$D=0$ (tangent)}{%
+\filldraw[ink] (2,4) circle (0.5mm);
+\node[font=\sffamily\scriptsize,anchor=west,inner sep=1.5pt] at (2.1,3.4) {$(2,4)$};}{}
+\end{textblock*}
+
+\begin{textblock*}{50mm}(138mm,131mm)
+\sysgraph{$y=x-1$}{\t-1}{$D=-3<0$}{}{}
+\end{textblock*}
+
+% ---- Two parabolas (y=193 h=34, end 227) ----
+\cardbg{16}{193}{178}{34}
+\pill{26}{196}{Two parabolas (kvadrat-kvadrat)}
+
+\begin{textblock*}{158mm}(26mm,206.0mm)
+{\fontsize{15}{18}\selectfont same $x^2$ coefficient $\Rightarrow$ subtract: $x^2$ cancels}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,214.5mm)
+{\fontsize{13}{16}\selectfont $y=x^2+3x+2,\ y=x^2-x+10\ \Rightarrow\ 4x=8\ \Rightarrow\ (2,12)$}
+\end{textblock*}
+
+% ---- Sum/product (y=233 h=40, end 273) ----
+\cardbg{16}{233}{178}{40}
+\pill{26}{236}{Sum / product of the $x$-values}
+
+\begin{textblock*}{158mm}(26mm,246.0mm)
+{\fontsize{15}{18}\selectfont $x_1+x_2=-\dfrac{b}{a}$\qquad $x_1x_2=\dfrac{c}{a}$\quad (combined quadratic)}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,259.5mm)
+{\fontsize{13}{16}\selectfont $x^2-x-2=0$: \ $x_1+x_2=1$, \ $x_1x_2=-2$}
+\end{textblock*}
+
+\end{document}

@@ -1,0 +1,214 @@
+\documentclass[a4paper]{article}
+\usepackage[a4paper,margin=0mm]{geometry}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\usepackage{tikz}
+\usetikzlibrary{fit,calc,positioning,arrows.meta}
+\usepackage[table]{xcolor}
+\usepackage[absolute]{textpos}
+\usepackage{array}
+
+\setmainfont{Libertinus Serif}
+\setsansfont{Libertinus Sans}
+\setmathfont{Libertinus Math}
+
+\definecolor{accent}{HTML}{602785}
+\definecolor{badge}{HTML}{B8A0C8}
+\definecolor{ink}{HTML}{2A2E30}
+
+\setlength{\TPHorizModule}{1mm}
+\setlength{\TPVertModule}{1mm}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\newcommand{\topicheader}[2]{%
+\begin{textblock*}{194mm}(16mm,10mm)
+\begin{tikzpicture}
+\node[fill=accent,text=white,font=\sffamily\bfseries\fontsize{13}{13}\selectfont,
+      minimum width=9mm,minimum height=9mm,inner sep=0pt] at (4.5mm,-4.5mm) {#1};
+\node[font=\sffamily\bfseries\fontsize{15}{16}\selectfont,text=ink,anchor=west] at (12mm,-4.5mm) {#2};
+\end{tikzpicture}
+\end{textblock*}
+\begin{textblock*}{194mm}(16mm,22.5mm)
+\begin{tikzpicture}
+\fill[accent] (0,0) rectangle (194mm,0.5mm);
+\end{tikzpicture}
+\end{textblock*}
+}
+
+\newcommand{\pagekicker}[1]{%
+\begin{textblock*}{100mm}(16mm,25.5mm)
+\begin{tikzpicture}
+\node[fill=ink,text=white,font=\sffamily\bfseries\fontsize{8}{8}\selectfont,
+      inner sep=2.2pt,rounded corners=1pt] {\MakeUppercase{#1}};
+\end{tikzpicture}
+\end{textblock*}
+}
+
+\newcommand{\videobanner}[1]{%
+\begin{textblock*}{178mm}(16mm,25.5mm)
+\begin{tikzpicture}
+\fill[accent] (0,0) rectangle (178mm,-10mm);
+\draw[white,line width=0.6pt] (3mm,-1.7mm) rectangle (11.5mm,-8.3mm);
+\node[white,font=\sffamily\fontsize{4}{4.4}\selectfont,align=center] at (7.25mm,-5mm) {QR\\CODE};
+\node[white,font=\sffamily\bfseries\fontsize{9.5}{11}\selectfont,anchor=west] at (16mm,-5.6mm) {WATCH THE VIDEO BEFORE YOU SOLVE};
+\node[white,font=\sffamily\fontsize{7.5}{8}\selectfont,anchor=east] at (174mm,-5.6mm) {YouTube ~\textbullet~ #1};
+\end{tikzpicture}
+\end{textblock*}
+}
+
+\newcommand{\pagefooter}[1]{%
+\begin{textblock*}{194mm}(8mm,286.41mm)
+  \begin{tikzpicture}
+    \fill[accent] (0,0) rectangle (194mm,0.6mm);
+  \end{tikzpicture}
+\end{textblock*}
+\begin{textblock*}{63.59mm}(8mm,288.27mm)
+  {\sffamily\bfseries\color{accent}\fontsize{13}{16}\selectfont SAT 1200+}
+\end{textblock*}
+\begin{textblock*}{10mm}(188mm,288.27mm)
+  \centering{\sffamily\color{accent}\fontsize{14}{16}\selectfont #1}
+\end{textblock*}
+}
+
+\newcommand{\cardbg}[4]{%
+\begin{textblock*}{#3mm}(#1mm,#2mm)
+\begin{tikzpicture}
+\fill[badge!22,rounded corners=3mm] (0,0) rectangle (#3mm,-#4mm);
+\end{tikzpicture}
+\end{textblock*}%
+}
+
+\newcommand{\pill}[3]{%
+\begin{textblock*}{160mm}(#1mm,#2mm)
+\begin{tikzpicture}
+\node[fill=accent,text=white,anchor=north west,font=\sffamily\bfseries\fontsize{10}{10}\selectfont,
+      rounded corners=8pt,inner xsep=5mm,inner ysep=1.8mm] at (0,0) {RULE ~\textperiodcentered~ #3};
+\end{tikzpicture}
+\end{textblock*}%
+}
+
+\arrayrulecolor{accent}
+\setlength{\arrayrulewidth}{0.7pt}
+\renewcommand{\arraystretch}{1.5}
+
+\begin{document}
+% ======================================================================
+% PAGE 1
+% ======================================================================
+\topicheader{21}{Circles}
+\videobanner{Lesson 21}
+\pagefooter{294}
+\mbox{}%
+
+% ---- CARD 1: Circle basics (y=40 h=30, end 70) ----
+\cardbg{16}{40}{178}{30}
+\pill{26}{43}{Circle basics}
+
+\begin{textblock*}{158mm}(26mm,55mm)
+{\fontsize{15}{18}\selectfont $C=2\pi r$\qquad $A=\pi r^2$\qquad $d=2r$}
+\end{textblock*}
+
+% ---- CARD 2: Arc length (y=78 h=52, end 130) ----
+\cardbg{16}{78}{178}{52}
+\pill{26}{81}{Arc length (yoy uzunligi)}
+
+\begin{textblock*}{158mm}(26mm,92mm)
+{\fontsize{15}{18}\selectfont $\text{arc length}=\dfrac{\text{central angle}}{360^\circ}\times2\pi r$}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,108mm)
+{\fontsize{13}{16}\selectfont $r=9,\ 60^\circ:\ \ \dfrac{60}{360}\times18\pi=3\pi$}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,120mm)
+{\fontsize{10}{13}\selectfont\color{black!55}\itshape Arc measure = the central angle (degrees); arc length is a distance and needs $r$.}
+\end{textblock*}
+
+% ---- CARD 3: Sector area (y=138 h=42, end 180) ----
+\cardbg{16}{138}{178}{42}
+\pill{26}{141}{Sector area (sektor yuzi)}
+
+\begin{textblock*}{158mm}(26mm,152mm)
+{\fontsize{15}{18}\selectfont $\text{sector area}=\dfrac{\text{central angle}}{360^\circ}\times\pi r^2$}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,168mm)
+{\fontsize{13}{16}\selectfont $r=6,\ 120^\circ:\ \ \dfrac{120}{360}\times36\pi=12\pi$}
+\end{textblock*}
+
+% ---- CARD 4: Same fraction (y=188 h=46, end 234) ----
+\cardbg{16}{188}{178}{46}
+\pill{26}{191}{Same fraction of the circle (find the angle)}
+
+\begin{textblock*}{158mm}(26mm,202mm)
+{\fontsize{14}{17}\selectfont $\dfrac{\text{central angle}}{360^\circ}=\dfrac{\text{arc length}}{2\pi r}=\dfrac{\text{sector area}}{\pi r^2}$}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,220mm)
+{\fontsize{13}{16}\selectfont $r=10$, sector $25\pi$: \ $\dfrac{25\pi}{100\pi}=\dfrac14\ \Rightarrow\ 90^\circ$}
+\end{textblock*}
+
+\clearpage
+
+% ======================================================================
+% PAGE 2
+% ======================================================================
+\topicheader{21}{Circles}
+\pagekicker{Rules sheet -- 2/2}
+\pagefooter{295}
+\mbox{}%
+
+% ---- CARD 5: Equation of a circle (y=33 h=68, end 101) ----
+\cardbg{16}{33}{178}{68}
+\pill{26}{36}{Equation of a circle (aylana tenglamasi)}
+
+\begin{textblock*}{90mm}(26mm,48mm)
+{\fontsize{15}{18}\selectfont $(x-h)^2+(y-k)^2=r^2$}
+\end{textblock*}
+
+\begin{textblock*}{90mm}(26mm,60mm)
+{\fontsize{12}{15}\selectfont center $(h,k)$, radius $r$}
+\end{textblock*}
+
+\begin{textblock*}{90mm}(26mm,74mm)
+{\fontsize{13}{16}\selectfont $(x+6)^2+(y-3)^2=49$}
+\end{textblock*}
+
+\begin{textblock*}{90mm}(26mm,83mm)
+{\fontsize{13}{16}\selectfont center $(-6,\,3)$, radius $7$}
+\end{textblock*}
+
+\begin{textblock*}{60mm}(126mm,52mm)
+\begin{tikzpicture}
+\draw[ink!40,->] (-4mm,0mm) -- (36mm,0mm) node[right,font=\scriptsize]{$x$};
+\draw[ink!40,->] (0mm,-4mm) -- (0mm,34mm) node[above,font=\scriptsize]{$y$};
+\draw[accent,line width=1.2pt] (18mm,17mm) circle (12mm);
+\draw[accent!70,line width=1pt] (18mm,17mm) -- ++(45:12mm);
+\filldraw[ink] (18mm,17mm) circle (0.8mm);
+\node[font=\sffamily\scriptsize,anchor=east] at (16.5mm,17mm) {$(h,k)$};
+\node[font=\sffamily\bfseries\scriptsize,anchor=south east,text=accent] at (23.5mm,23.5mm) {$r$};
+\end{tikzpicture}
+\end{textblock*}
+
+% ---- CARD 6: Completing the square (y=109 h=68, end 177) ----
+\cardbg{16}{109}{178}{68}
+\pill{26}{112}{Circle equation by completing the square}
+
+\begin{textblock*}{158mm}(26mm,123mm)
+{\fontsize{14}{17}\selectfont $x^2+y^2+Dx+Ey+F=0$ \ $\Rightarrow$ \ add $\left(\tfrac D2\right)^2$ and $\left(\tfrac E2\right)^2$ to both sides}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,142mm)
+{\fontsize{13}{16}\selectfont $x^2+y^2-6x+4y-12=0$}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,152mm)
+{\fontsize{13}{16}\selectfont $(x^2-6x+9)+(y^2+4y+4)=12+9+4$}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,163mm)
+{\fontsize{13}{16}\selectfont\color{accent} $(x-3)^2+(y+2)^2=25\ \Rightarrow$ center $(3,-2)$, radius $5$}
+\end{textblock*}
+
+\end{document}

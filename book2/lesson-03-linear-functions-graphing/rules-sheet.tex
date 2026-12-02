@@ -1,0 +1,278 @@
+\documentclass[a4paper]{article}
+\usepackage[a4paper,margin=0mm]{geometry}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\usepackage{tikz}
+\usetikzlibrary{fit,calc,positioning,arrows.meta}
+\usepackage[table]{xcolor}
+\usepackage[absolute]{textpos}
+\usepackage{array}
+
+\setmainfont{Libertinus Serif}
+\setsansfont{Libertinus Sans}
+\setmathfont{Libertinus Math}
+
+\definecolor{accent}{HTML}{602785}
+\definecolor{badge}{HTML}{B8A0C8}
+\definecolor{ink}{HTML}{2A2E30}
+
+\setlength{\TPHorizModule}{1mm}
+\setlength{\TPVertModule}{1mm}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\newcommand{\topicheader}[2]{%
+\begin{textblock*}{194mm}(16mm,10mm)
+\begin{tikzpicture}
+\node[fill=accent,text=white,font=\sffamily\bfseries\fontsize{13}{13}\selectfont,
+      minimum width=9mm,minimum height=9mm,inner sep=0pt] at (4.5mm,-4.5mm) {#1};
+\node[font=\sffamily\bfseries\fontsize{15}{16}\selectfont,text=ink,anchor=west] at (12mm,-4.5mm) {#2};
+\end{tikzpicture}
+\end{textblock*}
+\begin{textblock*}{194mm}(16mm,22.5mm)
+\begin{tikzpicture}
+\fill[accent] (0,0) rectangle (194mm,0.5mm);
+\end{tikzpicture}
+\end{textblock*}
+}
+
+\newcommand{\pagekicker}[1]{%
+\begin{textblock*}{100mm}(16mm,25.5mm)
+\begin{tikzpicture}
+\node[fill=ink,text=white,font=\sffamily\bfseries\fontsize{8}{8}\selectfont,
+      inner sep=2.2pt,rounded corners=1pt] {\MakeUppercase{#1}};
+\end{tikzpicture}
+\end{textblock*}
+}
+
+\newcommand{\videobanner}[1]{%
+\begin{textblock*}{178mm}(16mm,25.5mm)
+\begin{tikzpicture}
+\fill[accent] (0,0) rectangle (178mm,-10mm);
+\draw[white,line width=0.6pt] (3mm,-1.7mm) rectangle (11.5mm,-8.3mm);
+\node[white,font=\sffamily\fontsize{4}{4.4}\selectfont,align=center] at (7.25mm,-5mm) {QR\\CODE};
+\node[white,font=\sffamily\bfseries\fontsize{9.5}{11}\selectfont,anchor=west] at (16mm,-5.6mm) {WATCH THE VIDEO BEFORE YOU SOLVE};
+\node[white,font=\sffamily\fontsize{7.5}{8}\selectfont,anchor=east] at (174mm,-5.6mm) {YouTube ~\textbullet~ #1};
+\end{tikzpicture}
+\end{textblock*}
+}
+
+\newcommand{\pagefooter}[1]{%
+\begin{textblock*}{194mm}(8mm,286.41mm)
+  \begin{tikzpicture}
+    \fill[accent] (0,0) rectangle (194mm,0.6mm);
+  \end{tikzpicture}
+\end{textblock*}
+\begin{textblock*}{63.59mm}(8mm,288.27mm)
+  {\sffamily\bfseries\color{accent}\fontsize{13}{16}\selectfont SAT 1200+}
+\end{textblock*}
+\begin{textblock*}{10mm}(188mm,288.27mm)
+  \centering{\sffamily\color{accent}\fontsize{14}{16}\selectfont #1}
+\end{textblock*}
+}
+
+\newcommand{\cardbg}[4]{%
+\begin{textblock*}{#3mm}(#1mm,#2mm)
+\begin{tikzpicture}
+\fill[badge!22,rounded corners=3mm] (0,0) rectangle (#3mm,-#4mm);
+\end{tikzpicture}
+\end{textblock*}%
+}
+
+\newcommand{\pill}[3]{%
+\begin{textblock*}{160mm}(#1mm,#2mm)
+\begin{tikzpicture}
+\node[fill=accent,text=white,anchor=north west,font=\sffamily\bfseries\fontsize{10}{10}\selectfont,
+      rounded corners=8pt,inner xsep=5mm,inner ysep=1.8mm] at (0,0) {RULE ~\textperiodcentered~ #3};
+\end{tikzpicture}
+\end{textblock*}%
+}
+
+\arrayrulecolor{accent}
+\setlength{\arrayrulewidth}{0.7pt}
+\renewcommand{\arraystretch}{1.5}
+
+\begin{document}
+
+% ======================================================================
+% PAGE 1
+% ======================================================================
+\topicheader{3}{Linear Functions \& Graphing}
+\videobanner{Lesson 3}
+\pagefooter{35}
+\mbox{}%
+
+% ---- CARD 1: Slope ----
+\cardbg{16}{40}{178}{62}
+\pill{26}{43}{Slope (qiyalik)}
+
+\begin{textblock*}{85mm}(26mm,58mm)
+{\fontsize{15}{18}\selectfont $m=\dfrac{y_2-y_1}{x_2-x_1}=\dfrac{\Delta y}{\Delta x}$}
+\end{textblock*}
+
+\begin{textblock*}{90mm}(26mm,85mm)
+{\fontsize{11}{14}\selectfont
+Through $(3,2)$ and $(7,10)$:\\[1mm]
+$m=\dfrac{10-2}{7-3}=\dfrac{8}{4}=2$}
+\end{textblock*}
+
+\begin{textblock*}{65mm}(118mm,56mm)
+\begin{tikzpicture}
+\draw[ink!40,->] (0,0) -- (30mm,0) node[right,font=\tiny]{$x$};
+\draw[ink!40,->] (0,0) -- (0,36mm) node[above,font=\tiny]{$y$};
+\filldraw[ink] (9mm,6mm) circle (0.9mm);
+\filldraw[ink] (21mm,30mm) circle (0.9mm);
+\draw[accent,line width=1.3pt] (9mm,6mm) -- (21mm,30mm);
+\draw[ink!55,dashed,line width=0.6pt] (9mm,6mm) -- (21mm,6mm) -- (21mm,30mm);
+\node[font=\sffamily\tiny,text=ink!70] at (15mm,3mm) {$\Delta x=4$};
+\node[font=\sffamily\tiny,text=ink!70,anchor=west] at (22mm,18mm) {$\Delta y=8$};
+\node[font=\sffamily\tiny,text=ink,anchor=east] at (8mm,6mm) {$(3,2)$};
+\node[font=\sffamily\tiny,text=ink,anchor=south west] at (21mm,31mm) {$(7,10)$};
+\end{tikzpicture}
+\end{textblock*}
+
+% ---- CARD 2: Slope-intercept form ----
+\cardbg{16}{108}{178}{34}
+\pill{26}{111}{Slope-intercept form}
+
+\begin{textblock*}{158mm}(26mm,121mm)
+{\fontsize{15}{18}\selectfont $y=mx+b$ \hspace{10mm}
+{\fontsize{11}{14}\selectfont $m=$ slope, \ $b=y$-intercept}}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,131mm)
+{\fontsize{11}{14}\selectfont
+$y=5x-3$: \ $m=5$, \ $b=-3$}
+\end{textblock*}
+
+% ---- CARD 3: Real-world meaning ----
+\cardbg{16}{148}{178}{34}
+\pill{26}{151}{Meaning of $m$ and $b$ in context}
+
+\begin{textblock*}{158mm}(26mm,161mm)
+{\fontsize{13}{16}\selectfont
+$m=$ rate of change \ (per 1 unit of $x$) \hspace{6mm} $b=$ starting value \ ($x=0$)}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,171mm)
+{\fontsize{11}{14}\selectfont
+$C(x)=2000x+5000$: \ $2000$ per km, $5000$ start. \ $C(10)=2000(10)+5000=25000$}
+\end{textblock*}
+
+% ---- CARD 4: Point-slope form ----
+\cardbg{16}{188}{178}{39}
+\pill{26}{191}{Point-slope form}
+
+\begin{textblock*}{158mm}(26mm,201mm)
+{\fontsize{15}{18}\selectfont $y-y_1=m(x-x_1)$}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,212mm)
+{\fontsize{11}{14}\selectfont
+Through $(2,1)$ and $(4,7)$: $\ m=\dfrac{7-1}{4-2}=3\ \Longrightarrow\ y-1=3(x-2)\ \Longrightarrow\ y=3x-5$}
+\end{textblock*}
+
+% ---- CARD 10: Slope from a table ----
+\cardbg{16}{234}{178}{42}
+\pill{26}{237}{Slope from a table}
+
+\begin{textblock*}{95mm}(26mm,247mm)
+{\fontsize{13}{16}\selectfont
+$m=\dfrac{\Delta y}{\Delta x}$ is the same for every pair of rows}
+\end{textblock*}
+
+\begin{textblock*}{95mm}(26mm,262mm)
+{\fontsize{11}{14}\selectfont
+$m=\dfrac{13-7}{4-2}=\dfrac62=3$}
+\end{textblock*}
+
+\begin{textblock*}{60mm}(125mm,249mm)
+{\fontsize{11}{14}\selectfont
+\begin{tabular}{|c|c|c|c|}
+\hline
+$x$ & $2$ & $4$ & $6$ \\ \hline
+$y$ & $7$ & $13$ & $19$ \\ \hline
+\end{tabular}}
+\end{textblock*}
+
+\clearpage
+
+% ======================================================================
+% PAGE 2
+% ======================================================================
+\topicheader{3}{Linear Functions \& Graphing}
+\pagekicker{Rules sheet -- 2/2}
+\pagefooter{36}
+\mbox{}%
+
+% ---- CARD 5: Standard form ----
+\cardbg{16}{33}{178}{44}
+\pill{26}{36}{Standard form}
+
+\begin{textblock*}{158mm}(26mm,48mm)
+{\fontsize{15}{18}\selectfont $Ax+By=C$ \hspace{6mm}
+{\fontsize{13}{16}\selectfont $m=-\dfrac{A}{B}$ \hspace{5mm} $y$-int $=\dfrac{C}{B}$ \hspace{5mm} $x$-int $=\dfrac{C}{A}$}}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,66mm)
+{\fontsize{11}{14}\selectfont
+$2x+3y=12$: \ $m=-\dfrac23$, \ $y$-int $=4$, \ $x$-int $=6$}
+\end{textblock*}
+
+% ---- CARD 6: Intercepts ----
+\cardbg{16}{85}{178}{34}
+\pill{26}{88}{Intercepts}
+
+\begin{textblock*}{158mm}(26mm,98mm)
+{\fontsize{13}{16}\selectfont
+$y$-intercept: set $x=0$ \hspace{10mm} $x$-intercept: set $y=0$}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,108mm)
+{\fontsize{11}{14}\selectfont
+$y=3x-6$: \ $y$-int $(0,-6)$; \ $0=3x-6\Rightarrow x$-int $(2,0)$}
+\end{textblock*}
+
+% ---- CARD 7: Horizontal and vertical ----
+\cardbg{16}{127}{178}{38}
+\pill{26}{130}{Horizontal \& vertical lines}
+
+\begin{textblock*}{158mm}(26mm,140mm)
+{\fontsize{13}{16}\selectfont
+$y=k$: slope $0$ \hspace{8mm} $x=k$: slope undefined}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,150mm)
+{\fontsize{11}{14}\selectfont
+Through $(2,5)$ and $(6,5)$: \ $m=\dfrac{0}{4}=0$, \ line $y=5$}
+\end{textblock*}
+
+% ---- CARD 8: Parallel and perpendicular ----
+\cardbg{16}{173}{178}{40}
+\pill{26}{176}{Parallel \& perpendicular}
+
+\begin{textblock*}{158mm}(26mm,186mm)
+{\fontsize{13}{16}\selectfont
+$m_1=m_2$ (parallel) \hspace{12mm} $m_1\cdot m_2=-1$ (perpendicular)}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,197mm)
+{\fontsize{11}{14}\selectfont
+Perpendicular to $y=2x-5$ through $(4,1)$: \ $m=-\dfrac12\ \Longrightarrow\ y=-\dfrac12x+3$}
+\end{textblock*}
+
+% ---- CARD 9: Function notation ----
+\cardbg{16}{221}{178}{36}
+\pill{26}{224}{Function notation}
+
+\begin{textblock*}{158mm}(26mm,234mm)
+{\fontsize{15}{18}\selectfont $f(x)=mx+b$ \hspace{8mm}
+{\fontsize{13}{16}\selectfont $f(a)=b\ \Leftrightarrow\ (a,b)$ is on the graph}}
+\end{textblock*}
+
+\begin{textblock*}{158mm}(26mm,245mm)
+{\fontsize{11}{14}\selectfont
+$f(x)=3x-2$: \ $f(4)=3(4)-2=10$}
+\end{textblock*}
+
+\end{document}
