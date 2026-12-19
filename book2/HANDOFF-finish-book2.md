@@ -41,12 +41,12 @@ Spot-check 2–3 per lesson anyway.
   `problems.md`. Sets 1–7 in `problems.md` are already in **English**, and that
   file is the source of truth. The old `lessonNN-typeset.tex` files for
   lessons 10–23 are stale **Uzbek** versions of the same sets.
-- **Real SAT question bank (for studying methods only):** `Materials/SAT MATH.pdf`
+- **Real SAT question bank (for studying methods only):** `Materials/Math/SAT MATH.pdf`
   — one official College Board question per page (with skill, difficulty, answer
   and rationale).
   - Find pages with: `python3 tools/qbank_find.py "<skill substring>" <Easy|Medium|Hard> --limit 4`
     (builds a text cache in `/tmp` on first run, ~1 min).
-  - Render a page: `pdftoppm -png -r 150 -f N -l N "Materials/SAT MATH.pdf" /tmp/q`
+  - Render a page: `pdftoppm -png -r 150 -f N -l N "Materials/Math/SAT MATH.pdf" /tmp/q`
     then view the PNG. The math is in an embedded font, so text extraction misses
     the numbers; always render the page and read the image.
 - **Design references:**

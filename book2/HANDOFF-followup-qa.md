@@ -24,13 +24,13 @@ some of this was written by agents.
    `git fetch --all`, then `git merge origin/claude/book2-set8-typeset-vnjac3`.
    Resolve conflicts, keeping the newer verified lesson files. Then confirm that
    lessons 14–23 each have 10-ish typeset pages and a `vocab-page.pdf`, and push.
-2. **Get the real question bank.** `Materials/SAT MATH.pdf` is stored with Git LFS. On a fresh
+2. **Get the real question bank.** `Materials/Math/SAT MATH.pdf` is stored with Git LFS. On a fresh
    checkout it is a ~130-byte text file starting with `version https://git-lfs...`, not a PDF.
-   Fix: `git lfs pull --include="Materials/SAT MATH.pdf"` (about 166 MB). Confirm with
-   `pdfinfo "Materials/SAT MATH.pdf"` (it should report roughly 2000 pages). If LFS is blocked,
+   Fix: `git lfs pull --include="Materials/Math/SAT MATH.pdf"` (about 166 MB). Confirm with
+   `pdfinfo "Materials/Math/SAT MATH.pdf"` (it should report roughly 2000 pages). If LFS is blocked,
    say so and stop that part rather than guessing. Do **not** invent "study" of the bank.
 3. Use `python3 tools/qbank_find.py "<skill>" <Easy|Medium|Hard>` and
-   `pdftoppm -png -r 150 -f N -l N "Materials/SAT MATH.pdf" <out>` as before, and read the
+   `pdftoppm -png -r 150 -f N -l N "Materials/Math/SAT MATH.pdf" <out>` as before, and read the
    rendered pages.
 
 ## 3. Tasks, in priority order

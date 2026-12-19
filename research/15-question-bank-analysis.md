@@ -1,7 +1,7 @@
 # College Board Question Bank Analysis (for Book 3)
 
 **Source material:** the three official College Board Question Bank PDF exports in
-`Materials/` (`SAT MATH.pdf`, `PSAT-MNQST & PSAT 10.pdf`, `PSAT 8-9.pdf`). Each page is
+`Materials/Math/` (`SAT MATH.pdf`, `PSAT-MNQST & PSAT 10.pdf`, `PSAT 8-9.pdf`). Each page is
 one official question with structured metadata: **Question ID, Assessment, Test, Domain,
 Skill, Difficulty (Easy/Medium/Hard)**, the question itself, the correct answer, and a
 full rationale (including why each wrong choice is wrong, for MCQ items).
@@ -173,7 +173,7 @@ real tags → rank by rationale length as a first complexity pass → render the
 read it to get the real numbers → write/adapt into the book.**
 
 Both derived files live in the session scratchpad (not committed — they're a processing
-index over copyrighted source material already present in `Materials/`, not new research
+index over copyrighted source material already present in `Materials/Math/`, not new research
 content in their own right).
 
 ---

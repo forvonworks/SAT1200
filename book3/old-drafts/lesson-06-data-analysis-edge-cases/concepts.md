@@ -15,7 +15,7 @@ all numbers — a custom font with no Unicode mapping — so every real question
 recovered by rendering its exact page to an image and reading the real numbers off it, not
 by text-scraping). Five real Hard questions anchor this lesson's five concepts: `f8a322d9`,
 `e7d48c8a`, `241f1db7`, `f496d2c0`, `89ff6a0a`, `2e8027b0`, `9ba3e283` (all from
-`Materials/SAT MATH.pdf`). The common-mistake boxes below are built directly from the real
+`Materials/Math/SAT MATH.pdf`). The common-mistake boxes below are built directly from the real
 wrong-answer-choice rationales printed in the bank for these exact questions — a stronger
 source than inferred mistakes, since College Board itself states what a wrong answer
 represents.

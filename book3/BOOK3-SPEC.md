@@ -84,9 +84,9 @@ Answers are NOT printed after the module. They go to the end-of-book "Answer she
 - XeLaTeX, Libertinus fonts. A4, textpos absolute layout. Footer page numbers: just number pages from
   the first page of your deliverable (renumbered at book assembly).
 - Never run git. Do not touch files outside your assigned folder (except reading).
-- Question-bank study: `Materials/SAT MATH.pdf` (2030 pages, one official question per page; the file is
+- Question-bank study: `Materials/Math/SAT MATH.pdf` (2030 pages, one official question per page; the file is
   present). `python3 tools/qbank_find.py "<skill>" <Easy|Medium|Hard> --limit 4`, then render with
-  `pdftoppm -png -r 150 -f N -l N "Materials/SAT MATH.pdf" /tmp/q` and read the image (numbers are in an
+  `pdftoppm -png -r 150 -f N -l N "Materials/Math/SAT MATH.pdf" /tmp/q` and read the image (numbers are in an
   embedded font; text extraction misses them).
 
 ## Repo layout (Book 3)

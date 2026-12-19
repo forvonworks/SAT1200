@@ -26,9 +26,7 @@ Default environment; re-export if the signed URL fails).
   collegetransitions, alphatestai, sigmaprep, tigerway.substack.com, mathplanet.com. Pages I could not open last time:
   College Board "how scores are calculated", the tigerway "what changes between Module 1 and 2" post, official Practice
   Test PDFs.
-- Question banks are in `Materials/` (Git LFS; run `git lfs pull --include="Materials/<file>.pdf"` first). Present now:
-  SAT MATH, PSAT 10/NMSQT, PSAT 8/9 (Math). There is NO Reading & Writing bank yet: ask the owner to upload the official
-  SAT Reading & Writing Question Bank PDF (same College Board export format). Everything below depends on it.
+- Banks are available in `Materials/Math/` and `Materials/English/`. See `Materials/README.md` for the Reading and Writing exports.
 - Bank text extraction loses numbers (embedded font): render pages with `pdftoppm -png -r 150 -f N -l N` and read the
   image. `tools/qbank_find.py "<skill substring>" <Easy|Medium|Hard>` finds pages (builds a text cache). For English the
   text layer may be fine, so check first.

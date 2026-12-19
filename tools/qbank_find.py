@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""List page numbers in Materials/SAT MATH.pdf matching a skill + difficulty.
+"""List page numbers in Materials/Math/SAT MATH.pdf matching a skill + difficulty.
 
 Usage: python3 tools/qbank_find.py "Circles" Hard [--limit 4]
-Then render a page:  pdftoppm -png -r 150 -f N -l N "Materials/SAT MATH.pdf" /tmp/q
+Then render a page:  pdftoppm -png -r 150 -f N -l N "Materials/Math/SAT MATH.pdf" /tmp/q
 """
 import argparse, os, random, re, subprocess, sys
 
-PDF = os.path.join(os.path.dirname(__file__), "..", "Materials", "SAT MATH.pdf")
+PDF = os.path.join(os.path.dirname(__file__), "..", "Materials", "Math", "SAT MATH.pdf")
 CACHE = "/tmp/satmath_pages.txt"
 
 def pages():
