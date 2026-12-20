@@ -310,6 +310,28 @@ Teacher reference. Practice numbering restarts with each lesson. The worked exam
 | 14 | D | 29 | C | 44 | B |
 | 15 | B | 30 | D | 45 | C |
 
+## Lesson 15 · Modifier Placement
+
+**Try It Yourself** — D
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | D | 16 | A | 31 | A |
+| 2 | C | 17 | A | 32 | D |
+| 3 | B | 18 | C | 33 | D |
+| 4 | A | 19 | D | 34 | C |
+| 5 | C | 20 | D | 35 | D |
+| 6 | A | 21 | C | 36 | B |
+| 7 | B | 22 | C | 37 | A |
+| 8 | C | 23 | B | 38 | C |
+| 9 | D | 24 | D | 39 | C |
+| 10 | B | 25 | C | 40 | B |
+| 11 | A | 26 | B | 41 | B |
+| 12 | A | 27 | D | 42 | A |
+| 13 | C | 28 | B | 43 | C |
+| 14 | B | 29 | A | 44 | A |
+| 15 | D | 30 | B | 45 | D |
+
 ## Lesson 16 · Transitions
 
 **Try It Yourself** — A
@@ -331,3 +353,91 @@ Teacher reference. Practice numbering restarts with each lesson. The worked exam
 | 13 | B | 28 | D | 43 | B |
 | 14 | D | 29 | B | 44 | B |
 | 15 | C | 30 | C | 45 | C |
+
+## Lesson 17 · Completing a contextual blank
+
+**Try It Yourself** — A
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | B | 16 | D | 31 | C |
+| 2 | A | 17 | A | 32 | A |
+| 3 | C | 18 | B | 33 | B |
+| 4 | A | 19 | B | 34 | C |
+| 5 | D | 20 | C | 35 | C |
+| 6 | B | 21 | A | 36 | B |
+| 7 | C | 22 | A | 37 | D |
+| 8 | C | 23 | B | 38 | A |
+| 9 | D | 24 | D | 39 | A |
+| 10 | A | 25 | D | 40 | B |
+| 11 | A | 26 | B | 41 | D |
+| 12 | D | 27 | C | 42 | C |
+| 13 | D | 28 | C | 43 | D |
+| 14 | B | 29 | D | 44 | A |
+| 15 | C | 30 | A | 45 | B |
+
+## Lesson 18 · Meaning of a marked word or phrase
+
+**Try It Yourself** — A
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | B | 16 | D | 31 | D |
+| 2 | A | 17 | C | 32 | C |
+| 3 | C | 18 | B | 33 | A |
+| 4 | B | 19 | B | 34 | C |
+| 5 | C | 20 | C | 35 | B |
+| 6 | D | 21 | B | 36 | D |
+| 7 | A | 22 | A | 37 | B |
+| 8 | D | 23 | A | 38 | C |
+| 9 | A | 24 | B | 39 | D |
+| 10 | D | 25 | A | 40 | A |
+| 11 | D | 26 | D | 41 | B |
+| 12 | B | 27 | D | 42 | D |
+| 13 | B | 28 | A | 43 | A |
+| 14 | C | 29 | C | 44 | B |
+| 15 | A | 30 | C | 45 | C |
+
+## Lesson 19 · Central Idea
+
+**Try It Yourself** — C
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | D | 16 | B | 31 | D |
+| 2 | D | 17 | B | 32 | C |
+| 3 | C | 18 | A | 33 | B |
+| 4 | A | 19 | C | 34 | D |
+| 5 | C | 20 | A | 35 | A |
+| 6 | A | 21 | B | 36 | B |
+| 7 | B | 22 | C | 37 | A |
+| 8 | A | 23 | B | 38 | A |
+| 9 | C | 24 | D | 39 | C |
+| 10 | B | 25 | C | 40 | D |
+| 11 | B | 26 | D | 41 | C |
+| 12 | C | 27 | D | 42 | B |
+| 13 | B | 28 | A | 43 | D |
+| 14 | A | 29 | D | 44 | A |
+| 15 | D | 30 | C | 45 | C |
+
+## Lesson 20 · Main purpose
+
+**Try It Yourself** — C
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | B | 16 | B | 31 | A |
+| 2 | D | 17 | C | 32 | D |
+| 3 | B | 18 | D | 33 | A |
+| 4 | D | 19 | A | 34 | C |
+| 5 | B | 20 | A | 35 | B |
+| 6 | C | 21 | C | 36 | D |
+| 7 | A | 22 | D | 37 | D |
+| 8 | D | 23 | C | 38 | B |
+| 9 | C | 24 | D | 39 | A |
+| 10 | A | 25 | A | 40 | C |
+| 11 | C | 26 | D | 41 | A |
+| 12 | D | 27 | B | 42 | C |
+| 13 | A | 28 | B | 43 | B |
+| 14 | B | 29 | C | 44 | D |
+| 15 | C | 30 | A | 45 | B |

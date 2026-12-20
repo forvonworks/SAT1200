@@ -1,0 +1,392 @@
+{
+  "title": "Completing a contextual blank",
+  "definition": "When a word or phrase is missing and the question asks for precision, use the clues in the text to decide exactly what the blank must express.",
+  "steps": [
+    "Find the target of the blank. Does a nearby clue support, reverse or limit the description?",
+    "Predict a simple meaning. If a word does not come to mind, decide at least the direction or degree.",
+    "Read the sentence with your choice in place. Check the target, the strength of the claim and the surrounding logic."
+  ],
+  "worked": [
+    "After counting the seats occupied at a rehearsal, the organizers **still expected a large crowd** for opening night. They nevertheless ~___~ their estimate of attendance **from 900 to 870**.",
+    "Which choice completes the text with the most logical and precise word or phrase?",
+    "revised",
+    "abandoned",
+    "confirmed",
+    "exceeded"
+  ],
+  "notes": [
+    "The blank names an action on the estimate. The predicted attendance fell from 900 to 870.",
+    "“Still expected a large crowd” points to a small change, not a reversal.",
+    "Revised fits a change to the figure. Abandoned would mean discarding the estimate altogether."
+  ],
+  "practice": [
+    [
+      "Listeners near the stage could hear the singer clearly. At the back of the hall, however, her voice was barely ___ above the hum of the fans cooling the room.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "audible",
+      "distinctive",
+      "familiar",
+      "steady"
+    ],
+    [
+      "Early in the season, the stream was so narrow that the children could step across it. Spring rains soon caused it to ___ from half a meter across to five meters across.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "widen",
+      "recede",
+      "vanish",
+      "deepen"
+    ],
+    [
+      "A village bakery once made only one kind of loaf. Hoping to offer more choices, the owner decided to ___ the menu by adding rolls and flatbreads. Customers had been asking for smaller portions they could carry to work.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "expand",
+      "simplify",
+      "translate",
+      "display"
+    ],
+    [
+      "Rita kept the curtains closed while her brother developed his photographs. Even a moment of bright light could ___ the images, making them impossible to see.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "ruin",
+      "reveal",
+      "enlarge",
+      "copy"
+    ],
+    [
+      "With only six copies known to exist worldwide, the first edition of the book is so ___ that most collectors have never seen one in person. Even the national library has only a reproduction.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "rare",
+      "popular",
+      "recent",
+      "lengthy"
+    ],
+    [
+      "To make the nature trail more ___ to visitors who use wheelchairs, the park replaced a steep set of steps with a gently sloping path. The new route leads directly from the parking area to the first observation deck.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "accessible",
+      "attractive",
+      "familiar",
+      "valuable"
+    ],
+    [
+      "Each passenger on the research vessel had to learn how to put on a life jacket. For this reason, attendance at the safety lesson was ___. Before the ship could sail, the captain checked that every passenger had signed the training register.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "required",
+      "limited",
+      "optional",
+      "unexpected"
+    ],
+    [
+      "In the opening scene, the actor moves as slowly as a shadow. By the final scene, her movements are so ___ that the other dancers can barely keep up. Even the camera follows her more slowly than she crosses the stage.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "rapid",
+      "graceful",
+      "gentle",
+      "silent"
+    ],
+    [
+      "No one had watered the garden during the long holiday. The ground was so ___ that it broke into dusty pieces when the gardener touched it. Water poured onto the ground disappeared into deep cracks.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "dry",
+      "soft",
+      "rich",
+      "smooth"
+    ],
+    [
+      "The bridge would take two years to rebuild. In the meantime, engineers placed a ___ crossing over the river and planned to remove it once the bridge reopened.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "temporary",
+      "permanent",
+      "distant",
+      "narrow"
+    ],
+    [
+      "Some of the costumes were too large for the young performers. A tailor had to ___ the sleeves so that they ended at the wrists instead of covering the hands.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "shorten",
+      "decorate",
+      "replace",
+      "stretch"
+    ],
+    [
+      "The two portraits looked almost identical under ordinary light. Once the curator placed them side by side under a powerful lamp, small differences became ___.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "noticeable",
+      "impossible",
+      "natural",
+      "valuable"
+    ],
+    [
+      "Mina donated the paintings on one condition. The museum was to keep the name of the donor secret so that Mina could remain ___. Even the labels next to the paintings were to omit her name.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "anonymous",
+      "available",
+      "prominent",
+      "certain"
+    ],
+    [
+      "When thick fog covered the runway, the airline had to ___ the morning flight. Passengers boarded the plane that afternoon, five hours later than planned.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "delay",
+      "cancel",
+      "extend",
+      "repeat"
+    ],
+    [
+      "In a silent film, a raised eyebrow or a sudden smile may ___ a character's feelings to the audience as clearly as a line of spoken dialogue would. The music sometimes stops entirely at these moments.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "convey",
+      "conceal",
+      "change",
+      "control"
+    ],
+    [
+      "At the debate, Salim refused to support either proposal. He asked both teams equally demanding questions and took care to remain ___ even when a close friend spoke.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "impartial",
+      "indifferent",
+      "hesitant",
+      "silent"
+    ],
+    [
+      "A map of night temperatures showed warmer streets near large paved squares. To ___ this pattern, researchers tested whether paving stones release stored heat long after sunset.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "explain",
+      "maintain",
+      "chart",
+      "replicate"
+    ],
+    [
+      "When exposed to salt water, ordinary screws began to rust within days. Screws with a new coating remained unchanged for months, indicating that the coating ___ corrosion.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "inhibited",
+      "detected",
+      "accelerated",
+      "measured"
+    ],
+    [
+      "The novelist had described the village festival in three separate chapters. Her editor advised her to ___ these accounts into one continuous scene to avoid telling the same story repeatedly.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "combine",
+      "divide",
+      "restore",
+      "reorder"
+    ],
+    [
+      "Although the speech lasted less than a minute, its central image appeared in newspaper columns for years. The speech's influence proved far more ___ than its delivery.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "enduring",
+      "immediate",
+      "predictable",
+      "modest"
+    ],
+    [
+      "To show how a local custom had changed, the filmmaker chose to ___ footage of the same ceremony filmed sixty years apart, placing the two recordings on adjacent screens.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "juxtapose",
+      "merge",
+      "restore",
+      "reproduce"
+    ],
+    [
+      "A diary claims that a storm destroyed the lighthouse in July. The harbor log, however, records that same lighthouse operating without interruption from June through August of that year. The two sources ___ each other on the date of the loss.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "contradict",
+      "complement",
+      "resemble",
+      "confirm"
+    ],
+    [
+      "Because a small error in a clock can throw off a navigation system, technicians compare each clock with a reference signal and adjust its settings to ___ it.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "calibrate",
+      "monitor",
+      "replace",
+      "inspect"
+    ],
+    [
+      "Instead of making every student follow one course schedule, the school allows each student to ___ a program of study to individual interests and long-term goals.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "tailor",
+      "restrict",
+      "compare",
+      "introduce"
+    ],
+    [
+      "Most of the clay tablets record routine purchases. A single tablet devoted to a dream, however, is ___ in a collection otherwise concerned exclusively with trade.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "an anomaly",
+      "a summary",
+      "a duplicate",
+      "a precedent"
+    ],
+    [
+      "The artist's earliest sketches are filled with careful measurements. Her later drawings, made in one continuous motion without a ruler or a plan, have a noticeably more ___ quality.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "spontaneous",
+      "uniform",
+      "formal",
+      "precise"
+    ],
+    [
+      "A scientist reviewing a new study asked for the raw measurements and a detailed account of the calculations so that other teams could independently ___ the reported results by checking for errors in those calculations.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "verify",
+      "predict",
+      "publicize",
+      "summarize"
+    ],
+    [
+      "The plain white walls of the studio reflect light onto the furniture being photographed. Black curtains, which let no light through, instead ___ much of the light striking their surface, leaving nearby objects in shadow.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "absorb",
+      "transmit",
+      "amplify",
+      "produce"
+    ],
+    [
+      "Before the town adopted a common system of weights, a unit of grain meant different amounts in different markets. Officials issued identical metal weights to ___ transactions across the town.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "standardize",
+      "document",
+      "encourage",
+      "limit"
+    ],
+    [
+      "Rather than interrupt a long account of the expedition with several pages on the design of its tents, the author chose to ___ the technical discussion to an appendix.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "relegate",
+      "expand",
+      "attribute",
+      "deny"
+    ],
+    [
+      "The catalog had assigned the bowl to a single workshop in the Kora Valley. New clay analyses narrowed its origin to the Kora Valley but could not distinguish among the valley's three workshops. The new findings therefore ___ the catalog's geographic claim while leaving its finer attribution unsettled.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "support",
+      "invalidate",
+      "replace",
+      "complicate"
+    ],
+    [
+      "Early reports described the species as absent from the plateau. Subsequent surveys found it on every slope, though never in groups of more than three. The species was thus geographically ___ even where its local numbers were small.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "widespread",
+      "isolated",
+      "abundant",
+      "concentrated"
+    ],
+    [
+      "Critics read the poet's return to a traditional verse form as a retreat from experimentation. In fact, she used the familiar rhythm to make the few beats she omitted particularly striking. The convention served to ___ her departures from it.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "accentuate",
+      "legitimize",
+      "restrain",
+      "disguise"
+    ],
+    [
+      "The biographer prints two incompatible accounts of the meeting in full. Since neither witness kept contemporaneous notes, she declines to ___ the dispute, though she carefully traces how each version circulated.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "resolve",
+      "acknowledge",
+      "document",
+      "contextualize"
+    ],
+    [
+      "An editor retained the regional spellings of every letter in a collection, yet silently supplied missing dates from postal records. Her commitment to preserving the documents exactly as written was therefore ___ rather than absolute.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "qualified",
+      "unwavering",
+      "incidental",
+      "illusory"
+    ],
+    [
+      "A researcher who expected to find a gradual shift in public opinion saw an abrupt jump in the survey figures. The jump coincided with a change in how the question was worded, making its significance as evidence of a real shift ___.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "uncertain",
+      "negligible",
+      "compelling",
+      "unprecedented"
+    ],
+    [
+      "Mathematicians had long known a laborious way to calculate the quantity. A new proof supplies no additional values but reveals why the procedure works. Its chief contribution is thus ___ rather than computational.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "explanatory",
+      "experimental",
+      "predictive",
+      "numerical"
+    ],
+    [
+      "Before casting began, the theater advertised the production as an exact reconstruction of an eighteenth-century performance. The director's subsequent decision to retain the original dialogue but use modern instruments ___ that description without rendering the entire claim to historical accuracy groundless.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "undercuts",
+      "reinforces",
+      "replaces",
+      "anticipates"
+    ],
+    [
+      "In the translation, military expressions are retained even when a character is discussing domestic chores. The resulting comedy depends on the ___ between the dignity of the language and the ordinary nature of the tasks.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "disparity",
+      "continuity",
+      "association",
+      "correspondence"
+    ],
+    [
+      "The survey's authors initially treated unanswered questions as evidence of indifference. Interviews revealed that some participants had strong views but feared being identified. By treating silence as a single attitude, the survey had ___ two quite different responses.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "conflated",
+      "distinguished",
+      "anticipated",
+      "excluded"
+    ],
+    [
+      "A tree's age can be estimated from its trunk diameter only if its growth rate is known. In forests where growth rates vary sharply with soil depth, diameter alone is a poor ___ for age, even when diameter is measured accurately.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "proxy",
+      "explanation",
+      "justification",
+      "cause"
+    ],
+    [
+      "The mayor's praise for the canal sounded extravagant until the historian found equally enthusiastic descriptions of every other public project in the mayor's speeches. As evidence of a special preference for the canal, the praise now seemed far less ___.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "revealing",
+      "sincere",
+      "frequent",
+      "deliberate"
+    ],
+    [
+      "In a concerto generally dominated by the violin, the orchestra, normally confined to accompaniment, briefly takes up the melody while the soloist repeats a quiet two-note figure. For those few measures, the soloist assumes a role usually ___ to the orchestra.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "assigned",
+      "denied",
+      "opposed",
+      "unfamiliar"
+    ],
+    [
+      "A manuscript long dismissed as a copy contains several passages absent from the supposed original. Fragments matching those additions have also surfaced in the binding of an older book. These discoveries alone do not establish which text came first, but they ___ the possibility that both descend from a third, now lost, source.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "invite consideration of",
+      "provide confirmation of",
+      "cast doubt on",
+      "remove the need to examine"
+    ],
+    [
+      "Announced as a districtwide tax on agriculture, the new levy exempted farms smaller than ten hectares. Since nearly all farms in the district fell below that threshold, the reform's apparent reach on paper was ___ by the narrow range of properties to which it actually applied.",
+      "Which choice completes the text with the most logical and precise word or phrase?",
+      "belied",
+      "expanded",
+      "anticipated",
+      "matched"
+    ]
+  ],
+  "try": [
+    "The town's first street directory listed every business in the center but gave no addresses for shops on the outskirts. A historian seeking a citywide record would find the directory ___.",
+    "Which choice completes the text with the most logical and precise word or phrase?",
+    "incomplete",
+    "unnecessary",
+    "accurate",
+    "exhaustive"
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "title": "Main purpose",
+  "definition": "A main-purpose question asks why the writer included the whole passage. Identify the writer's aim, whether it is to explain a finding, challenge an idea or portray a feeling.",
+  "steps": [
+    "Name the subject. Look for the change, contrast or development that matters most.",
+    "Put the writer's aim into a short phrase beginning with an action verb.",
+    "Test that aim against the opening, the turning point and the end. A true detail may be too narrow."
+  ],
+  "worked": [
+    "Villagers call the stone structure on the hill **the watchtower**. ~Yet~ its only window faces a solid cliff, and the road below is **invisible from every floor**. A guard stationed there would have had no view of approaching travelers.",
+    "Which choice best states the main purpose of the text?",
+    "To cast doubt on a popular explanation of a building's purpose",
+    "To describe the route travelers followed to reach a hilltop village",
+    "To argue that a particular road needed better protection",
+    "To explain how a tower came to be known by two different names"
+  ],
+  "notes": [
+    "The subject is the tower. “Yet” turns from its popular name to evidence about its use.",
+    "The writer challenges a belief about the tower by comparing its design with the needs of a lookout.",
+    "Questioning the tower's supposed use fits both clues. Describing its location alone misses why the view matters."
+  ],
+  "practice": [
+    [
+      "A few drops of water make dry sand stick together. Water forms tiny bridges between neighboring grains, and the pull of these bridges helps a sandcastle keep its shape.",
+      "Which choice best states the main purpose of the text?",
+      "To explain how water helps sand hold a shape",
+      "To compare two methods of building a sandcastle",
+      "To describe the appearance of sand in different places",
+      "To identify the best location for a sandcastle"
+    ],
+    [
+      "I had counted the days until my sister's return. On the morning her train was due, I reached the station so early that the ticket office was still closed.",
+      "Which choice best states the main purpose of the text?",
+      "To show how eagerly the narrator awaits a reunion",
+      "To criticize the hours of a ticket office",
+      "To explain why a train arrived late",
+      "To portray a sister's fear of traveling alone"
+    ],
+    [
+      "The school garden needs volunteers this Saturday. Even if you can spare only half an hour, come help us plant the last row of apple trees. We will provide gloves and tools.",
+      "Which choice best states the main purpose of the text?",
+      "To recruit help for a planting project",
+      "To report the results of a harvest",
+      "To recommend tools for growing fruit",
+      "To announce a change in school hours"
+    ],
+    [
+      "A printed dictionary can take years to revise. An online dictionary, by contrast, can add a new word on the very day its editors decide to include it.",
+      "Which choice best states the main purpose of the text?",
+      "To contrast how quickly two kinds of dictionaries change",
+      "To recommend a particular dictionary to new readers",
+      "To trace the origin of a recently added word",
+      "To list the duties of a dictionary editor"
+    ],
+    [
+      "By noon the market had become a sea of color. Red peppers spilled over the edges of baskets, green melons rose in neat towers, and yellow cloth fluttered above the stalls.",
+      "Which choice best states the main purpose of the text?",
+      "To evoke the colors of a market",
+      "To explain how vendors choose their prices",
+      "To describe the work of a cloth maker",
+      "To suggest that a market has too few customers"
+    ],
+    [
+      "When water in a narrow rock crack freezes, it expands. Repeated freezing and thawing can gradually widen the crack until a piece of the rock breaks away.",
+      "Which choice best states the main purpose of the text?",
+      "To explain one way rocks can break apart",
+      "To describe a method of collecting rock samples",
+      "To compare temperatures in two mountain ranges",
+      "To argue that most rocks contain water"
+    ],
+    [
+      "Hoping to save the old cinema, residents sold handmade postcards and organized concerts. By spring they had raised enough money to repair the roof and reopen the building.",
+      "Which choice best states the main purpose of the text?",
+      "To recount a successful effort to rescue a local cinema",
+      "To review a series of concerts at a cinema",
+      "To explain how postcards are made by hand",
+      "To propose replacing an old building with a new one"
+    ],
+    [
+      "A bat's wing and a human hand look very different. Beneath the skin, however, both have a thumb and four fingers, though the bat's fingers are unusually long.",
+      "Which choice best states the main purpose of the text?",
+      "To reveal a similarity between apparently different structures",
+      "To explain why bats are active mainly at night",
+      "To describe how people use their fingers to grasp objects",
+      "To compare the flying abilities of two species"
+    ],
+    [
+      "At the first distant sound of thunder, the dog crept beneath my chair. When lightning lit the room, he pressed his head against my knees and refused to move.",
+      "Which choice best states the main purpose of the text?",
+      "To portray a dog's fear during a storm",
+      "To explain how a dog predicts changes in weather",
+      "To show how the narrator trained a dog",
+      "To describe damage caused by a lightning strike"
+    ],
+    [
+      "Visitors can now borrow audio guides in six languages at the museum entrance. The guides are free and include a short description of each room in the permanent collection.",
+      "Which choice best states the main purpose of the text?",
+      "To inform visitors about a new museum service",
+      "To explain how the guides were translated",
+      "To recommend changes to the museum's collection",
+      "To compare the costs of different tours"
+    ],
+    [
+      "The artist begins with a sheet of damp paper. She brushes it with blue ink, then presses leaves onto the surface. When she lifts them, pale shapes remain against the blue.",
+      "Which choice best states the main purpose of the text?",
+      "To describe how an artist creates a pattern",
+      "To explain why blue ink dries slowly",
+      "To compare the shapes of several leaves",
+      "To evaluate a finished print of a leaf"
+    ],
+    [
+      "The busiest stop on the bus route has no shelter. On rainy mornings dozens of passengers crowd beneath a single shop awning. Surely this stop should be the first to get a roof.",
+      "Which choice best states the main purpose of the text?",
+      "To argue for a shelter at a particular stop",
+      "To explain why buses avoid a busy stop",
+      "To describe the daily routine of a shopkeeper",
+      "To suggest that passengers travel at different times"
+    ],
+    [
+      "When my grandfather first taught me to knit, I could barely finish a row without dropping a stitch. This winter I made him a scarf without asking for help once.",
+      "Which choice best states the main purpose of the text?",
+      "To illustrate the narrator’s growing skill at knitting",
+      "To offer instructions for making a scarf",
+      "To describe a grandfather's favorite winter clothes",
+      "To explain why knitting has become less popular"
+    ],
+    [
+      "A researcher placed identical pots of basil on two shelves. One shelf received six hours of light a day and the other received twelve. She measured each plant's height every Friday.",
+      "Which choice best states the main purpose of the text?",
+      "To outline a study of light and plant growth",
+      "To explain why basil grows best in bright sunlight",
+      "To report which plants grew tallest in a study",
+      "To describe a problem that interrupted an experiment"
+    ],
+    [
+      "The first evening in the new house was strangely quiet. I missed the elevator doors that rattled outside our old apartment and even the neighbor who practiced his scales after dinner.",
+      "Which choice best states the main purpose of the text?",
+      "To express longing for familiar sounds after a move",
+      "To praise a neighbor's skill as a musician",
+      "To explain why a family needed more space",
+      "To describe how an elevator was repaired"
+    ],
+    [
+      "In an old atlas, the region north of the river appears as a blank space. Tax records from the same year list seven villages there. The map tells us more about the reach of its makers than about the limits of settlement.",
+      "Which choice best states the main purpose of the text?",
+      "To warn against equating a blank region on a map with an absence of settlement",
+      "To establish the exact boundaries of seven villages beside a river",
+      "To argue that tax officials relied on inaccurate maps to count residents",
+      "To identify the surveyors responsible for drawing an early atlas"
+    ],
+    [
+      "At rehearsal, the conductor put down her baton and asked the players to hum their parts. Without their instruments, the musicians could finally hear the quiet melody passing from one section to the next.",
+      "Which choice best states the main purpose of the text?",
+      "To show how humming revealed a melody in rehearsal",
+      "To explain why a conductor replaced one section of an orchestra",
+      "To contrast the quality of two performances of a melody",
+      "To suggest that a tune was too difficult for trained musicians"
+    ],
+    [
+      "A single weather station on the hill reports the temperature for our whole town. Yet at sunrise last Tuesday, volunteers measured frost in the valley while roses on the hill were still warm to the touch. We need instruments at several elevations.",
+      "Which choice best states the main purpose of the text?",
+      "To support the case for more weather stations",
+      "To explain how volunteers learned to detect frost on roses",
+      "To argue that the weather station has a faulty thermometer",
+      "To establish how often frost occurs throughout the town"
+    ],
+    [
+      "When I asked how far we had come, my uncle always named the rivers we had crossed. It was only after I traveled the route alone that I noticed the distance markers beside the road. I still find the rivers easier to remember.",
+      "Which choice best states the main purpose of the text?",
+      "To reflect on an enduring way of measuring a journey",
+      "To explain why road officials placed markers close to rivers",
+      "To show that the narrator's uncle often lost his way",
+      "To argue that rivers make a road difficult to travel alone"
+    ],
+    [
+      "A fossil can reveal the shape of an animal's foot. A series of footprints left by the same kind of animal can tell us more. The distance between successive prints can help scientists estimate how quickly the animal was moving.",
+      "Which choice best states the main purpose of the text?",
+      "To explain how tracks add to the fossil record",
+      "To identify a species solely from the shape of its foot",
+      "To compare the speeds of two animals that left similar tracks",
+      "To dispute an estimate based on the spacing of footprints"
+    ],
+    [
+      "The bakery's customers knew the bread as Mr. Rahim's loaf. But every morning it was his daughter who tested the flour, adjusted the water and decided when the dough was ready. Her name appeared nowhere on the wrapper.",
+      "Which choice best states the main purpose of the text?",
+      "To reveal the overlooked work behind a familiar product",
+      "To explain why customers preferred one bakery's bread over another's",
+      "To trace changes in the ingredients of a traditional loaf",
+      "To show how a bakery chose an effective design for its packaging"
+    ],
+    [
+      "Some people assume that a city park goes unused after dark. To find out, a team installed counters at its entrances for a month. Almost a quarter of all recorded visits began after sunset.",
+      "Which choice best states the main purpose of the text?",
+      "To challenge a belief about nighttime park use",
+      "To establish why visitors prefer the park after sunset",
+      "To propose a method for making a park safer at night",
+      "To compare the popularity of several park entrances"
+    ],
+    [
+      "The child waiting in the wings had forgotten the first line. She looked out at the rows of faces, spotted her brother mouthing the words, and suddenly the speech she had practiced for weeks came tumbling out.",
+      "Which choice best states the main purpose of the text?",
+      "To depict a child overcoming a lapse with help",
+      "To explain why a child received a smaller part than her brother",
+      "To contrast the responses of two audiences to a speech",
+      "To suggest that a performer had spent too little time rehearsing"
+    ],
+    [
+      "In many orchards, growers leave strips of wildflowers between the trees. Even when the fruit trees have finished blooming, these strips supply food for the insects that will pollinate the trees the following spring.",
+      "Which choice best states the main purpose of the text?",
+      "To explain how wildflowers sustain pollinators",
+      "To trace the decline of insects in commercial orchards",
+      "To compare the market value of fruit and wildflowers",
+      "To suggest that fruit trees should flower later in the year"
+    ],
+    [
+      "A seal on a document is often useful for dating it. In this archive, however, a single seal passed from one governor to the next for nearly a century. A seal alone can place a letter within that century but rarely within a specific term of office.",
+      "Which choice best states the main purpose of the text?",
+      "To identify a limit of dating letters by seals",
+      "To explain how governors selected symbols for their seals",
+      "To question whether any of the archived letters are genuine",
+      "To argue that a particular governor used several seals"
+    ],
+    [
+      "The poet repeats the words “I remember” at the start of each stanza until the last. There, “Do I remember?” turns what sounded like a confident account of childhood into an inquiry about memory itself.",
+      "Which choice best states the main purpose of the text?",
+      "To show how a slight change alters a poem’s effect",
+      "To determine which childhood events a poet remembers accurately",
+      "To argue that a poem would be clearer without repetition",
+      "To compare the treatment of memory in two poets' work"
+    ],
+    [
+      "Most histories of the railway follow the engineers who built the line. My study starts with the cooks who fed them, the farmers who supplied flour and the drivers who carried it. A track could advance only as fast as its supplies.",
+      "Which choice best states the main purpose of the text?",
+      "To introduce a supply-centered history of a railway",
+      "To establish which engineers first proposed a railway line",
+      "To criticize the quality of food supplied to railway workers",
+      "To compare the cost of transporting flour by rail and road"
+    ],
+    [
+      "A potter can smooth away the marks left by her fingers as she shapes a bowl. Rano deliberately leaves them in place. She wants the person holding the finished bowl to feel where another hand once rested.",
+      "Which choice best states the main purpose of the text?",
+      "To explain the intention behind an artist’s choice of finish",
+      "To demonstrate a technique for removing marks from clay",
+      "To argue that customers prefer handmade bowls to factory goods",
+      "To describe how a potter discovered a flaw in a bowl"
+    ],
+    [
+      "When the canal opened, boat crews could reach the coast in half the time. The innkeepers along the old road saw the change differently. Within a season, half their rooms stood empty even on market days.",
+      "Which choice best states the main purpose of the text?",
+      "To contrast the canal’s effects on two groups",
+      "To identify the cause of a delay in opening a canal",
+      "To show why travelers began to prefer larger inns",
+      "To assess how market days affected the speed of boats"
+    ],
+    [
+      "It takes only a minute to record the song of a bird. Finding out which bird produced it can take weeks. One research group matched a call to its source only after a camera captured a bird singing beside the microphone.",
+      "Which choice best states the main purpose of the text?",
+      "To illustrate why identifying the source of a recorded call can be difficult",
+      "To explain why a particular species sings for only a minute",
+      "To evaluate two devices for improving the quality of recordings",
+      "To argue that cameras should replace microphones in field studies"
+    ],
+    [
+      "An exhibition devoted to the painter's “unobserved moments” includes sketches of passengers asleep on trains. Beside them hang letters in which the painter asks friends to pose as sleeping travelers. The sketches may look spontaneous, but the letters make that spontaneity an artistic achievement in its own right.",
+      "Which choice best states the main purpose of the text?",
+      "To show how an artist crafted the appearance of spontaneity",
+      "To attribute the sketches on display to the painter’s circle of friends",
+      "To establish a painter’s preference for letters over visual records",
+      "To question the artistic value of showing travelers in ordinary poses"
+    ],
+    [
+      "On my first visit, the apartment seemed too small for the enormous dining table. On my last visit, after the chairs had been carried out and the table sold, I stood in what seemed an enormous room. There was now space enough for everyone who would no longer come.",
+      "Which choice best states the main purpose of the text?",
+      "To convey loss through a change in how large a room seems to the narrator",
+      "To reveal why the narrator had long wanted to move to a larger home",
+      "To explain how the sale of furniture enabled a family to move away",
+      "To celebrate the discovery that a room could accommodate more guests"
+    ],
+    [
+      "There is no dispute that the orchard inventory lists more varieties of apple today than it did in 1980. What the records cannot tell us is whether the increase reflects new planting or the recent identification of trees once listed together under a single name.",
+      "Which choice best states the main purpose of the text?",
+      "To separate a documented increase from its uncertain explanation",
+      "To argue that a change in naming practices explains the entire increase in varieties",
+      "To resolve a dispute about when new apple trees first arrived at an orchard",
+      "To recommend that each tree be recorded as a distinct apple variety"
+    ],
+    [
+      "In her memoir the explorer gives the river one sentence. In the engineer's notebook, crossing it occupies twelve pages of calculations, sketches and trial runs. Read together, the two accounts restore to a seemingly effortless journey something of the labor that made it possible.",
+      "Which choice best states the main purpose of the text?",
+      "To show how a technical record reveals effort understated in a personal narrative",
+      "To challenge the engineer's account by pointing to errors in the explorer's memoir",
+      "To argue that the river crossing was the principal goal of an expedition",
+      "To explain why calculations are less dependable than firsthand descriptions of travel"
+    ],
+    [
+      "The new edition restores the dialect forms that an earlier editor removed. Its introduction calls this a return to the novelist's own language. Yet the novelist herself approved both sets of spellings in successive printings. Which version counts as hers depends on when one asks.",
+      "Which choice best states the main purpose of the text?",
+      "To complicate a claim about which edition reflects a writer’s wishes",
+      "To prove that an earlier editor changed a novel without the author's knowledge",
+      "To argue for removing regional spellings from future editions of a novel",
+      "To identify a printing error that made two editions of a novel differ"
+    ],
+    [
+      "To a commuter the broken clock above the platform is a nuisance. To the swifts that enter through its missing face each spring, it is a doorway. Any plan to put the clock back in working order should leave the birds another way in.",
+      "Which choice best states the main purpose of the text?",
+      "To urge that a practical repair accommodate an unexpected use of a structure",
+      "To recommend abandoning repairs because birds rely on a station clock",
+      "To attribute the damage to swifts entering the station clock each year",
+      "To show that commuters prefer nesting birds to a functioning clock"
+    ],
+    [
+      "The chorus sings the same words at the beginning and end of the opera. Initially the audience knows as little as the singers about the king's fate. By the finale the audience alone has witnessed his escape. What began as anxiety now sounds like delicious irony.",
+      "Which choice best states the main purpose of the text?",
+      "To show how new knowledge changes the effect of a repeated song",
+      "To demonstrate that the chorus gradually learns more about the king than the audience",
+      "To criticize an opera for disclosing its ending before the final scene",
+      "To trace changes in the wording of a song across successive performances"
+    ],
+    [
+      "Scholars have searched the poet's notebooks for the origin of her images of flight. The search has uncovered much about her reading but little about the kites she made as a child. For those, one must turn to the letters of a younger cousin who often held the string.",
+      "Which choice best states the main purpose of the text?",
+      "To suggest a supplementary source for investigating one aspect of a poet’s imagery",
+      "To establish that childhood games were the sole source of a poet's imagery",
+      "To dismiss notebooks as unreliable evidence of a poet's intellectual interests",
+      "To settle which member of a family invented a particular kite design"
+    ],
+    [
+      "A field guide that treats every green beetle on these islands as a single species is convenient for beginners. Recent genetic work, however, distinguishes three species that look almost identical. Convenience is a good reason to keep one entry in a pocket guide, provided that entry acknowledges all three.",
+      "Which choice best states the main purpose of the text?",
+      "To propose a way to reconcile ease of identification with scientific accuracy",
+      "To defend the older classification against conclusions based on genetic evidence",
+      "To show how beginners can distinguish three species by their appearance",
+      "To argue that pocket guides should include detailed accounts of genetic methods"
+    ],
+    [
+      "The annual flood has long been described as an interruption of work in the valley. But whose work? For the potters who collect the fine clay left behind as the river falls, the flood sets the year's work in motion.",
+      "Which choice best states the main purpose of the text?",
+      "To test a broad claim against one occupation’s experience",
+      "To explain a trade’s efforts to prevent the river from flooding",
+      "To estimate the loss of working days caused by the annual flood",
+      "To argue that the annual flood no longer disrupts work in the region"
+    ],
+    [
+      "A camera can capture the instant a seed opens. It cannot, in a single exposure, show the weeks of apparently uneventful swelling that make the instant possible. The photographer's decision to display forty nearly identical images before the final one asks viewers to experience something of that waiting.",
+      "Which choice best states the main purpose of the text?",
+      "To interpret an artist’s use of a repetitive sequence as a way of conveying duration",
+      "To fault a sequence of photographs for omitting the instant a seed opens",
+      "To explain the physical changes that allow a seed to open",
+      "To assess the accuracy of a new method of measuring plant growth"
+    ],
+    [
+      "Grandfather insisted that he cared nothing for prizes. The silver cup was hidden behind the flour tins, just as he said it was. I noticed, though, that each time he sent me for flour he had turned the inscription a little more toward the door.",
+      "Which choice best states the main purpose of the text?",
+      "To hint that a character takes secret pride in an award",
+      "To explain why a character mistrusts a relative with a valued object",
+      "To suggest that a character has forgotten where he put a prize",
+      "To show how a child came to understand a competition’s rules"
+    ],
+    [
+      "Critics have taken the silence of the novel's final chapter as a sign that its two sisters have nothing left to say. Earlier in the novel, however, the sisters fall silent only when they are certain of being understood. The ending may be their most intimate exchange.",
+      "Which choice best states the main purpose of the text?",
+      "To offer a different reading of a scene by tracing a pattern within the novel",
+      "To explain why readers disagree about which sister speaks in the final chapter",
+      "To establish that the sisters become less familiar with each other over time",
+      "To challenge the claim that the sisters remain silent at the end"
+    ],
+    [
+      "The square was designed to offer an unobstructed view of the palace. Today, the plane trees planted by later residents hide much of the facade. Proposals to cut them down in the name of history overlook a century of public life conducted in their shade.",
+      "Which choice best states the main purpose of the text?",
+      "To challenge a selective appeal to the history of a site",
+      "To dispute whether the original designers intended the palace to be visible",
+      "To identify the residents who first suggested planting trees in the square",
+      "To argue that the palace should be restored to its original appearance"
+    ],
+    [
+      "In praising a translation as effortless, reviewers usually mean to compliment the translator. Yet this praise can obscure the months spent testing dozens of alternatives for a single line. I would gladly trade the word “effortless” for a single account of a choice the translator made.",
+      "Which choice best states the main purpose of the text?",
+      "To advocate a form of praise that recognizes the work behind a fluent translation",
+      "To show that reviewers deliberately conceal the amount of time a translation takes",
+      "To argue that the smoothest translations require the least effort to produce",
+      "To establish that a translator's first choice is generally the best one"
+    ]
+  ],
+  "try": [
+    "For years the trumpet in our attic belonged, in my mind, to an elegant stranger. Then I found a photograph of my grandmother playing it in a crowded dance hall. I had always known her as the quietest person in any room.",
+    "Which choice best states the main purpose of the text?",
+    "To show how a discovery changed a view of a relative",
+    "To explain why the narrator learned to play a musical instrument",
+    "To compare two photographs of the same person at different ages",
+    "To describe the difficulties of performing in a crowded space"
+  ]
+}
