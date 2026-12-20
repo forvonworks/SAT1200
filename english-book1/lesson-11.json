@@ -1,0 +1,394 @@
+{
+  "title": "Joining Clauses",
+  "definition": "When the choices change the break between two thoughts, decide which thoughts can stand alone. A word like “although” can make a complete-looking clause depend on its neighbor.",
+  "steps": [
+    "Find the subject and verb on each side. Mark any word that makes a clause dependent.",
+    "Read each side as a sentence. Does either part leave you waiting for more?",
+    "Choose a boundary that fits. Two independent clauses can take a semicolon, a period, or a comma plus a coordinating conjunction.",
+    "Read through the join. Check the logic and watch for words like “however” that cannot join two sentences with a comma alone."
+  ],
+  "notes": [
+    "The subjects are “tiles” and “water.” The verbs are “looked” and “seeped.”",
+    "The tiles looked solid. Water seeped through them. Each thought stands alone.",
+    "A semicolon can separate the two thoughts even though the second begins with “however.”",
+    "Choose “solid; however,” to show the contrast. A comma before “however” would leave a comma splice."
+  ],
+  "worked": [
+    "A conservator needed to know whether rain could reach the timber beneath a row of glazed tiles on an old roof. **The tiles looked** ___ ~water seeped~ through them in less than a minute.",
+    "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "solid; however,",
+    "solid, however,",
+    "solid however,",
+    "solid however;"
+  ],
+  "practice": [
+    [
+      "Workers in a mountain village had to reach the factory by seven. Only one morning service got them there in time. The first train left at ___ the next one departed two hours later.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "dawn;",
+      "dawn,",
+      "dawn",
+      "dawn and,"
+    ],
+    [
+      "A group of skaters had spent the winter practicing on a small indoor rink. They needed a longer course for a race. When the lake ___ skaters gathered on the shore.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "froze,",
+      "froze;",
+      "froze:",
+      "froze"
+    ],
+    [
+      "A composer asked two musicians to pluck each open string on their instruments in turn. The result was a sequence of ten notes. A violin has four ___ a standard guitar has six.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "strings;",
+      "strings,",
+      "strings",
+      "strings and,"
+    ],
+    [
+      "The artist had mixed a blue dye to match a faded strip of linen, but her first test produced a shade closer to navy. Because the dye was too ___ the artist added water.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "dark,",
+      "dark;",
+      "dark:",
+      "dark"
+    ],
+    [
+      "An unexpected rush of customers arrived just as the bakers were preparing to clean their ovens for the afternoon. The bakery had sold its last ___ the staff began another batch.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "loaf, so",
+      "loaf,",
+      "loaf",
+      "loaf so,"
+    ],
+    [
+      "A painter had traced the outline of a rain barrel in chalk to mark its usual position beneath a leaking gutter. Rain filled the ___ it also washed the chalk marks away.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "barrel;",
+      "barrel,",
+      "barrel",
+      "barrel but,"
+    ],
+    [
+      "The class had started its tomatoes in a warm classroom so that the students could inspect the first green shoots each morning. Once the seeds ___ the class moved the trays outdoors.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "sprouted,",
+      "sprouted;",
+      "sprouted:",
+      "sprouted"
+    ],
+    [
+      "An engineer monitored the streetlights during a brief interruption in the supply of electricity to a neighborhood. A few lamps flickered ___ most remained bright.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "briefly, but",
+      "briefly,",
+      "briefly",
+      "briefly however,"
+    ],
+    [
+      "The festival offered free pottery lessons to the first twenty visitors. Some people arrived nearly an hour before the scheduled start. Before the gates ___ a line had formed along the wall.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "opened,",
+      "opened;",
+      "opened:",
+      "opened"
+    ],
+    [
+      "A photographer uses the shadow of a clock tower to estimate the time of day in old pictures of the square. The tower casts a long shadow in the ___ by noon the shadow is short.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "morning;",
+      "morning,",
+      "morning",
+      "morning and;"
+    ],
+    [
+      "For much of the outdoor concert, the audience remained seated on blankets spread across the grass in front of the stage. After the musicians finished their final ___ the crowd stood up.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "song,",
+      "song;",
+      "song:",
+      "song"
+    ],
+    [
+      "A fisherman marked the spot where his boat had lost an anchor, but a storm swept through the area before divers arrived. The divers searched the sandy ___ they found no trace of the anchor.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "bottom;",
+      "bottom,",
+      "bottom",
+      "bottom but,"
+    ],
+    [
+      "Hikers who reached the lookout early that morning could see only a bank of mist where the mountain range should have been. As soon as the mist ___ two peaks came into view.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "lifted,",
+      "lifted;",
+      "lifted:",
+      "lifted"
+    ],
+    [
+      "A photographer tested two ways of keeping a camera steady during a long exposure, first holding it by hand and then using a tripod. The first photograph was out of ___ the second was perfectly sharp.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "focus, but",
+      "focus,",
+      "focus",
+      "focus but,"
+    ],
+    [
+      "The channel leading out of the harbor is too shallow for the boat at low tide, and the crew can navigate it only in daylight. Unless the tide turns before ___ the boat will remain in port.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "sunset,",
+      "sunset;",
+      "sunset:",
+      "sunset"
+    ],
+    [
+      "A rescue team tested a climbing robot designed to inspect buildings without exposing anyone to falling debris. The tiny robot can climb a vertical ___ however, it cannot move across a ceiling.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "wall;",
+      "wall,",
+      "wall",
+      "wall and;"
+    ],
+    [
+      "Two crews surveying a damaged temple needed to establish whether the stone supports or the floor beneath them had shifted. While one crew was measuring the distance between the ___ another was checking the level of the floor.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "columns,",
+      "columns;",
+      "columns:",
+      "columns"
+    ],
+    [
+      "A reviewer argues that the setting of a novel about two traveling musicians reflects the gradual isolation of its central characters. The novel opens with a scene at a busy ___ it ends in a deserted town square.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "station;",
+      "station,",
+      "station",
+      "station but,"
+    ],
+    [
+      "The hikers expected to leave the river at the old mill because their map showed only the first part of the route. The trail winds past the old ___ follows the river for another mile.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "mill and",
+      "mill; and",
+      "mill. And",
+      "mill, it then"
+    ],
+    [
+      "Road crews had recently replaced a section of pavement near a storm drain. Loose stones remained along the curb when the rain began. A layer of gravel blocked the ___ as a result, several streets flooded.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "drain;",
+      "drain,",
+      "drain",
+      "drain and;"
+    ],
+    [
+      "An illustrator studying an early adventure story noticed that a drawing of a ship appears at each major change of setting. Even though the original manuscript contains no chapter ___ its illustrations clearly divide the story into episodes.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "numbers,",
+      "numbers;",
+      "numbers:",
+      "numbers"
+    ],
+    [
+      "To highlight the role of the leader in a traditional dance, a troupe kept the steps constant while changing who set the pace. The dancers performed the same sequence three ___ each time, a different soloist led the group.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "times;",
+      "times,",
+      "times",
+      "times and;"
+    ],
+    [
+      "Thick fog can hide small boats in the harbor, so a lookout on a nearby hill must confirm that the channel is clear. The ferry will leave ___ the captain receives a signal from shore.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "only if",
+      "only; if",
+      "only. If",
+      "only: if"
+    ],
+    [
+      "A photographer observing pollinators stayed beside a patch of evening primroses to document a change in visitors around sunset. A rare bee visits the flowers at ___ moths take over as darkness falls.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "dusk;",
+      "dusk,",
+      "dusk",
+      "dusk but,"
+    ],
+    [
+      "A tailor cut a sample from a roll of wool and washed it before deciding how much extra fabric to allow for a coat. When the tailor discovered that the wool shrank in hot ___ he adjusted the pattern.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "water,",
+      "water;",
+      "water:",
+      "water"
+    ],
+    [
+      "For years, the trip over the mountain road took so long that produce often wilted before farmers could reach the market. The tunnel under the hill cut travel time in ___ consequently, more farmers began selling goods at the city market.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "half;",
+      "half,",
+      "half",
+      "half and;"
+    ],
+    [
+      "A collection of early photographs arrived in wooden boxes lined with newspaper. One of the portraits proved especially difficult to unpack. Since the glass plate on which the image appeared was ___ the archivist handled it with both hands.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "cracked,",
+      "cracked;",
+      "cracked:",
+      "cracked"
+    ],
+    [
+      "A historian searching for evidence of migrating whales consulted the weather log of a ship that crossed the ocean each spring. Most of the entries in the log describe wind ___ a few, however, record sightings of whales.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "conditions;",
+      "conditions,",
+      "conditions",
+      "conditions but,"
+    ],
+    [
+      "A curator identified the same distinctive brushstrokes beneath the final layers of paint on two unsigned portraits. Neither painting bears a ___ both have been attributed to the same artist.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "signature, yet",
+      "signature,",
+      "signature",
+      "signature yet,"
+    ],
+    [
+      "The reserve uses a narrow passage to guide antelope away from a busy road. Staff close the passage during maintenance work. The animals can enter the reserve ___ a ranger unlocks the northern gate.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "only when",
+      "only; when",
+      "only. When",
+      "only: when"
+    ],
+    [
+      "A nineteenth-century map marked a single source of drinking water in the center of the city. The assumption that the city had only one public well persisted for ___ not until the excavation of a second shaft did historians reconsider it.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "decades;",
+      "decades,",
+      "decades",
+      "decades and,"
+    ],
+    [
+      "The artist relied on sailors’ sketches and written descriptions of the waterfront. Although the artist who designed the poster had never visited the coastal town it ___ the harbor scene includes several recognizable buildings.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "depicts,",
+      "depicts;",
+      "depicts:",
+      "depicts"
+    ],
+    [
+      "Railway planners had hoped to avoid an expensive crossing of the river. The first of the two maps shows where the railway was meant to ___ the second, drawn a decade later, shows where it actually went.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "run;",
+      "run,",
+      "run",
+      "run and,"
+    ],
+    [
+      "Engineers had nearly replaced the sensor before comparing its readings with those of a nearby weather station. What the team had mistaken for a fault in the sensor was a regular change in air ___ in fact, the instrument was working exactly as intended.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "pressure;",
+      "pressure,",
+      "pressure",
+      "pressure but,"
+    ],
+    [
+      "A food scientist is testing whether a single recipe can be used for rice grown at different elevations. If the temperature at which the grains begin to soften varies from one batch to the ___ so too will the cooking time.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "next,",
+      "next;",
+      "next:",
+      "next"
+    ],
+    [
+      "A researcher studying a carved calendar used a lamp to cast shadows into shallow grooves. The date etched into the stone was too faint to read by ___ under a beam directed across the surface, however, the numerals became clear.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "daylight;",
+      "daylight,",
+      "daylight",
+      "daylight and;"
+    ],
+    [
+      "The editor wanted to establish whether a traveler had mailed the letters on the days they were written. The editor who discovered the letters examined the handwriting on each ___ compared the postmarks with entries in a diary.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "envelope and",
+      "envelope, she",
+      "envelope. And",
+      "envelope; then"
+    ],
+    [
+      "A field biologist tracking birds above a forest compares two ways of recording the passage of a flock. Whereas the sound a bird makes in flight can be detected from the ___ the slight movement of its wings may escape even an experienced observer.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "ground,",
+      "ground;",
+      "ground:",
+      "ground"
+    ],
+    [
+      "A curator mounted mirrors beneath a collection of painted wooden bowls to give visitors a view of their bases. Many of the objects on display appear to have served a purely decorative ___ only when viewed from below do they reveal the marks of daily use.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "purpose;",
+      "purpose,",
+      "purpose",
+      "purpose and,"
+    ],
+    [
+      "A timetable lists the evening train and bus as a possible connection, but the bus does not wait for late arrivals. Passengers arriving on the train from the south can catch the last bus ___ their train reaches the station before the bus driver closes the doors.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "provided that",
+      "provided; that",
+      "provided. That",
+      "provided: that"
+    ],
+    [
+      "The earliest account of the crossing mentions travelers on foot but gives no measurements. Whether the original bridge was wide enough for carts remains ___ what is certain is that it carried foot traffic for centuries.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "unclear;",
+      "unclear,",
+      "unclear",
+      "unclear and,"
+    ],
+    [
+      "Engineers recording a live performance tried to isolate a low sound that appeared only during quiet passages. By the time technicians determined which of the two microphones had picked up the faint ___ the concert had ended.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "hum,",
+      "hum;",
+      "hum:",
+      "hum"
+    ],
+    [
+      "Once the trees had lost their leaves, researchers could see nests that had been hidden from the riverbank. Not only did the winter survey identify several nesting sites missed in ___ it also revealed that one colony had moved upstream.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "spring, but",
+      "spring, however,",
+      "spring",
+      "spring but,"
+    ],
+    [
+      "A historian has been comparing handwritten accounts of the night sky with modern calculations of comet orbits. Though few of the records kept by the first director of the observatory have ___ those that remain document a series of unusually bright comets.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "survived,",
+      "survived;",
+      "survived:",
+      "survived"
+    ],
+    [
+      "A botanist uses a microscope to study how a leaf channels rainwater toward its outer edge. The surface of the leaf may look perfectly smooth to the naked ___ magnify it a hundred times, however, and a network of fine ridges appears.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "eye;",
+      "eye,",
+      "eye",
+      "eye and,"
+    ]
+  ],
+  "try": [
+    "A technician was testing how much energy a swinging bell loses as heat. She pressed a temperature probe against its metal shell. Although the bell had stopped ___ the bronze casing still felt warm.",
+    "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "ringing,",
+    "ringing;",
+    "ringing.",
+    "ringing:"
+  ]
+}

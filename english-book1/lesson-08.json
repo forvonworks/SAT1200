@@ -1,0 +1,392 @@
+{
+  "title": "Verb Tense and Aspect",
+  "definition": "When several forms of a verb fit the subject, compare the times they express. Look for dates and clues about whether an event ended, continues or preceded another event.",
+  "steps": [
+    "Find the time anchor. Check the sentences on both sides of the blank.",
+    "Place the action relative to that anchor. Is it complete, still going on or already finished by then?",
+    "Insert the verb and check every time clue. Change tense if the timeline changes."
+  ],
+  "worked": [
+    "The editor **joined** the local newspaper **in 2019** and ___ its science page ~ever since~. She still runs the page today, choosing a different reader’s question to investigate each week.",
+    "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "has managed",
+    "managed",
+    "had managed",
+    "will manage"
+  ],
+  "notes": [
+    "The starting point is 2019. The last sentence brings the timeline up to today.",
+    "Ever since connects a past beginning to the present. The work continues.",
+    "Has managed is present perfect. Copying the simple past joined would lose the connection to today."
+  ],
+  "practice": [
+    [
+      "In 1982, a local architect ___ a new entrance for the museum and drew up plans for the courtyard. The original drawings survive today, but only the entrance was built.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "designed",
+      "designs",
+      "has designed",
+      "will design"
+    ],
+    [
+      "The field station has no electricity yet, so its researchers still use battery-powered lamps after dark. Its first solar panels ___ next month, according to the delivery schedule.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "will arrive",
+      "arrived",
+      "have arrived",
+      "had arrived"
+    ],
+    [
+      "Every night these days, the guard ___ the doors at ten and checks the windows. This routine leaves the last group of swimmers half an hour to change after the pool closes.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "locks",
+      "locked",
+      "had locked",
+      "will have locked"
+    ],
+    [
+      "Yesterday, a diver ___ an old coin near the pier and brought it ashore. Despite years in salt water, the coin still bears a clear impression of a ship under sail.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "found",
+      "finds",
+      "has found",
+      "will find"
+    ],
+    [
+      "The festival began in 2016 as a gathering for local musicians. Since then, it ___ visitors from more than fifty countries, and the total keeps rising with each new season.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "has attracted",
+      "had attracted",
+      "will attract",
+      "will have attracted"
+    ],
+    [
+      "At this very moment, the satellite ___ above the Indian Ocean. On a live map, a red dot shows the satellite’s progress toward the western coast of Australia.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "is passing",
+      "was passing",
+      "had passed",
+      "will pass"
+    ],
+    [
+      "Last winter the river ___ for the first time in a decade. In January the ice was so thick that people walked across it to reach the shops on the opposite bank.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "froze",
+      "freezes",
+      "has frozen",
+      "will freeze"
+    ],
+    [
+      "The competition has not started yet, but a crowd is already forming outside the stadium. The judges ___ the winners tomorrow evening after the final round of diving.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "will announce",
+      "announced",
+      "have announced",
+      "had announced"
+    ],
+    [
+      "So far this week, the laboratory ___ twelve water samples from the lake. Another five are waiting for analysis before the town can decide whether to reopen the beach.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "has tested",
+      "had tested",
+      "will test",
+      "will have tested"
+    ],
+    [
+      "The artist died in 1930. During her final summer, she ___ a series of small portraits of the nurses who cared for her, signing each one with a tiny blue star.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "painted",
+      "paints",
+      "has painted",
+      "will paint"
+    ],
+    [
+      "A train left the station a few minutes ago. Right now it ___ through a long tunnel, so passengers cannot see the mountain lake that lies just beyond the eastern exit.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "is traveling",
+      "was traveling",
+      "had traveled",
+      "will travel"
+    ],
+    [
+      "The old theater closed in 2003. Two years later, the city ___ it into a library and fitted the former ticket booth with a slot where readers could return books.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "converted",
+      "converts",
+      "has converted",
+      "will convert"
+    ],
+    [
+      "The class is still on its first page of the medieval manuscript. At tomorrow’s meeting, the students ___ the second page for the first time to test their new transcription skills.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "will read",
+      "had read",
+      "have read",
+      "were reading"
+    ],
+    [
+      "The clock still works despite a large crack in its wooden case. It ___ without a single interruption since the day we installed it in the school hallway.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "has run",
+      "had run",
+      "will run",
+      "runs"
+    ],
+    [
+      "Last night a storm ___ three trees along the main road. The road reopened this morning after a crew cut the fallen trunks into sections and hauled them away.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "uprooted",
+      "uproots",
+      "has uprooted",
+      "will uproot"
+    ],
+    [
+      "When the photographer entered the studio yesterday, the dancers ___ a demanding routine. They continued without pausing, allowing her to capture the final leap.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "were rehearsing",
+      "are rehearsing",
+      "will rehearse",
+      "have rehearsed"
+    ],
+    [
+      "By the time the rescue boat reached the island in 1994, the last residents ___ the harbor on a cargo ship. The rescuers found only a note giving the ship’s destination.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "had left",
+      "have left",
+      "will leave",
+      "are leaving"
+    ],
+    [
+      "The new wing opened last year with room for twice as many exhibits as the old one. Since its opening, the museum ___ the number of displays twice, most recently this morning.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "has increased",
+      "will have increased",
+      "will increase",
+      "had increased"
+    ],
+    [
+      "The expedition ended in August 1910. During the previous month, the explorers ___ the northern edge of the lake and recorded its depth at each point where a river entered it.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "mapped",
+      "have mapped",
+      "map",
+      "will map"
+    ],
+    [
+      "The rocket is on the launch pad now. By this time tomorrow, if all goes as planned, it ___ its first orbit and the scientists on the ground will be reviewing the flight data.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "will have completed",
+      "had completed",
+      "has completed",
+      "completed"
+    ],
+    [
+      "When the lights went out midway through yesterday’s performance, a violinist ___ a solo. She finished it in darkness, relying on memory for the last eight measures.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "was playing",
+      "is playing",
+      "will play",
+      "has played"
+    ],
+    [
+      "In 2007 the city introduced a bike rental program. At present, that program ___ more than sixty stations throughout the city, according to the current directory.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "includes",
+      "included",
+      "had included",
+      "will have included"
+    ],
+    [
+      "Until the writer discovered a letter in 2015, she ___ that all copies of the poem were lost. The discovery changed her mind because the letter contained a complete transcription.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "had believed",
+      "has believed",
+      "believes",
+      "will believe"
+    ],
+    [
+      "A team began restoring the clock tower in March and is still at work. For the past three months, its members ___ the damaged bricks one by one to preserve the original pattern.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "have been replacing",
+      "had been replacing",
+      "will replace",
+      "replace"
+    ],
+    [
+      "The chess club meets every week now, but during the building repairs last year it ___ only once a month because a room at the community center was rarely available.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "met",
+      "meets",
+      "has met",
+      "will meet"
+    ],
+    [
+      "The next edition of the guide is due in June. By the time it appears, the editors ___ all sixty maps to reflect the new district boundaries, a task they will begin tomorrow.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "will have revised",
+      "have revised",
+      "had revised",
+      "revised"
+    ],
+    [
+      "By 1870 the mill ___ twice, once in 1841 and again in 1866. The owners rebuilt it after each fire, but the building was finally abandoned in 1892 when the river changed course.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "had burned down",
+      "has burned down",
+      "burns down",
+      "will burn down"
+    ],
+    [
+      "The exhibition ended on Friday. Over the course of its final day, exactly 612 visitors ___ the gallery, according to the ticket count that staff members recorded at closing time.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "entered",
+      "have entered",
+      "enter",
+      "will enter"
+    ],
+    [
+      "The diary records the exact hour at which the ice broke last winter. At that moment, the crew ___ for a safe route across the lake, unaware of the danger ahead.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "was searching",
+      "is searching",
+      "has searched",
+      "will search"
+    ],
+    [
+      "The shop opened in 1988 and still occupies its original building. From then until now, it ___ only handmade paper, even as the neighboring stores have shifted to machine-made goods.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "has sold",
+      "had sold",
+      "will sell",
+      "will have sold"
+    ],
+    [
+      "A group of astronomers published its final report in 2020. By the time the report went to press, the group ___ data for eleven consecutive winters, beginning in 2009.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "had collected",
+      "has collected",
+      "will have collected",
+      "collects"
+    ],
+    [
+      "The instruments that engineers installed on the bridge five years ago are still in place. Ever since installation, they ___ tiny changes in the position of the central span.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "have been recording",
+      "had been recording",
+      "will record",
+      "are recording"
+    ],
+    [
+      "In a letter dated May 1912, the botanist described a specimen that she ___ ten years earlier on her first journey to the island but that another scientist identified only in 1911.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "had gathered",
+      "has gathered",
+      "gathers",
+      "will gather"
+    ],
+    [
+      "Though the tower was originally designed to house a bell and will soon be converted into a dwelling, a team of researchers ___ its open upper floor to observe migrating birds as I write.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "is using",
+      "was using",
+      "had used",
+      "will use"
+    ],
+    [
+      "The city plans to close the observatory next September. By then the building ___ as a research center for exactly fifty years, a milestone still several months away.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "will have served",
+      "had served",
+      "has served",
+      "served"
+    ],
+    [
+      "Although the first volume of the dictionary appeared in 1890, work on its final volume ___ only in 1912, when the editors secured additional funding that they had first requested a decade earlier.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "began",
+      "begins",
+      "has begun",
+      "will begin"
+    ],
+    [
+      "The letters that the historian found in 2006 reveal that by the end of 1860 the composer ___ three pieces that were long thought to date from the 1870s. One letter even lists the dates of the premieres.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "had written",
+      "has written",
+      "will write",
+      "writes"
+    ],
+    [
+      "The documentary released last year drew attention to an ongoing survey of local frogs. As of today, the survey ___ six species previously unknown in the region, including one confirmed just minutes ago.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "has identified",
+      "had identified",
+      "will identify",
+      "will have identified"
+    ],
+    [
+      "The museum was closed for renovation in 2019. When a flood struck that July, contractors ___ the roof, and only half of the new tiles were in place to protect the upper gallery.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "were replacing",
+      "are replacing",
+      "have replaced",
+      "will replace"
+    ],
+    [
+      "The final shipment of seedlings has yet to leave the nursery. By the time the truck reaches the reserve next week, the volunteers ___ all the planting sites, beginning with the first one tomorrow.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "will have marked",
+      "marked",
+      "had marked",
+      "have marked"
+    ],
+    [
+      "The author whose letters were donated to the archive in 2008 ___ her first novel in 1947 and received a writing prize the following spring, decades before the archive opened.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "published",
+      "publishes",
+      "has published",
+      "will publish"
+    ],
+    [
+      "A journal entry written on the last day of the 1924 expedition shows that the surveyors ___ for nearly a month before they finally located the spring that morning.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "had been searching",
+      "have been searching",
+      "are searching",
+      "will search"
+    ],
+    [
+      "The repair crew expected the road to reopen yesterday. It remains closed today because workers ___ a second damaged section that the initial inspection missed. A live video shows the work in progress.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "are repairing",
+      "were repairing",
+      "had repaired",
+      "will have repaired"
+    ],
+    [
+      "The collection grew slowly during its first decade. In the period from 1990 through 1995 alone, however, the museum ___ more than twice as many coins as in that entire first decade.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "acquired",
+      "acquires",
+      "has acquired",
+      "will acquire"
+    ],
+    [
+      "The observatory missed its first scheduled broadcast because of a storm. Since that single interruption, however, it ___ a live image every evening right up to the present.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "has transmitted",
+      "had transmitted",
+      "will transmit",
+      "transmits"
+    ]
+  ],
+  "try": [
+    "Last spring, the village orchestra ___ its first concert outdoors. More than a hundred people attended, including several neighbors who listened from their balconies.",
+    "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "gave",
+    "gives",
+    "has given",
+    "will give"
+  ]
+}
