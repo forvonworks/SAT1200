@@ -17,6 +17,8 @@ def screen(ids):
         assert [int(r[0]) for r in rows[2:]]==list(range(1,46)),n
         for (i,answer,reason,other),letter in zip(rows,letters):
             assert answer==letter and reason.strip() and other.strip(),(n,i)
+            rejected=set(re.findall(r'\b[A-D]\b',other))
+            assert set('ABCD')-{letter} <= rejected,(n,i)
         for word,_,_ in vocab(n):
             w=word.casefold().strip()
             assert w not in words,(n,w,words.get(w))

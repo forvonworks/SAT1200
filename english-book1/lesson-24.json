@@ -1,0 +1,392 @@
+{
+  "title": "Supporting a Claim with a Finding",
+  "definition": "A writer proposes an explanation or prediction. When the question asks for support, choose the result that would give you the strongest reason to believe that particular claim.",
+  "steps": [
+    "Find the claim and mark whose claim it is. Keep any limits on who, where or when.",
+    "Predict what you would observe if the claim held. Name the comparison and the outcome.",
+    "Assume each finding is true. Choose the one that favors the claim most clearly over another explanation."
+  ],
+  "worked": [
+    "A librarian wonders why some visitors leave without finding a book. She predicts that adding **pictures to shelf signs** will help ~first-time visitors~ locate a particular section **more quickly**.",
+    "Which finding, if true, would most directly support the librarian’s prediction?",
+    "New visitors reached the requested section sooner with illustrated signs than with text alone.",
+    "Regular visitors recalled more titles after the pictures were added.",
+    "First-time visitors spent longer choosing a book after reaching the right shelf.",
+    "New visitors reached the section equally quickly under either sign system."
+  ],
+  "notes": [
+    "The librarian is asking about first-time visitors finding a section, not regular visitors choosing books.",
+    "Compare search times with and without pictures. Expect a shorter search with pictures.",
+    "New visitors reached the section sooner with illustrated signs. Equal search times would give no advantage to pictures."
+  ],
+  "practice": [
+    [
+      "A team investigating city temperatures proposes that pale paving stones stay cooler in direct sunlight than dark ones. The team measures stones of both colors in a sunny plaza.",
+      "Which finding, if true, would most directly support the team’s proposal?",
+      "The pale stones had lower surface temperatures at midday.",
+      "The dark stones were cooler throughout the afternoon.",
+      "The two colors warmed to the same temperature at noon.",
+      "The pale stones occupied most of the plaza’s sunny area."
+    ],
+    [
+      "A theater company suspects that programs with small illustrations of the characters will help audiences remember who is related to whom. It distributes two versions of a program at random.",
+      "Which finding, if true, would most directly support the company’s hypothesis?",
+      "Readers of the illustrated version identified more family relationships correctly.",
+      "Readers of both versions recalled the same number of family ties.",
+      "Readers of the plain version more often identified the main character’s cousin.",
+      "Readers of the illustrated version remembered more details of the costumes."
+    ],
+    [
+      "An orchard owner believes that a new variety of plum ripens earlier than the variety she already grows. Both varieties are planted along the same slope and receive equal amounts of water.",
+      "Which finding, if true, would most directly support the orchard owner’s belief?",
+      "The new variety was ready to harvest two weeks before the old one.",
+      "The new variety produced more fruit per tree throughout the orchard.",
+      "Both varieties reached peak ripeness during the same week.",
+      "Fruit on the older variety softened while the new plums were still green."
+    ],
+    [
+      "A historian argues that residents of a village were making roof tiles locally by 1700. Roof tiles found on several surviving homes might instead have arrived from a factory along the coast.",
+      "Which finding, if true, would most directly support the historian’s argument?",
+      "A village kiln dated to 1680 contained broken roof tiles fused together during firing.",
+      "Records of local tile production first appear in the nineteenth century.",
+      "A village account book lists shipments of coastal roof tiles in 1690.",
+      "An eighteenth-century sketch shows tiled roofs throughout the village."
+    ],
+    [
+      "Several students propose that a thin layer of wool slows the cooling of hot drinks. They fill two identical cups with equally hot tea, wrap one in wool and leave the other uncovered.",
+      "Which finding, if true, would most directly support the students’ proposal?",
+      "After ten minutes the wrapped cup contained warmer tea.",
+      "After ten minutes both drinks had reached room temperature.",
+      "The unwrapped cup retained more heat over the test period.",
+      "The two cups began to lose heat as soon as the tea was poured."
+    ],
+    [
+      "A designer thinks that wider spacing between the buttons on a ticket machine will reduce accidental selections. She asks volunteers to purchase tickets using two versions of the screen.",
+      "Which finding, if true, would most directly support the designer’s prediction?",
+      "Volunteers tapped fewer unintended buttons on the more widely spaced screen.",
+      "Volunteers took longer to find the price on the more widely spaced screen.",
+      "The two screens produced equal numbers of selection errors.",
+      "Volunteers more often chose the wrong station when buttons were farther apart."
+    ],
+    [
+      "A biographer suggests that a novelist began planning a sequel before the first novel reached bookstores in June. The biographer examines a collection of the novelist’s dated notebooks.",
+      "Which finding, if true, would most directly support the biographer’s suggestion?",
+      "An April entry outlines a second novel continuing the first novel’s final scene.",
+      "A July entry describes a bookseller’s request for more copies of the first novel.",
+      "A May entry lists possible revisions to the first novel’s opening chapter.",
+      "An August entry describes the first idea the novelist had ever had for a sequel."
+    ],
+    [
+      "People often hear a hollow sound when tapping a melon. A grower predicts that this sound will occur more frequently in ripe melons than in unripe ones from the same field.",
+      "Which finding, if true, would most directly support the grower’s prediction?",
+      "A larger share of ripe melons than unripe ones sounded hollow.",
+      "The largest melons made the loudest sounds regardless of ripeness.",
+      "Hollow sounds occurred equally often in the two groups.",
+      "An especially small share of ripe melons sounded hollow compared with unripe ones."
+    ],
+    [
+      "At a park, benches face either a pond or a path. A landscape student predicts that people who sit facing the pond will stay seated longer on average than people who sit facing the path.",
+      "Which finding, if true, would most directly support the student’s prediction?",
+      "The mean visit lasted twelve minutes at pond benches and seven at path benches.",
+      "More people chose path benches during the busiest hour of the day.",
+      "The mean visit lasted nine minutes at both sets of benches.",
+      "Visitors spent twice as long on average facing the path as facing the pond."
+    ],
+    [
+      "A language teacher proposes that saying a new word aloud during study helps learners recall its meaning the following day. Half the class reads a list silently and half reads the same list aloud.",
+      "Which finding, if true, would most directly support the teacher’s proposal?",
+      "The next day the aloud group supplied more correct definitions per student.",
+      "The silent group remembered more meanings on the following day.",
+      "Both groups supplied the same number of correct definitions per student the next day.",
+      "The aloud group pronounced more words correctly during the study session."
+    ],
+    [
+      "An art conservator proposes that a painting of a harbor originally included a tower that the artist later covered with a layer of clouds. The conservator examines the order of paint layers.",
+      "Which finding, if true, would most directly support the conservator’s proposal?",
+      "An image of a tower lies beneath the paint forming the clouds.",
+      "A sketch of the harbor by a different artist includes a tower.",
+      "The clouds were painted directly on the bare canvas.",
+      "Lines forming a tower were added on top of the completed clouds."
+    ],
+    [
+      "A postal service tests a brighter ink for printing addresses on envelopes. Managers predict that its automatic scanner will read a greater share of addresses correctly with the brighter ink.",
+      "Which finding, if true, would most directly support the managers’ prediction?",
+      "The scanner made fewer errors per thousand addresses in bright ink.",
+      "The scanner processed envelopes at the same speed with either ink.",
+      "The scanner rejected a larger fraction of addresses printed in bright ink.",
+      "The two inks yielded identical accuracy rates across the test batches."
+    ],
+    [
+      "A geologist suggests that pebbles from a nearby stream were used in the floor of an ancient courtyard. The stream contains a distinctive green stone absent from the other known local sources.",
+      "Which finding, if true, would most directly support the geologist’s suggestion?",
+      "Many courtyard pebbles match the green stone from the stream.",
+      "The courtyard contains only stone typical of a distant quarry.",
+      "The courtyard pebbles vary widely in size and shape.",
+      "The streambed contains less green stone now than it did a century ago."
+    ],
+    [
+      "A coach believes that a brief walk between practice rounds helps archers improve their accuracy. She compares a walking group with a seated group whose members started with similar scores.",
+      "Which finding, if true, would most directly support the coach’s belief?",
+      "The walkers hit the center more often than the seated archers in the next round.",
+      "The two groups hit the center equally often in the next round.",
+      "The walkers completed the next round in less time than the seated archers.",
+      "The seated archers hit the center more often in the next round than the walkers."
+    ],
+    [
+      "A city replaced several printed bus schedules with displays showing expected arrival times. A planner predicts that passengers at these stops will now ask drivers fewer questions about when buses arrive.",
+      "Which finding, if true, would most directly support the planner’s prediction?",
+      "Drivers reported fewer arrival inquiries per passenger at the updated stops.",
+      "Passengers at the updated stops asked more often about arrival times.",
+      "Drivers at updated stops spent less time explaining the cost of a monthly pass.",
+      "The number of arrival questions per passenger stayed steady at the updated stops."
+    ],
+    [
+      "A librarian credits a rise in evening attendance to new study lamps rather than to longer opening hours. Two branches extended their hours in March, but only the east branch added lamps.",
+      "Which finding, if true, would most directly support the librarian’s explanation?",
+      "During the original evening hours, visits rose only at the east branch.",
+      "At both branches, visits rose mainly during the additional hour.",
+      "The east branch attracted more readers than the other branch even before March.",
+      "Visitors at both branches checked out fewer books per evening after March."
+    ],
+    [
+      "A linguist suspects that the final sound of a word, rather than its first sound, guides how speakers of a language form plurals. She asks speakers to supply plurals for invented words.",
+      "Which finding, if true, would most directly support the linguist’s hypothesis?",
+      "Only matching endings reliably predicted a common plural marker.",
+      "Words with the same initial sound took one marker even when their endings differed.",
+      "Speakers reached the closest agreement on words with both the same initial and the same final sound.",
+      "Speakers used the same marker for every invented word, regardless of either sound."
+    ],
+    [
+      "A botanist proposes that wind moves pollen between two groups of grasses separated by a fence. She places traps along both sides of the fence to collect pollen unique to the western group.",
+      "Which finding, if true, would most directly support the botanist’s proposal?",
+      "Eastern traps collected western pollen chiefly when winds blew from west to east.",
+      "Western traps collected pollen from nearby grasses even on completely still days.",
+      "Eastern traps contained western pollen only during strong winds blowing toward the west.",
+      "Pollen production in both groups peaked during the same week in May."
+    ],
+    [
+      "A historian thinks a coastal settlement began exporting glass before it began producing glazed pottery. Dated layers at its port contain shipping records and waste from workshops.",
+      "Which finding, if true, would most directly support the historian’s account of the sequence of events?",
+      "Records of glass exports precede the earliest local waste from glazed pottery production.",
+      "Glass imports began decades before potters first advertised their wares at the port.",
+      "The earliest shipments of glass left the port soon after a local pottery workshop opened.",
+      "The first pottery exports and the first glass exports are recorded in the same year."
+    ],
+    [
+      "A company tests a textured grip on a tool. An engineer argues that the grip improves control specifically when hands are wet. Volunteers use smooth and textured versions with dry hands and again with wet hands.",
+      "Which finding, if true, would most directly support the engineer’s claim?",
+      "The textured grip reduced slips with wet hands but not with dry ones.",
+      "The grip reduced slips by the same amount with wet and dry hands.",
+      "Volunteers with wet hands dropped both versions equally often.",
+      "The grip reduced slips only in trials conducted with dry hands."
+    ],
+    [
+      "A curator suspects that two sketches attributed to different artists came from the same sketchbook. Many artists in the region bought identical paper, so the curator looks beyond paper type.",
+      "Which finding, if true, would most directly support the curator’s hypothesis?",
+      "The sheets fit two torn stubs in one surviving binding.",
+      "The sketches use a paper stock sold in several neighboring towns.",
+      "The sheets bear watermarks from mills operating a century apart.",
+      "Both sketches depict the same bridge from different positions on the riverbank."
+    ],
+    [
+      "A reading researcher predicts that headings help readers locate facts after a first reading without necessarily improving their memory. Participants read identical reports with or without headings.",
+      "Which finding, if true, would most directly support the researcher’s prediction?",
+      "Readers with headings found facts faster on review but recalled no more facts unaided.",
+      "Readers with headings recalled more facts unaided but took longer to locate them in the report.",
+      "Both groups found facts equally quickly when allowed to consult the report again.",
+      "Readers with headings finished the initial reading sooner but needed more time to locate specific facts."
+    ],
+    [
+      "Two bands of dark sediment appear on opposite sides of a valley. A geologist believes that a single flood deposited both bands, even though the river now runs far from one of the sites.",
+      "Which finding, if true, would most directly support the geologist’s interpretation?",
+      "The bands share a rare upstream mineral mix and a narrow date range.",
+      "The bands share a color common to sediments deposited throughout the region over many centuries.",
+      "The bands contain the same river minerals but were deposited several centuries apart.",
+      "One band contains only windblown dust and the other contains gravel typical of the river."
+    ],
+    [
+      "A director suspects that a pause before the last line of a comic scene increases laughter, independently of the actor delivering it. Two actors each perform the scene with and without the pause for comparable audiences.",
+      "Which finding, if true, would most directly support the director’s hypothesis?",
+      "Each actor drew more laughter with the pause than without it.",
+      "One actor drew more laughter than the other regardless of whether either actor paused.",
+      "The pause increased laughter for one actor but reduced it just as much for the other.",
+      "Each actor drew the same amount of laughter in both versions of the scene."
+    ],
+    [
+      "An economist argues that the arrival of a rail line lowered the cost of shipping grain more than the cost of shipping wool from a valley. She compares charges per ton over the same route.",
+      "Which finding, if true, would most directly support the economist’s argument?",
+      "Grain charges fell by eight coins per ton while wool charges fell by two.",
+      "Wool cost less to ship than grain both before and after the railway opened.",
+      "The cost of shipping each product declined by five coins per ton.",
+      "Grain charges fell by three coins per ton while wool charges fell by six."
+    ],
+    [
+      "A researcher suggests that the timing of a reminder matters for returning borrowed equipment. She predicts that a message on the due date works better than the same message a week earlier.",
+      "Which finding, if true, would most directly support the researcher’s prediction?",
+      "Randomly assigned borrowers who got the later message returned a larger share of items on time.",
+      "Borrowers who got either reminder returned the same proportion of items on time.",
+      "Borrowers who got the early message were more likely to meet the deadline than those reminded later.",
+      "Most items returned on time by borrowers without reminders were inexpensive."
+    ],
+    [
+      "An archaeologist suggests that a group of clay objects served as weights for fishing nets rather than as ornaments. The objects have grooves that could have held either a net cord or a decorative string.",
+      "Which finding, if true, would most directly support the archaeologist’s suggestion?",
+      "Several objects remain tied at regular intervals along the lower edge of a preserved net.",
+      "Several objects show polished grooves where a string rubbed against the clay.",
+      "A group of objects forms a pattern around the neck of a buried person.",
+      "A local clay source supplied material for both fishing vessels and household decorations."
+    ],
+    [
+      "A city planted hedges beside some playgrounds to reduce noise from traffic. A planner predicts that any reduction will be most noticeable near the road, since sound from other sources dominates farther away.",
+      "Which finding, if true, would most directly support the planner’s prediction?",
+      "Noise fell more at the near edge than at the far edge under similar traffic.",
+      "After planting, the roadside edge remained noisier than the far edge, as it had been before.",
+      "Noise declined by the same amount across the playground at comparable traffic levels.",
+      "At the same traffic volume, noise fell mainly in areas farthest from the road."
+    ],
+    [
+      "A critic suggests that a poet gradually replaced references to public ceremonies with images of domestic routines. An editor compares collections of similar length published at the beginning and end of the poet’s career.",
+      "Which finding, if true, would most directly support the critic’s suggestion?",
+      "Later volumes show fewer parades and more family meals.",
+      "Early and late volumes devote equal space to festivals and to cooking at home.",
+      "Images of household work decline as descriptions of public gatherings become more common.",
+      "Both public speeches and household tasks appear less often in the late volumes."
+    ],
+    [
+      "A park studies how a new footbridge affects walkers who formerly used a narrow trail through a meadow. A ranger predicts that the bridge redirects existing walkers rather than attracting additional visitors.",
+      "Which finding, if true, would most directly support the ranger’s prediction?",
+      "Meadow use fell by roughly the increase in bridge use, while total park entries held steady.",
+      "Bridge crossings rose, meadow traffic held steady and park entries grew by a similar amount.",
+      "Park entries fell sharply while the number of walkers using the meadow remained unchanged.",
+      "Walkers used the bridge and the meadow more often as total attendance increased."
+    ],
+    [
+      "A scientist suspects that a lake’s shallow northern bay warms faster over the first four weeks of spring than its deep southern bay. She records water temperatures at the same depth below the surface each week during the thaw.",
+      "Which finding, if true, would most directly support the scientist’s hypothesis?",
+      "Starting even, the north gained twice as many degrees in four weeks.",
+      "The northern bay began warmer and maintained the same lead throughout the four weeks.",
+      "The southern bay gained more degrees than the northern bay during the same period.",
+      "Both bays warmed by three degrees each week before reaching their summer temperatures."
+    ],
+    [
+      "A potter claims that covering a bowl while it dries prevents cracking by slowing water loss. A rival explanation is that the cover protects the bowl from dust. Researchers can vary humidity and filter dust independently.",
+      "Which finding, if true, would most directly support the potter’s explanation over the rival explanation?",
+      "In filtered air, matching the slow drying rate also protected uncovered bowls.",
+      "In a dry, dusty room, covered bowls lost less water and cracked less than uncovered bowls.",
+      "With drying times held equal, dusty bowls cracked more often than bowls in dust-free air.",
+      "Covered bowls accumulated less surface dust than uncovered bowls when the clay dried slowly."
+    ],
+    [
+      "An art historian argues that painters in a workshop reused a perforated paper pattern to transfer a design, rather than copying a finished painting by eye. Powder pushed through holes in such a pattern would leave dots beneath the paint.",
+      "Which finding, if true, would most directly support the historian’s argument?",
+      "Under several paintings, unevenly spaced dots trace the same outline with identical gaps.",
+      "The paintings show figures with similar poses but slightly different facial expressions.",
+      "Workshop accounts list purchases of paper, charcoal and pigments for a variety of purposes.",
+      "Each painting shows a continuous pencil outline at a different scale beneath the paint."
+    ],
+    [
+      "An economist proposes that a market’s longer opening hours benefited workers with fixed schedules by allowing them to shop later, without increasing how much they bought each week. She compares receipts linked to individual shoppers before and after the change.",
+      "Which finding, if true, would most directly support the economist’s proposal?",
+      "Fixed-schedule workers shifted purchases into the extra hours while weekly quantities held steady.",
+      "Weekly sales rose as fixed-schedule workers added evening purchases to their usual daytime orders.",
+      "Evening shoppers bought smaller baskets than daytime shoppers after the hours changed.",
+      "Flexible-schedule workers continued to purchase about the same quantities during regular hours."
+    ],
+    [
+      "A zoologist suspects that birds avoid a brightly painted feeder because its color is unfamiliar rather than because it is bright. She raises two groups with equally bright feeders, one orange and one blue, then offers each group both colors.",
+      "Which finding, if true, would most directly support the zoologist’s hypothesis?",
+      "Each group chose its familiar color, even when the feeders exchanged positions.",
+      "Both groups favored orange when the two colors were offered side by side.",
+      "Both groups chose a new dull feeder over either brightly painted one.",
+      "Each group returned to its usual feeding location regardless of the feeder there."
+    ],
+    [
+      "An editor argues that a disputed paragraph entered a travel narrative during copying, after the manuscript had split into two lines of descent. The editor believes a marginal comment in one line became part of the main text in later copies of that line.",
+      "Which finding, if true, would most directly support the editor’s account?",
+      "One branch lacks the paragraph, while the other shows it first in a margin and later in the text.",
+      "Both branches include the paragraph as ordinary text in their earliest surviving manuscripts.",
+      "The paragraph appears in the margins of late copies in both branches but in neither main text.",
+      "Both branches place the paragraph in the body of the narrative before later scribes move it to a margin."
+    ],
+    [
+      "A researcher suspects that visitors to an exhibition remember unusual objects better only when those objects contrast with otherwise similar neighbors. The same rare instrument appears either among common violins or in a group of equally unusual instruments.",
+      "Which finding, if true, would most directly support the researcher’s hypothesis?",
+      "Visitors recognized the rare instrument more often after seeing it among common violins.",
+      "Visitors spent more time in the room filled with unusual instruments than in the violin room.",
+      "Recognition of the rare instrument was equally high in the two arrangements.",
+      "Visitors recognized the instrument best after viewing several other unusual instruments."
+    ],
+    [
+      "A historian thinks a district’s apparent loss of weavers in a census reflects a change in how trades were recorded. The later census listed only a person’s main occupation, whereas the earlier one also listed secondary work.",
+      "Which finding, if true, would most directly support the historian’s explanation?",
+      "Most missing weavers appear as farmers but still sell cloth they weave themselves.",
+      "The later census lists fewer weavers in districts where several weaving workshops had closed.",
+      "Some weavers listed in both censuses earned more from cloth sales than from farming.",
+      "The earlier census overlooked farmers who sold small amounts of cloth at village markets."
+    ],
+    [
+      "A materials scientist suspects that a coating strengthens rope by preventing individual strands from sliding against one another. A colleague suggests that the treatment instead strengthens the fibers themselves. The team tests both loose fibers and ropes woven from them.",
+      "Which finding, if true, would most directly support the materials scientist’s explanation over the colleague’s?",
+      "Coating increased rope strength and reduced internal slipping without changing loose fiber strength.",
+      "Individual fibers gained as much strength as ropes, while sliding within the ropes remained unchanged.",
+      "Coated rope supported heavier loads than untreated rope in several tests at different temperatures.",
+      "The coating reduced movement within the rope but left the maximum load it could carry unchanged."
+    ],
+    [
+      "A critic argues that a novelist uses formal titles to signal emotional distance even between relatives of equal rank. A second critic thinks titles simply reflect the public setting of a conversation. The critics examine scenes involving two sisters.",
+      "Which finding, if true, would most directly support the first critic’s interpretation?",
+      "Alone together, the sisters use titles after a quarrel and first names after making peace.",
+      "The sisters use formal titles in court and first names at home throughout their disagreement.",
+      "The sisters use titles to address a senior official in both public and private conversations.",
+      "The sisters switch to titles when an audience arrives, although their feelings remain unchanged."
+    ],
+    [
+      "A city tracks weekly food waste at a restaurant where each customer orders one meal. A researcher predicts that offering smaller portions on request reduces waste per customer even if total waste increases when a restaurant serves more people.",
+      "Which finding, if true, would most directly support the researcher’s prediction?",
+      "After the change, meals served doubled while the weight of scraps rose by a quarter.",
+      "After the change, both scraps and meals served rose by exactly the same proportion.",
+      "After the change, meals served rose by a quarter while the weight of scraps doubled.",
+      "After the change, fewer diners ordered large portions but scraps per meal stayed constant."
+    ],
+    [
+      "A museum credits a new audio guide with increasing time spent studying objects. An evaluator suggests that the added minutes reflect closer observation, not merely longer recordings. Each recording ends with a prompt to locate a detail that the guide has not described.",
+      "Which finding, if true, would most directly support the evaluator’s suggestion?",
+      "After playback, listeners stayed and later recognized more unmentioned details than readers did.",
+      "Listeners stayed through the recording but usually left the gallery as soon as the narration ended.",
+      "Visitors remembered more of the dates spoken in the recording than visitors who read the labels did.",
+      "The increase in time at each object closely matched the duration of its new recording."
+    ],
+    [
+      "A linguist suspects that young speakers are adopting a shortened greeting from friends rather than changing their speech simply as they mature. She follows students of the same age who move between schools with different greeting customs.",
+      "Which finding, if true, would most directly support the linguist’s hypothesis?",
+      "Movers adopted the shorter greeting most often when their new friends already used it.",
+      "Most students began using the shorter form at the same age regardless of their friends’ habits.",
+      "Older students used the short greeting more often than younger ones in the first year surveyed.",
+      "Movers kept using the form common at their old school despite hearing a different form daily."
+    ],
+    [
+      "An engineer suggests that a ventilation system cools a building chiefly by drawing in cold air overnight. Another proposes that the system works mainly by moving air around indoors. The team can seal outdoor vents while keeping indoor air circulating at the same speed.",
+      "Which finding, if true, would most directly support the first engineer’s explanation?",
+      "Sealing the vents on cold nights largely eliminated the drop in indoor temperature before dawn.",
+      "The building cooled just as much on cold nights when the vents were sealed as when they were open.",
+      "Operating the system on cold nights cooled rooms more than switching it off entirely did.",
+      "Cooling varied closely with indoor fan speed even on nights when no outdoor air entered."
+    ],
+    [
+      "An archaeologist argues that an ancient road was repaired in short sections by nearby communities rather than resurfaced all at once by a central crew. A quarry near each community supplied stone distinguishable by its mineral content.",
+      "Which finding, if true, would most directly support the archaeologist’s argument?",
+      "Adjacent sections use different local stone and contain repair layers dated decades apart.",
+      "The earliest road surface contains stone from several quarries mixed evenly along its length.",
+      "All repair layers date to a single season and use stone from the same distant quarry.",
+      "The road connects villages with access to stone and others where no quarry has been identified."
+    ]
+  ],
+  "try": [
+    "A baker suspects that resting dough before shaping it makes the dough easier to stretch. She divides a batch in half and shapes one half immediately, leaving the other covered for an hour.",
+    "Which finding, if true, would most directly support the baker’s hypothesis?",
+    "The rested dough stretched farther before tearing than the freshly mixed dough.",
+    "The two halves reached the same length before tearing.",
+    "The freshly mixed dough produced a loaf with a darker crust.",
+    "The rested dough required more force to stretch the same distance."
+  ]
+}

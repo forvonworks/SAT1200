@@ -1,6 +1,6 @@
 # Book 1 production checkpoint
 
-**23/28** standalone lessons checked. Next unfinished lessons, in order: 24, 25, 26, 27, 28. Resume with the first missing number. Additional sources may be in parallel review locally.
+**26/28** standalone lessons checked. Next unfinished lessons, in order: 27, 28. Resume with the first missing number. Additional sources may be in parallel review locally.
 
 Checked means content review, final option mapping, whole-item checks, full rendering and visual spot-check. [Teacher answer sheet](ANSWER-SHEET.md) · [Standards and audit](../research/english/book1-item-quality.md).
 
@@ -29,3 +29,6 @@ Checked means content review, final option mapping, whole-item checks, full rend
 | 21 | [Function of a passage part](lesson-21.pdf) | [JSON](lesson-21.json) | [TSV](vocab/21.tsv) | 9 |
 | 22 | [Overall Structure](lesson-22.pdf) | [JSON](lesson-22.json) | [TSV](vocab/22.tsv) | 12 |
 | 23 | [Evidence from a quotation](lesson-23.pdf) | [JSON](lesson-23.json) | [TSV](vocab/23.tsv) | 10 |
+| 24 | [Supporting a Claim with a Finding](lesson-24.pdf) | [JSON](lesson-24.json) | [TSV](vocab/24.tsv) | 10 |
+| 25 | [Challenging a Claim with a Finding](lesson-25.pdf) | [JSON](lesson-25.json) | [TSV](vocab/25.tsv) | 10 |
+| 26 | [Testing a claim against data](lesson-26.pdf) | [JSON](lesson-26.json) | [TSV](vocab/26.tsv) | 15 |

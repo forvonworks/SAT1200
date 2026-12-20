@@ -1,0 +1,392 @@
+{
+  "title": "Challenging a Claim with a Finding",
+  "definition": "When a question asks which finding would weaken a claim, test the explanation against evidence. A finding can cast doubt on a claim without disproving it completely.",
+  "steps": [
+    "Identify the claim and its limits.",
+    "Predict what should happen if the claim is right.",
+    "Look for the opposite result, a rival cause or a flaw in how the outcome was measured."
+  ],
+  "worked": [
+    "The director of a museum thinks a **blue border** helps visitors notice a label. She predicts that visitors will read ~more labels~ with blue borders than with gray borders when the wording and position are identical.",
+    "Which finding, if true, would most directly weaken the claim in the text?",
+    "Visitors read twice as many gray-bordered labels as blue-bordered ones.",
+    "Visitors spent more time at cases with blue-bordered labels.",
+    "Visitors preferred large lettering on labels of either color.",
+    "Visitors read more blue-bordered labels than gray-bordered ones."
+  ],
+  "notes": [
+    "The director singles out the blue border, keeping wording and position fixed.",
+    "If blue helps, the count of labels read should be higher for blue than for gray.",
+    "Twice as many gray labels were read. Time at a case does not measure how many labels visitors read."
+  ],
+  "practice": [
+    [
+      "A chef suspects that chilling onions before cutting them reduces the number of tears cooks shed. Her assistants cut equal portions of chilled and unchilled onions from the same harvest.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Cooks shed more tears while cutting the chilled onions.",
+      "The chilled onions caused fewer cooks to tear up.",
+      "All cooks needed the same time to slice both portions.",
+      "The unchilled onions felt softer under the knife."
+    ],
+    [
+      "Researchers predict that chicks will follow a moving model more often when it makes a ticking sound. Each chick sees the same model moving at the same speed with and without the sound.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "More chicks followed the model when it was silent.",
+      "Chicks approached the ticking model from farther away.",
+      "The ticking sound was audible throughout the enclosure.",
+      "Some chicks followed the model on both occasions."
+    ],
+    [
+      "A library has doubled the number of chairs in its reading room. The librarian believes the extra chairs will increase the average number of people using the room at noon during the school term.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Mean noon use fell relative to the same term last year.",
+      "The room attracted more people at noon than it used to.",
+      "Many students sat in the new chairs during afternoon breaks.",
+      "The new chairs occupied space once devoted to displays."
+    ],
+    [
+      "A potter thinks a second coat of glaze will make tiles less likely to stain. She prepares two equal sets of identical tiles, coats one set twice and the other once, and spills tea on every tile.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "More tiles with two coats retained stains after washing.",
+      "The tiles with one coat showed darker stains after washing.",
+      "Both sets of tiles had similar colors before the spill.",
+      "The second coat made the surface of the tiles smoother."
+    ],
+    [
+      "An orchestra conductor predicts that musicians will make fewer errors playing an unfamiliar piece from cream paper than from white paper. Players are randomly assigned one of the two versions.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Players using white paper made fewer mistakes on average.",
+      "Players using cream paper skipped fewer notes on average.",
+      "Several players normally used music printed on white paper.",
+      "The cream paper reflected less light toward the players."
+    ],
+    [
+      "A station planner predicts that replacing words with arrows on signs will shorten the time first-time passengers need to locate the tram stop. She arranges trials with two groups of newcomers.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "The group using arrows took longer to find the stop.",
+      "The group using arrows reached the stop more quickly.",
+      "Members of both groups had ridden trams in other cities.",
+      "Most regular riders were already familiar with the signs."
+    ],
+    [
+      "A scientist believes that moths will land more often on striped fabric than on plain fabric. She hangs equal areas of each fabric side by side and switches their positions each night.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Plain fabric received more landings in both positions.",
+      "Striped fabric received more landings on most nights.",
+      "Landings on both fabrics peaked shortly after sunset.",
+      "Many moths circled both fabrics before settling down."
+    ],
+    [
+      "A bookshop owner thinks customers will buy more poetry books if the books are displayed near the entrance rather than at the back. She tests each arrangement for four weeks, switching between them weekly.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Weekly poetry sales averaged less with the entrance display.",
+      "More poetry books sold during weeks with the entrance display.",
+      "Sales of novels peaked in the last week of the trial.",
+      "Customers often stopped to examine books near the entrance."
+    ],
+    [
+      "A sports coach expects runners to complete a short course faster on a track surfaced with rubber than on one surfaced with clay. Each runner covers both courses after equal rest.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Every runner took less time on clay than on rubber.",
+      "Most runners recorded their fastest times on rubber.",
+      "Runners reported that the rubber felt softer underfoot.",
+      "Both surfaces remained dry during the timed runs."
+    ],
+    [
+      "A botanist predicts that seeds exposed to music will germinate sooner than seeds kept in silence. She places seeds from one packet into identical trays and monitors the trays daily.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Seeds in silence sprouted two days earlier on average.",
+      "Seeds exposed to music began sprouting earlier on average.",
+      "Some seeds in each tray failed to sprout at all.",
+      "All trays received the same number of hours of daylight."
+    ],
+    [
+      "An engineer predicts that a fan will cool a closed metal box more rapidly if it blows across the lid rather than across the base. He tests both directions from the same starting temperature.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "The box cooled faster with air blowing across the base.",
+      "The box cooled more slowly with air blowing across the base.",
+      "The fan used equal power in the two test positions.",
+      "The lid and base reached room temperature in both trials."
+    ],
+    [
+      "A teacher expects students who hear a story twice to recall more character names than students who hear it once. Students are assigned at random to the two listening groups.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "The single reading produced a higher average name score.",
+      "The repeated reading produced a higher average name score.",
+      "The two groups gave similar descriptions of the setting.",
+      "Students in both groups remembered the main character."
+    ],
+    [
+      "A city engineer expects fewer cyclists to use the road once a separate trail opens beside it. She compares weekday bicycle counts on the road during the same season before and after the opening.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "The average weekday road count rose after the trail opened.",
+      "The average weekday road count fell after the trail opened.",
+      "The trail attracted more cyclists on weekends than on weekdays.",
+      "Several commuters used the trail for part of their journeys."
+    ],
+    [
+      "A baker suspects that freezing bread before slicing it will reduce the amount of crumbs produced. He slices identical fresh and frozen loaves with the same knife and weighs the crumbs.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Frozen loaves yielded a greater mass of crumbs per loaf.",
+      "Fresh loaves yielded a greater mass of crumbs per loaf.",
+      "Frozen loaves took longer to slice than fresh ones.",
+      "The loaves weighed the same amount before slicing."
+    ],
+    [
+      "A designer predicts that customers will rate a chair with a curved back as more comfortable than one with a flat back. Each customer sits in both chairs and rates comfort on the same scale.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "The flat back earned a higher average comfort rating.",
+      "The curved back earned a higher average comfort rating.",
+      "Customers preferred the appearance of the curved back.",
+      "Some customers gave the two designs identical ratings."
+    ],
+    [
+      "An archaeologist argues that settlers first brought a particular grain to an island in 900 CE. Grain remains are rare there, so the argument relies on the dates of just three excavated storage pits.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Sealed island graves from 750 CE held the grain.",
+      "Island tools dating to 920 CE bore traces of the grain.",
+      "Pits on the mainland held this grain as early as 700 CE.",
+      "The oldest of the three island pits was built around 900 CE."
+    ],
+    [
+      "A researcher suggests that a vine can attach to a wall only by inserting tiny roots into cracks. She grows vines against panels of several materials and examines the contact points under magnification.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Vines clung firmly to flawless glass without producing roots.",
+      "Roots extended into nearly every crack in the wooden panels.",
+      "Vines grew taller against rough brick than against smooth steel.",
+      "Roots were shorter in narrow cracks than in wider ones."
+    ],
+    [
+      "A historian attributes the loss of local ferry traffic entirely to the opening of a railway bridge. The old ticket office kept weekly records, but the dates on the bridge plans refer to proposed construction.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Ticket sales stopped before the bridge was announced.",
+      "Ferry traffic declined sharply the week the first trains crossed.",
+      "The bridge carried goods as well as passengers across the river.",
+      "Train tickets cost less than ferry tickets for much of the year."
+    ],
+    [
+      "A biologist argues that a frog locates prey by movement alone and cannot detect a motionless insect by smell. She conceals insects behind opaque screens in one of two otherwise identical chambers.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Frogs reliably found the chamber scented by motionless insects.",
+      "Frogs chose randomly when neither chamber received insect odors.",
+      "Frogs quickly approached moving insects when screens were removed.",
+      "Frogs followed moving models that had no detectable insect odor."
+    ],
+    [
+      "A museum dates a portrait to a painter’s apprenticeship, which ended in 1840. A conservator notes that cleaning can reveal hidden materials but also that later repairs sometimes add new paint.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "The original ground beneath all paint contains a pigment invented in 1850.",
+      "A repaired corner contains a varnish introduced commercially in 1860.",
+      "The frame bears a stamp from a workshop that opened in 1855.",
+      "The sitter wears a collar popular among apprentices in the 1830s."
+    ],
+    [
+      "A geologist proposes that a river deposited all the gravel on a terrace during a single flood. She notes that trees need several years to develop extensive root systems in newly deposited gravel.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Mature roots formed in lower gravel before burial by more gravel.",
+      "Gravel near the base was coarser than gravel near the surface.",
+      "All layers contained stones from the same upstream valley.",
+      "Trees growing above the gravel were younger than the proposed flood."
+    ],
+    [
+      "A researcher claims that students benefit from drawing maps only when they can look back at the drawings during a test. Students study the same route by drawing it or by reading its description twice.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "With all notes removed, drawers recalled more turns than readers.",
+      "With notes available, drawers recalled more turns than readers.",
+      "Drawers who kept their maps outperformed drawers who surrendered them.",
+      "Readers frequently consulted their descriptions when allowed to do so."
+    ],
+    [
+      "An ecologist argues that a coastal bird nests exclusively in living trees because only flexible branches can withstand high winds. She surveys nests after a week of storms, distinguishing active nests from abandoned ones.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Several broods survived the storms in nests on rigid dead trunks.",
+      "Most active nests occupied the flexible tips of living branches.",
+      "Old nests on fallen trunks contained no eggs or chicks.",
+      "Some live trees supporting nests lost branches during storms."
+    ],
+    [
+      "A publisher claims that shorter chapters increased sales of a revised handbook by attracting first-time readers. The publisher can distinguish first purchases from replacement purchases by matching orders to customer records.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Replacement orders accounted for the entire increase.",
+      "Sales to new customers rose while replacement sales stayed constant.",
+      "Returning buyers praised the new chapters in an online survey.",
+      "Many first-time buyers had borrowed a copy before purchasing one."
+    ],
+    [
+      "A physicist suggests that a faint noise in a detector occurs only while its cooling pump is moving. Because the pump can coast after it is switched off, researchers monitor its motion directly.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "The noise recurred hours after the pump stopped moving completely.",
+      "The noise persisted briefly while the pump slowed after shutdown.",
+      "The noise grew louder whenever the researchers accelerated the pump.",
+      "An identical pump in another building produced no audible sound."
+    ],
+    [
+      "A historian thinks a village adopted a festival from visiting sailors, whose first recorded visit was in 1720. The proposed borrowing requires the sailors to have practiced the festival before the villagers did.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Sailors first practiced the festival decades after the villagers did.",
+      "Village records describe a celebration the year after the sailors first arrived.",
+      "The sailors used a different name for the festival in their own language.",
+      "Both groups celebrated the festival at the start of the fishing season."
+    ],
+    [
+      "A scientist proposes that cooling below the freezing point causes cracks in a particular rock only when trapped water expands. Samples are dried under vacuum or soaked, then cooled while sensors track moisture and damage.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Verified dry samples cracked as often as wet ones on cooling.",
+      "Cracks in soaked samples widened just as the trapped water froze.",
+      "Some soaked samples survived cooling without any measurable damage.",
+      "Dry samples kept at room temperature showed no new cracks."
+    ],
+    [
+      "A linguist argues that children can learn a new label for a tool only by watching someone use it. Children hear invented names while viewing either demonstrations or still photographs of unfamiliar tools.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Children shown only photos matched labels to tools well above chance.",
+      "Children watching demonstrations matched labels more accurately than expected by chance.",
+      "Both groups recognized the names of several familiar household objects.",
+      "Children watching demonstrations often imitated the actions they saw."
+    ],
+    [
+      "A shipbuilder suggests that a hull coating saves fuel by reducing drag at high speeds. Two boats identical except for coating travel the same route at fixed high speed while instruments record both fuel use and drag.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "The coating cut fuel use even as drag rose.",
+      "The coated boat had lower drag and consumed less fuel.",
+      "Both boats experienced less drag when tested at low speed.",
+      "The coating remained intact throughout the high-speed trials."
+    ],
+    [
+      "A team claims that pollen from a distant forest reaches a lake exclusively by wind. A stream also runs from the forest to the lake. The team installs screened traps that admit water while excluding airborne particles.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Fresh forest pollen flowed through the screens into the lake.",
+      "Forest pollen accumulated in traps open to the air above the lake.",
+      "Pollen counts in the lake rose during strong winds from the forest.",
+      "No pollen was found in water flowing away from the forest elsewhere."
+    ],
+    [
+      "Students in a course with weekly quizzes retained more material than students in an earlier course. The instructor attributes the gain to retrieving answers from memory rather than to the extra study time that quizzes required.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "With study time matched, rereading produced the same gain as answering quizzes.",
+      "Students whose quizzes required recall outperformed classmates given completed quizzes to skim briefly.",
+      "Among students taking quizzes, those who studied longest scored highest.",
+      "Students who answered quizzes remembered more than students given no additional study time."
+    ],
+    [
+      "A lake became clearer after a fish that eats small grazing animals was removed. Researchers argue that more grazers survived and ate more algae, clearing the water. In the same season, sediment entering the lake declined.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Only lower sediment tracked clearer water. Grazer and algae counts held steady.",
+      "Areas with stable sediment levels gained grazers and lost algae after fish removal.",
+      "The largest declines in algae occurred where grazer populations grew most.",
+      "The removed fish ate more grazers in summer than in winter."
+    ],
+    [
+      "A curator suspects that exposure to daylight faded a tapestry along its upper edge. The tapestry hung beside a window, but restorers also used a solvent on parts of it. A diagram records which areas each treatment reached.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Only solvent-treated fibers faded, including those shielded from daylight.",
+      "Only exposed fibers faded, including those untouched by solvent.",
+      "The upper edge received both more light and more solvent than the center.",
+      "Untreated fibers stored in darkness retained their original color."
+    ],
+    [
+      "After a town introduced cheaper bus fares, traffic counters recorded fewer cars downtown. Officials conclude that drivers switched to buses. Road repairs simultaneously redirected some cars around the counters without preventing access to downtown.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Cars changed routes, but total entries at all downtown access points held steady.",
+      "Drivers who had purchased bus passes reported making fewer car trips downtown.",
+      "Passenger counts increased most on routes serving the downtown repair sites.",
+      "The original counters continued recording lower traffic until the repairs ended."
+    ],
+    [
+      "Birds visited feeders painted red more often than feeders painted green. Because red feeders stood closer to shrubs, a researcher swapped the colors at every site to test the claim that birds preferred red itself.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Visits remained concentrated near shrubs after those feeders became green.",
+      "Visits moved away from shrubs to the newly red feeders.",
+      "Before repainting, red feeders near shrubs had received the most visits.",
+      "Total visits to feeders of both colors remained constant across the swap."
+    ],
+    [
+      "Factories using a new filter reported fewer particle emissions per day. An engineer argues that the filter captures a larger share of particles, although factories also shortened shifts. Monitors can compare particles entering and leaving each filter.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "At equal inputs the same share escaped. Totals rose and fell with shift length.",
+      "At equal operating hours the new filters released fewer particles for identical inputs.",
+      "The factories reporting shorter shifts also reported lower daily particle totals.",
+      "During long shifts the new filters trapped a higher share than older filters did."
+    ],
+    [
+      "A critic argues that a novelist deliberately shortened sentences in the final chapters to quicken the pace. The surviving manuscript contains both the novelist’s original writing and changes made later by an editor using distinctive ink.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "The shortening of sentences toward the end appears only in the editor’s revisions.",
+      "The novelist’s drafts show a larger decline in sentence length than the published book does.",
+      "Readers describe the revised final chapters as more exciting than the opening chapters.",
+      "The editor changed roughly equal numbers of words in the opening and closing chapters."
+    ],
+    [
+      "A chemist argues that adding salt speeds a reaction by warming the mixture. Salt also changes the mixture’s electrical properties. A device allows investigators to remove any heat released while salt dissolves.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Salt worked just as well at a fixed temperature. Equivalent warming alone had no effect.",
+      "Removing the heat released by salt eliminated nearly all of the acceleration.",
+      "The electrical properties and temperature both changed when salt dissolved without cooling.",
+      "Warming the mixture without adding salt produced the same increase in reaction speed."
+    ],
+    [
+      "A wildlife team concludes that a species became more abundant after a logging ban because more individuals appeared in photographs. The team also switched to cameras that respond to smaller movements. Both camera types operated together for a month.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Only new cameras showed a rise, often recording animals that old cameras missed.",
+      "Old cameras recorded more individuals after the ban than before it at the same sites.",
+      "The two camera types registered the same individuals equally often during the overlap.",
+      "New cameras detected more animals at protected sites than at sites still being logged."
+    ],
+    [
+      "A company argues that employees completed forms faster because the new forms grouped related questions together. The redesign also removed several questions. Analysts prepared both grouped and ungrouped versions of the long and short forms.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Short forms were faster, but grouping made no difference at either length.",
+      "Grouped forms were faster at both lengths, especially when many questions remained.",
+      "The grouped short form took less time than the original ungrouped long form.",
+      "Employees preferred related questions together when asked to compare the two designs."
+    ],
+    [
+      "An astronomer attributes a periodic dip in a star’s measured brightness to a planet passing in front of it. A fault in the detector could instead reduce the recorded brightness of everything in a particular region of the sensor.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "The dip vanished from the original star and shifted to a new star in the same sensor area.",
+      "After repointing, the original star continued to show dips while nearby stars showed none.",
+      "Two independent observatories recorded dips in the same star at the same times.",
+      "Repeated measurements with the telescope fixed showed dips at regular intervals throughout the season."
+    ],
+    [
+      "A historian argues that a tax reduction increased the amount of wool produced in a district because registered output rose. Before the reduction, producers could save money by concealing part of their output from tax collectors.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Independent mill logs showed steady output as tax records caught up.",
+      "Mill logs and tax records show similar gains in output from the same farms.",
+      "Farmers reported fewer incentives to hide wool after the rate fell.",
+      "Registered output grew fastest among farms that received the largest tax reductions."
+    ],
+    [
+      "A psychologist proposes that matching background music at study and test improves recall because the familiar melody cues memory. In an earlier experiment, matched groups always heard quiet music and unmatched groups heard louder music during testing.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "At either volume matching gave no advantage, but all groups recalled more with quiet music.",
+      "Matching improved scores at both volumes, especially among listeners who recognized the melody.",
+      "The original matched group remembered more words than listeners tested in loud music.",
+      "Listeners identified familiar melodies equally well at both volumes after the recall task."
+    ],
+    [
+      "A plant breeder attributes a new variety’s larger harvest to its producing more flowers per plant. Each flower can produce one fruit, and harvest size is measured by counting mature fruits rather than weighing them.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "A higher share of fewer flowers matured, yielding more fruits.",
+      "The new variety produced more flowers with the same proportion reaching maturity.",
+      "Average fruit weight declined as the number of fruits per plant increased.",
+      "Removing half the flowers reduced the number of mature fruits in both varieties."
+    ],
+    [
+      "A researcher concludes that a translation made a play more humorous because audiences laughed more during translated performances. Those performances used a different cast. Both casts later performed both versions for comparable audiences fluent in both languages.",
+      "Which finding, if true, would most directly weaken the claim in the text?",
+      "Laughter varied by cast, but neither cast gained laughs in translation.",
+      "Both casts drew more laughter in translation, though one consistently drew more than the other.",
+      "Audiences rated the translated dialogue easier to understand than the original dialogue.",
+      "The cast originally assigned the translation drew the most laughter when performing it again."
+    ]
+  ],
+  "try": [
+    "A gardener claims that a layer of straw slows the drying of soil. She waters two identical outdoor beds equally and spreads straw over only one. She plans to measure soil moisture after three sunny days.",
+    "Which finding, if true, would most directly weaken the claim in the text?",
+    "The uncovered bed retained more moisture than the covered bed.",
+    "The covered bed lost less water than the uncovered bed.",
+    "The gardener found more worms in the bed covered with straw.",
+    "Both beds contained equally moist soil immediately after watering."
+  ]
+}

@@ -1,0 +1,1617 @@
+{
+  "title": "Testing a claim against data",
+  "definition": "When a prompt asks which data support or challenge a claim, an accurate number alone may be irrelevant. Connect the requested comparison to the right rows and columns.",
+  "steps": [
+    "Mark the direction of the prompt and the precise comparison in the claim.",
+    "Predict the pattern you need to see before scanning the choices.",
+    "Check the labels, units and comparison groups. Distinguish a count from a rate.",
+    "Test each surviving choice for accuracy and relevance to the entire claim."
+  ],
+  "worked": [
+    "To test the effect of tree cover, a designer monitored two identical park benches. She reports that **at 3 pm**, the bench ~under the trees was cooler~ than the one in full sun.",
+    "Which choice best describes data from the table that support the claim?",
+    "At 3 pm the bench in shade measured 27°C and the one in sun 39°C.",
+    "At 9 am the bench in shade measured 20°C and the one in sun 23°C.",
+    "The bench in shade measured 20°C at 9 am and 27°C at 3 pm.",
+    "At 3 pm the bench in sun measured 27°C and the one in shade 39°C.",
+    {
+      "caption": "Bench surface temperatures (°C)",
+      "headers": [
+        "Location",
+        "9 am",
+        "3 pm"
+      ],
+      "rows": [
+        [
+          "Shade",
+          "20",
+          "27"
+        ],
+        [
+          "Sun",
+          "23",
+          "39"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "Support the claim about the two benches in the afternoon only.",
+    "The shaded bench should be cooler than the exposed bench at 3 pm.",
+    "Read the 3 pm column. Shade gives 27°C and sun gives 39°C.",
+    "Choose both afternoon readings, 27°C and 39°C. The morning values also favor shade but miss the target time."
+  ],
+  "practice": [
+    [
+      "A travel guide describes the two towns’ January weather. It identifies Port as the sunnier town that month, measured by the number of hours of sunshine.",
+      "Which choice best describes data from the table that support the claim?",
+      "In January Port had 114 hours of sunshine and Park had 108.",
+      "In December Port had 110 hours of sunshine and Park had 98.",
+      "Park recorded 98 hours in December and 108 in January.",
+      "Port recorded 114 hours in January and 110 in December.",
+      {
+        "caption": "Hours of winter sun",
+        "headers": [
+          "Town",
+          "December",
+          "January"
+        ],
+        "rows": [
+          [
+            "Park",
+            "98",
+            "108"
+          ],
+          [
+            "Port",
+            "110",
+            "114"
+          ]
+        ]
+      }
+    ],
+    [
+      "Two flower beds received equal amounts of water. A gardener suggests that water content changed very little in the bed under mulch compared with the bare bed.",
+      "Which choice best describes data from the table that support the claim?",
+      "Water fell 4 points under mulch versus 15 on bare soil.",
+      "Both beds began at 34% water content.",
+      "The bare bed finished at 30% water content.",
+      "The mulched bed lost 15 points and the bare bed lost 4.",
+      {
+        "caption": "Water loss by day 4",
+        "headers": [
+          "Site",
+          "Start (%)",
+          "End (%)",
+          "Loss (pts)"
+        ],
+        "rows": [
+          [
+            "Mulch",
+            "34",
+            "30",
+            "4"
+          ],
+          [
+            "Bare",
+            "34",
+            "19",
+            "15"
+          ]
+        ]
+      }
+    ],
+    [
+      "A restorer initially thought blue tiles outnumbered white tiles in every room with original tilework. A complete inventory of the three rooms allows that impression to be checked.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "The kitchen has 12 blue tiles and 19 white ones.",
+      "The porch has 35 blue tiles and 15 white ones.",
+      "The hall has 24 blue tiles and 16 white ones.",
+      "The kitchen has fewer blue tiles than the hall does.",
+      {
+        "caption": "Ceramic tiles by color",
+        "headers": [
+          "Room",
+          "Blue",
+          "White"
+        ],
+        "rows": [
+          [
+            "Hall",
+            "24",
+            "16"
+          ],
+          [
+            "Kitchen",
+            "12",
+            "19"
+          ],
+          [
+            "Porch",
+            "35",
+            "15"
+          ]
+        ]
+      }
+    ],
+    [
+      "Two bus routes were affected by road repairs near the railway station. An analyst reports that after the repairs, journeys on route 10 typically took less time than before.",
+      "Which choice best describes data from the table that support the claim?",
+      "The median for route 10 dropped from 26 minutes to 20.",
+      "The median for route 15 rose from 19 minutes to 21.",
+      "Before repairs, route 10 had a median of 26 minutes.",
+      "The median for route 10 rose from 20 minutes to 26.",
+      {
+        "caption": "Median journey time (min)",
+        "headers": [
+          "Bus",
+          "Before",
+          "After"
+        ],
+        "rows": [
+          [
+            "10",
+            "26",
+            "20"
+          ],
+          [
+            "15",
+            "19",
+            "21"
+          ]
+        ]
+      }
+    ],
+    [
+      "A museum must choose a printing ink that keeps at least 90% of its original color after exposure to bright light. The curator says that ink P meets this requirement.",
+      "Which choice best describes data from the table that support the claim?",
+      "Ink P retained 93% of its color.",
+      "Ink P lost 93% of its color.",
+      "Ink R retained 87% of its color.",
+      "Ink Q lost more color than ink R did.",
+      {
+        "caption": "Ink fading after exposure",
+        "headers": [
+          "Ink",
+          "Color retained (%)"
+        ],
+        "rows": [
+          [
+            "P",
+            "93"
+          ],
+          [
+            "Q",
+            "76"
+          ],
+          [
+            "R",
+            "87"
+          ]
+        ]
+      }
+    ],
+    [
+      "An observer suspects that the number of nests on the cliff itself increased every year during the survey. Nests at the base of the cliff were counted separately.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "Cliff nests fell from 19 to 15 after 2022.",
+      "On the cliff, the count rose from 17 in 2021 to 19 in 2022.",
+      "At the base, the count grew from 8 to 14 over the survey.",
+      "In 2023 the cliff held 15 nests and its base held 14.",
+      {
+        "caption": "Number of nests observed",
+        "headers": [
+          "Year",
+          "Cliff",
+          "Cliff base"
+        ],
+        "rows": [
+          [
+            "2021",
+            "17",
+            "8"
+          ],
+          [
+            "2022",
+            "19",
+            "12"
+          ],
+          [
+            "2023",
+            "15",
+            "14"
+          ]
+        ]
+      }
+    ],
+    [
+      "A theater manager describes how people bought tickets for the dance performance. She says that more of those tickets were bought in person than online.",
+      "Which choice best describes data from the table that support the claim?",
+      "Dance sold 72 at the door versus 65 online.",
+      "For the play, 90 tickets sold online and 55 at the door.",
+      "Dance accounted for 65 of the online sales.",
+      "At the door, 72 dance tickets and 55 play tickets sold.",
+      {
+        "caption": "Morning ticket sales",
+        "headers": [
+          "Show",
+          "Online",
+          "At door"
+        ],
+        "rows": [
+          [
+            "Play",
+            "90",
+            "55"
+          ],
+          [
+            "Dance",
+            "65",
+            "72"
+          ]
+        ]
+      }
+    ],
+    [
+      "Three plant varieties grew under two light conditions. A researcher expected the average leaf to be longer in bright light for each variety in the trial.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "Variety B averaged 7 cm in low light and 5 cm in bright light.",
+      "Variety A averaged 6 cm in low light and 9 cm in bright light.",
+      "Variety C averaged 4 cm in low light and 8 cm in bright light.",
+      "In low light, variety A had longer leaves than variety C on average.",
+      {
+        "caption": "Average leaf length (cm)",
+        "headers": [
+          "Plant",
+          "Low light",
+          "Bright light"
+        ],
+        "rows": [
+          [
+            "A",
+            "6",
+            "9"
+          ],
+          [
+            "B",
+            "7",
+            "5"
+          ],
+          [
+            "C",
+            "4",
+            "8"
+          ]
+        ]
+      }
+    ],
+    [
+      "Volunteers tracked bottle refills in four one-hour periods beginning at the times listed. Their report identifies the noon period as the busiest of the four.",
+      "Which choice best describes data from the table that support the claim?",
+      "Noon led with 62 refills to the runner-up’s 40.",
+      "There were 25 refills at 8 am and 15 at 8 pm.",
+      "The noon period had fewer refills than the 4 pm period.",
+      "The 4 pm period had more refills than either 8 am or 8 pm.",
+      {
+        "caption": "Public fountain use",
+        "headers": [
+          "Time",
+          "Refills"
+        ],
+        "rows": [
+          [
+            "8 am",
+            "25"
+          ],
+          [
+            "Noon",
+            "62"
+          ],
+          [
+            "4 pm",
+            "40"
+          ],
+          [
+            "8 pm",
+            "15"
+          ]
+        ]
+      }
+    ],
+    [
+      "An editor recalls that all three speakers submitted longer recordings after revising their scripts. The durations of the first and second submissions are in the table.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "Both of Kai’s recordings lasted ten minutes.",
+      "Mina’s second recording lasted eleven minutes.",
+      "Luz went from seven minutes to twelve minutes.",
+      "Kai’s first recording was longer than Mina’s first.",
+      {
+        "caption": "Audio recording lengths (min)",
+        "headers": [
+          "Speaker",
+          "First",
+          "Second"
+        ],
+        "rows": [
+          [
+            "Mina",
+            "8",
+            "11"
+          ],
+          [
+            "Kai",
+            "10",
+            "10"
+          ],
+          [
+            "Luz",
+            "7",
+            "12"
+          ]
+        ]
+      }
+    ],
+    [
+      "An engineer reports that the gap between the volumes of rainwater collected in the two tanks was smaller in May than in April. Staff emptied both tanks at the end of each month.",
+      "Which choice best describes data from the table that support the claim?",
+      "A 15-liter gap in April fell to 3 in May.",
+      "The two tanks collected 48 and 33 liters in April.",
+      "The west tank collected 48 liters in May.",
+      "The east tank held less water than the west in April.",
+      {
+        "caption": "Rainwater collected (liters)",
+        "headers": [
+          "Month",
+          "West",
+          "East",
+          "Gap"
+        ],
+        "rows": [
+          [
+            "April",
+            "48",
+            "33",
+            "15"
+          ],
+          [
+            "May",
+            "42",
+            "39",
+            "3"
+          ]
+        ]
+      }
+    ],
+    [
+      "A new volunteer believes that every band color was used on more young birds than adult birds. The banding records show how many individuals were marked.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "Gold bands went to 22 adults and 15 young birds.",
+      "Green bands went to 16 adults and 28 young birds.",
+      "More young birds wore green bands than red ones.",
+      "There were 18 adults wearing red bands.",
+      {
+        "caption": "Bird band colors",
+        "headers": [
+          "Band",
+          "Adults",
+          "Young"
+        ],
+        "rows": [
+          [
+            "Red",
+            "18",
+            "23"
+          ],
+          [
+            "Gold",
+            "22",
+            "15"
+          ],
+          [
+            "Green",
+            "16",
+            "28"
+          ]
+        ]
+      }
+    ],
+    [
+      "A cook compared drying times for slices of two fruits cut to the same thickness. She found that pear slices needed more time than apple slices in either location.",
+      "Which choice best describes data from the table that support the claim?",
+      "Pears took 16 versus 12 hours indoors and 10 versus 8 outdoors.",
+      "Apples took twelve hours indoors and eight hours outdoors.",
+      "Pears took sixteen hours indoors and ten outdoors.",
+      "Indoors, pears took 12 hours and apples took 16.",
+      {
+        "caption": "Fruit drying times (hours)",
+        "headers": [
+          "Fruit",
+          "Indoors",
+          "Outdoors"
+        ],
+        "rows": [
+          [
+            "Apple",
+            "12",
+            "8"
+          ],
+          [
+            "Pear",
+            "16",
+            "10"
+          ]
+        ]
+      }
+    ],
+    [
+      "A sustainability officer claims that office A recycled a higher share of its paper than office B in each year for which the two offices supplied recycling records.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "In 2020 office B recycled 68% and office A recycled 67%.",
+      "In 2018 office B recycled 55% and office A recycled 60%.",
+      "Office B’s share rose from 68% in 2020 to 70% in 2022.",
+      "Office A increased its share at each observation.",
+      {
+        "caption": "Share of paper recycled",
+        "headers": [
+          "Year",
+          "Office A",
+          "Office B"
+        ],
+        "rows": [
+          [
+            "2018",
+            "60%",
+            "55%"
+          ],
+          [
+            "2020",
+            "67%",
+            "68%"
+          ],
+          [
+            "2022",
+            "72%",
+            "70%"
+          ]
+        ]
+      }
+    ],
+    [
+      "A critic observes that comedy displaced drama as the more common of the two kinds of production between the spring season and the fall season at a local theater.",
+      "Which choice best describes data from the table that support the claim?",
+      "A 9–5 drama lead became an 8–6 comedy lead.",
+      "Comedy rose from five productions to eight between seasons.",
+      "In spring there were nine dramas and five comedies.",
+      "Comedy led 9 to 5 in spring and drama led 8 to 6 in fall.",
+      {
+        "caption": "Local theater programs",
+        "headers": [
+          "Season",
+          "Comedy",
+          "Drama"
+        ],
+        "rows": [
+          [
+            "Spring",
+            "5",
+            "9"
+          ],
+          [
+            "Fall",
+            "8",
+            "6"
+          ]
+        ]
+      }
+    ],
+    [
+      "Inspectors flag sites according to the proportion of water samples above a safety limit. The team says site I deserves priority over site II by this measure.",
+      "Which choice best describes data from the table that support the claim?",
+      "I exceeded the limit in 20% of tests versus II’s 10%.",
+      "Eight samples at I and nine at II exceeded the limit.",
+      "Site II supplied 90 samples against site I’s 40.",
+      "Site I had a lower percentage above the limit than site III.",
+      {
+        "caption": "Samples exceeding the limit",
+        "headers": [
+          "Site",
+          "Tested",
+          "Above",
+          "Share"
+        ],
+        "rows": [
+          [
+            "I",
+            "40",
+            "8",
+            "20%"
+          ],
+          [
+            "II",
+            "90",
+            "9",
+            "10%"
+          ],
+          [
+            "III",
+            "50",
+            "6",
+            "12%"
+          ]
+        ]
+      }
+    ],
+    [
+      "A newspaper distributor says combined sales rose on both days following Thursday because each stand sold more copies than it had on the preceding day.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "Total sales rose from 120 to 130 as B fell from 55 to 50.",
+      "Combined sales went from 100 on Thursday to 120 on Friday.",
+      "Saturday sales at A exceeded Thursday sales at B.",
+      "Both stands sold more on Saturday than on Thursday.",
+      {
+        "caption": "Newspaper sales (copies)",
+        "headers": [
+          "Day",
+          "Stand A",
+          "Stand B",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Thu",
+            "60",
+            "40",
+            "100"
+          ],
+          [
+            "Fri",
+            "65",
+            "55",
+            "120"
+          ],
+          [
+            "Sat",
+            "80",
+            "50",
+            "130"
+          ]
+        ]
+      }
+    ],
+    [
+      "A researcher compares indoor warming in two model buildings from 8 am until 4 pm. She claims that over this entire interval the wooden building warmed more than the brick one.",
+      "Which choice best describes data from the table that support the claim?",
+      "From 8 am to 4 pm wood gained 10°C to brick’s 5°C.",
+      "Wood had gained 6°C by noon and 10°C by 4 pm.",
+      "The brick building gained 3°C by noon and 5°C by 4 pm.",
+      "By noon wood had gained 6°C and brick had gained 3°C.",
+      {
+        "caption": "Temperature gain since 8 am (°C)",
+        "headers": [
+          "Time",
+          "Brick",
+          "Wood"
+        ],
+        "rows": [
+          [
+            "Noon",
+            "3",
+            "6"
+          ],
+          [
+            "4 pm",
+            "5",
+            "10"
+          ]
+        ]
+      }
+    ],
+    [
+      "A report says locally made works were a strict majority of the sculptures in each of the three galleries. The counted works fell into exactly two categories.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "In gallery C, 20 works were local and 30 were not.",
+      "In gallery A, 18 works were local and 12 were not.",
+      "Gallery B had more local works than gallery A.",
+      "Gallery C contained more nonlocal works than gallery B did.",
+      {
+        "caption": "Sculptures displayed",
+        "headers": [
+          "Gallery",
+          "Made locally",
+          "Other"
+        ],
+        "rows": [
+          [
+            "A",
+            "18",
+            "12"
+          ],
+          [
+            "B",
+            "21",
+            "21"
+          ],
+          [
+            "C",
+            "20",
+            "30"
+          ]
+        ]
+      }
+    ],
+    [
+      "An engineer compares battery life lost when switching from quiet to music mode on each of three devices. She says model Y loses fewer hours than either other model.",
+      "Which choice best describes data from the table that support the claim?",
+      "Y lost 5 hours to X’s 12 and Z’s 7.",
+      "Y lasts 25 hours in music mode against X’s 24.",
+      "In quiet mode Y lasts 30 hours versus Z’s 28.",
+      "X loses 7 hours and Z loses 12 hours.",
+      {
+        "caption": "Battery life (hours)",
+        "headers": [
+          "Model",
+          "Quiet",
+          "Music",
+          "Loss"
+        ],
+        "rows": [
+          [
+            "X",
+            "36",
+            "24",
+            "12"
+          ],
+          [
+            "Y",
+            "30",
+            "25",
+            "5"
+          ],
+          [
+            "Z",
+            "28",
+            "21",
+            "7"
+          ]
+        ]
+      }
+    ],
+    [
+      "A gardener says the difference between upland and valley frost counts narrowed in each successive season. The counts cover the same number of days each season.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "The last two gaps were 4 and 8 days, in that order.",
+      "Upland frost days decreased from 20 to 18 overall.",
+      "Valley frost days increased from 12 to 15 initially.",
+      "The first season had eight more upland than valley frost days.",
+      {
+        "caption": "Days with frost",
+        "headers": [
+          "Season",
+          "Valley",
+          "Upland",
+          "Gap"
+        ],
+        "rows": [
+          [
+            "First",
+            "12",
+            "20",
+            "8"
+          ],
+          [
+            "Second",
+            "15",
+            "19",
+            "4"
+          ],
+          [
+            "Third",
+            "10",
+            "18",
+            "8"
+          ]
+        ]
+      }
+    ],
+    [
+      "The venue with the most tickets sold was not the one that sold the largest share of its seats, according to a concert organizer comparing the three venues used on a tour.",
+      "Which choice best describes data from the table that support the claim?",
+      "Park led in sales but filled 75% to Hill’s 90%.",
+      "Hill sold 108 tickets and River sold 160.",
+      "Park had 300 seats compared with River’s 200.",
+      "River sold 80% of its seats and Hill sold 90%.",
+      {
+        "caption": "Concert tickets",
+        "headers": [
+          "Venue",
+          "Seats",
+          "Sold",
+          "Filled"
+        ],
+        "rows": [
+          [
+            "River",
+            "200",
+            "160",
+            "80%"
+          ],
+          [
+            "Park",
+            "300",
+            "225",
+            "75%"
+          ],
+          [
+            "Hill",
+            "120",
+            "108",
+            "90%"
+          ]
+        ]
+      }
+    ],
+    [
+      "A ranger believes the trail that gained the most visitors between 2015 and 2020 also gained the fewest between 2020 and 2025. Only increases in annual visitor counts are shown.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "Elm led at +180, then gained 70 versus Yew’s 20.",
+      "Ash gained 150 in the first interval and 50 in the second.",
+      "Yew gained 160 visitors at first and 20 later.",
+      "Elm’s gain fell from 180 to 70 between intervals.",
+      {
+        "caption": "Increases in annual trail visitors",
+        "headers": [
+          "Trail",
+          "2015–20",
+          "2020–25"
+        ],
+        "rows": [
+          [
+            "Ash",
+            "150",
+            "50"
+          ],
+          [
+            "Elm",
+            "180",
+            "70"
+          ],
+          [
+            "Yew",
+            "160",
+            "20"
+          ]
+        ]
+      }
+    ],
+    [
+      "A researcher defines improvement as a reduction in the time between a signal and a response. Both groups improved with music, with adults showing the larger reduction.",
+      "Which choice best describes data from the table that support the claim?",
+      "Music cut the time by 30 ms for adults and by 10 ms for teens.",
+      "Teens responded faster than adults under both conditions.",
+      "In silence adults averaged 330 ms and teens 280 ms.",
+      "Adults averaged 300 ms with music, while teens averaged 270 ms.",
+      {
+        "caption": "Mean response time (ms)",
+        "headers": [
+          "Group",
+          "Silent",
+          "Music",
+          "Drop"
+        ],
+        "rows": [
+          [
+            "Adults",
+            "330",
+            "300",
+            "30"
+          ],
+          [
+            "Teens",
+            "280",
+            "270",
+            "10"
+          ]
+        ]
+      }
+    ],
+    [
+      "A town set a goal for every participating shop to recover at least 80% of the reusable cups issued during a trial. An organizer announces that all shops met the target.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "South recovered 79% of its cups during the trial.",
+      "North recovered exactly 80% of its cups.",
+      "West recovered 85% of its cups during the trial.",
+      "South recovered more cups than either other shop.",
+      {
+        "caption": "Reusable cups",
+        "headers": [
+          "Shop",
+          "Issued",
+          "Back",
+          "Rate"
+        ],
+        "rows": [
+          [
+            "North",
+            "80",
+            "64",
+            "80%"
+          ],
+          [
+            "South",
+            "100",
+            "79",
+            "79%"
+          ],
+          [
+            "West",
+            "60",
+            "51",
+            "85%"
+          ]
+        ]
+      }
+    ],
+    [
+      "Farmers grew only the three listed crops, each on a different part of the field. A land survey concludes that farm H left the highest proportion of its field unplanted.",
+      "Which choice best describes data from the table that support the claim?",
+      "H left 25% free versus G’s 20% and F’s 15%.",
+      "H grew wheat on more of its field than G did.",
+      "Rice covered 15% at H compared with 30% at G.",
+      "F and H both devoted more land to wheat than to rice.",
+      {
+        "caption": "Shares of field area (%)",
+        "headers": [
+          "Farm",
+          "Wheat",
+          "Rice",
+          "Corn",
+          "Idle"
+        ],
+        "rows": [
+          [
+            "F",
+            "30",
+            "20",
+            "35",
+            "15"
+          ],
+          [
+            "G",
+            "25",
+            "30",
+            "25",
+            "20"
+          ],
+          [
+            "H",
+            "35",
+            "15",
+            "25",
+            "25"
+          ]
+        ]
+      }
+    ],
+    [
+      "An analyst claims the order of the teams from most hours to fewest remained unchanged throughout the period. Each entry records the total hours for a team that week.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "A trailed C in week 1 but led it in week 2.",
+      "B worked fewer hours than A in weeks 1 and 2.",
+      "In week 1 team C worked more hours than team B.",
+      "Team C recorded 32 hours and team A recorded 38 in week 1.",
+      {
+        "caption": "Weekly work hours",
+        "headers": [
+          "Team",
+          "Week 1",
+          "Week 2",
+          "Week 3"
+        ],
+        "rows": [
+          [
+            "A",
+            "32",
+            "36",
+            "34"
+          ],
+          [
+            "B",
+            "28",
+            "33",
+            "36"
+          ],
+          [
+            "C",
+            "38",
+            "35",
+            "34"
+          ]
+        ]
+      }
+    ],
+    [
+      "A forester reports that growth in the wet plot lagged behind growth in the dry plot at first but exceeded it in the second interval. Measurements began in March and ended in September.",
+      "Which choice best describes data from the table that support the claim?",
+      "Wet trailed 5 to 8 cm but then led 9 to 4 cm.",
+      "Wet gained 14 cm in total while dry gained 12 cm.",
+      "Dry gained 12 cm over the full study.",
+      "Wet gained 5 cm in the first period and dry gained 8 cm.",
+      {
+        "caption": "Sapling height gain (cm)",
+        "headers": [
+          "Plot",
+          "Mar–Jun",
+          "Jun–Sep",
+          "Total"
+        ],
+        "rows": [
+          [
+            "Dry",
+            "8",
+            "4",
+            "12"
+          ],
+          [
+            "Wet",
+            "5",
+            "9",
+            "14"
+          ]
+        ]
+      }
+    ],
+    [
+      "The museum director says the share of all memberships that were new grew in both intervals. Each annual membership is recorded as either newly issued or renewed.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "The share of new memberships fell from 30% to 28% in 2022.",
+      "The count of new members rose from 70 to 90 after 2022.",
+      "Renewals rose from 140 to 180 in the first interval.",
+      "New memberships represented 30% of the total in 2021.",
+      {
+        "caption": "Museum memberships",
+        "headers": [
+          "Year",
+          "New",
+          "Renewed",
+          "New share"
+        ],
+        "rows": [
+          [
+            "2021",
+            "60",
+            "140",
+            "30%"
+          ],
+          [
+            "2022",
+            "70",
+            "180",
+            "28%"
+          ],
+          [
+            "2023",
+            "90",
+            "210",
+            "30%"
+          ]
+        ]
+      }
+    ],
+    [
+      "A supervisor distinguishes the number of sorting errors from the rate of errors per parcel sorted. The later shift made more errors overall but had a lower error rate.",
+      "Which choice best describes data from the table that support the claim?",
+      "The late shift made 12 errors (1.5%) versus the early shift’s 10 (2%).",
+      "Late sorted 800 parcels while early sorted 500.",
+      "Early made 12 errors compared with late’s 10.",
+      "The early shift sorted 500 parcels with a 2% error rate.",
+      {
+        "caption": "Parcel sorting results",
+        "headers": [
+          "Shift",
+          "Sorted",
+          "Errors",
+          "Rate"
+        ],
+        "rows": [
+          [
+            "Early",
+            "500",
+            "10",
+            "2%"
+          ],
+          [
+            "Late",
+            "800",
+            "12",
+            "1.5%"
+          ]
+        ]
+      }
+    ],
+    [
+      "A library board member believes combining branches A and B gives a greater percentage of new readers than branch C alone, citing the large number of new readers at branch B.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "A and B together had about 53% new versus C’s 60%.",
+      "B counted 120 new readers out of a total of 200 readers.",
+      "A and C each have 100 readers overall.",
+      "Together A and B have 160 new readers to C’s 60.",
+      {
+        "caption": "Readers by branch (rounded shares)",
+        "headers": [
+          "Branch",
+          "New",
+          "Total",
+          "New share"
+        ],
+        "rows": [
+          [
+            "A",
+            "40",
+            "100",
+            "40%"
+          ],
+          [
+            "B",
+            "120",
+            "200",
+            "60%"
+          ],
+          [
+            "A + B",
+            "160",
+            "300",
+            "53%"
+          ],
+          [
+            "C",
+            "60",
+            "100",
+            "60%"
+          ]
+        ]
+      }
+    ],
+    [
+      "A report claims Alpha had the largest proportional reduction in repair cost, even though the switch to a new line saved more dollars per unit for Beta.",
+      "Which choice best describes data from the table that support the claim?",
+      "Alpha saved $10 (20%), Beta $14 (17.5%) and Gamma $9 (15%).",
+      "Beta saved $14 and Gamma saved $9 on costs of $80 and $60.",
+      "Alpha’s old cost was $50 versus $80 for Beta and $60 for Gamma.",
+      "Alpha and Beta both cut costs by exactly 20% per repair.",
+      {
+        "caption": "Savings per repaired unit",
+        "headers": [
+          "Model",
+          "Old cost",
+          "Saved",
+          "Cut (%)"
+        ],
+        "rows": [
+          [
+            "Alpha",
+            "$50",
+            "$10",
+            "20"
+          ],
+          [
+            "Beta",
+            "$80",
+            "$14",
+            "17.5"
+          ],
+          [
+            "Gamma",
+            "$60",
+            "$9",
+            "15"
+          ]
+        ]
+      }
+    ],
+    [
+      "An ecologist argues that the stream reach with the biggest rise from dawn to noon must also have had a larger net rise from dawn to dusk than either other reach.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "A rose most by noon, yet all three ended 3°C above dawn.",
+      "C’s gain at noon exceeded B’s, 5°C to 4°C.",
+      "B rose by 4°C by noon and by 3°C overall.",
+      "The morning rises ranged from 4°C at B to 7°C at A.",
+      {
+        "caption": "Temperature rise from dawn (°C)",
+        "headers": [
+          "Reach",
+          "By noon",
+          "By dusk"
+        ],
+        "rows": [
+          [
+            "A",
+            "7",
+            "3"
+          ],
+          [
+            "B",
+            "4",
+            "3"
+          ],
+          [
+            "C",
+            "5",
+            "3"
+          ]
+        ]
+      }
+    ],
+    [
+      "Film and art were the only festival categories. The director attributes a fall in the overall acceptance rate to a lower rate for film, combined with a rising film share of submissions. Shares are rounded, and each rate is the percentage accepted within a category.",
+      "Which choice best describes data from the table that support the claim?",
+      "Film’s share rose from 57% to 71% as its rate fell from 50% to 40%. Art’s rate held at 50%.",
+      "Art’s rate held at 50% as its share of submissions went from 43% to 29%.",
+      "In year 2, film accounted for 71% of submissions and art for 29%.",
+      "Art’s rate declined from 50% to 40% as its share fell from 43% to 29%.",
+      {
+        "caption": "Festival submissions by category",
+        "headers": [
+          "Type",
+          "Year",
+          "Share",
+          "Rate"
+        ],
+        "rows": [
+          [
+            "Film",
+            "1",
+            "57%",
+            "50%"
+          ],
+          [
+            "Film",
+            "2",
+            "71%",
+            "40%"
+          ],
+          [
+            "Art",
+            "1",
+            "43%",
+            "50%"
+          ],
+          [
+            "Art",
+            "2",
+            "29%",
+            "50%"
+          ]
+        ]
+      }
+    ],
+    [
+      "A grower says that in every soil type the gain from open to shaded plots exceeded the change from shaded to roofed plots. All plots had the same area. A negative change means a loss.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "In loam, the first gain was 3 kg and the second was 5 kg.",
+      "In clay, shade added 7 kg and roofing then reduced yield by 1 kg.",
+      "In sand, shaded and roofed plots differed by just 1 kg.",
+      "With shade, loam gained 3 kg compared with 8 kg in sand.",
+      {
+        "caption": "Changes in coffee yield (kg per plot)",
+        "headers": [
+          "Soil",
+          "Open to shade",
+          "Shade to roof"
+        ],
+        "rows": [
+          [
+            "Sandy",
+            "8",
+            "1"
+          ],
+          [
+            "Clay",
+            "7",
+            "-1"
+          ],
+          [
+            "Loam",
+            "3",
+            "5"
+          ]
+        ]
+      }
+    ],
+    [
+      "A reporter says the order of the towns by support for a park depends on whether yes votes are divided by replies or by invitations. Each participant could reply only once.",
+      "Which choice best describes data from the table that support the claim?",
+      "U leads V by 70% to 60% of replies, but trails by 35% to 48% of invitations.",
+      "U received 70 yes votes and V received 72, with U leading among respondents.",
+      "V recorded 72 yes votes, representing 60% of replies and 48% of invitations.",
+      "U led V by 70% to 60% among respondents and by 48% to 35% among invitees.",
+      {
+        "caption": "Yes votes as a share of each group",
+        "headers": [
+          "Town",
+          "Yes",
+          "Replies",
+          "Invites"
+        ],
+        "rows": [
+          [
+            "U",
+            "70",
+            "70%",
+            "35%"
+          ],
+          [
+            "V",
+            "72",
+            "60%",
+            "48%"
+          ]
+        ]
+      }
+    ],
+    [
+      "A transit agency promises that the gap between the slowest and fastest lines will shrink each month. After March it declares the promise fulfilled, pointing to lower travel times on every line.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "The gap in minutes went from seven to six to seven.",
+      "All three lines had their shortest times in March.",
+      "Blue went from 48 minutes to 39 and Red from 45 to 37.",
+      "Gold remained slowest and Red remained fastest throughout.",
+      {
+        "caption": "Mean journey times and gap (min)",
+        "headers": [
+          "Month",
+          "Blue",
+          "Gold",
+          "Red",
+          "Gap"
+        ],
+        "rows": [
+          [
+            "Jan.",
+            "48",
+            "52",
+            "45",
+            "7"
+          ],
+          [
+            "Feb.",
+            "42",
+            "46",
+            "40",
+            "6"
+          ],
+          [
+            "Mar.",
+            "39",
+            "44",
+            "37",
+            "7"
+          ]
+        ]
+      }
+    ],
+    [
+      "A manager claims the plant that inspected the most pieces also inspected the fewest pieces per worker-hour. The hourly rate is the number of pieces checked per worker-hour, while the per-worker count covers a full shift.",
+      "Which choice best describes data from the table that support the claim?",
+      "L led with 360 but averaged 9 per worker-hour to K’s 10 and M’s 11.",
+      "K inspected 40 pieces per worker over a shift, against L’s 45 and M’s 66.",
+      "M ranked second in total units and first in units inspected per worker.",
+      "L inspected 360 units compared with 240 at K and 330 at M.",
+      {
+        "caption": "Inspections per shift",
+        "headers": [
+          "Plant",
+          "Total",
+          "Per worker",
+          "Hourly rate"
+        ],
+        "rows": [
+          [
+            "K",
+            "240",
+            "40",
+            "10"
+          ],
+          [
+            "L",
+            "360",
+            "45",
+            "9"
+          ],
+          [
+            "M",
+            "330",
+            "66",
+            "11"
+          ]
+        ]
+      }
+    ],
+    [
+      "No walk-ins were admitted. An organizer claims the session with the highest turnout among booked visitors also filled the smallest proportion of available seats. Turnout measures attendance as a share of bookings.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "Evening led at 95% turnout but filled 84.4% of seats versus PM’s 67.5%.",
+      "AM and PM each drew 90% of bookings, with 63 present at AM and 81 at PM.",
+      "PM filled 67.5% of seats and AM filled 78.8%, despite identical turnout rates.",
+      "Evening drew 76 visitors compared with 81 at PM and 63 at AM.",
+      {
+        "caption": "Session attendance",
+        "headers": [
+          "Time",
+          "Present",
+          "Turnout",
+          "Filled"
+        ],
+        "rows": [
+          [
+            "AM",
+            "63",
+            "90%",
+            "78.8%"
+          ],
+          [
+            "PM",
+            "81",
+            "90%",
+            "67.5%"
+          ],
+          [
+            "Eve",
+            "76",
+            "95%",
+            "84.4%"
+          ]
+        ]
+      }
+    ],
+    [
+      "A teacher describes a reversal in the order of the three score gains. The class with the largest first-half gain had the smallest second-half gain, and the class with the smallest first-half gain had the largest second-half gain.",
+      "Which choice best describes data from the table that support the claim?",
+      "The gains for P, Q and R were 12, 6 and 4, followed by 4, 9 and 10.",
+      "P gained 16 over the whole course, Q gained 15 and R gained 14.",
+      "Q gained 6 points before the midpoint and 9 afterward, ranking second in both halves.",
+      "The first-half gains ranged from 4 to 12 points, the second from 4 to 10.",
+      {
+        "caption": "Gains in mean score (points)",
+        "headers": [
+          "Class",
+          "First half",
+          "Last half",
+          "Total"
+        ],
+        "rows": [
+          [
+            "P",
+            "12",
+            "4",
+            "16"
+          ],
+          [
+            "Q",
+            "6",
+            "9",
+            "15"
+          ],
+          [
+            "R",
+            "4",
+            "10",
+            "14"
+          ]
+        ]
+      }
+    ],
+    [
+      "Volunteers say the zone with the most bags collected also led in both mass collected per trip and average mass per bag. Each zone used the same size of bag.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "B led with 64 bags but averaged 12 kg a trip versus A’s 20.",
+      "C averaged 18 kg per trip while A averaged 20 kg per trip.",
+      "A and C averaged 2 kg per bag and C collected more bags than A.",
+      "B collected 64 bags, A collected 50 and C collected 54.",
+      {
+        "caption": "Coastal cleanup",
+        "headers": [
+          "Zone",
+          "Bags",
+          "kg per trip",
+          "kg per bag"
+        ],
+        "rows": [
+          [
+            "A",
+            "50",
+            "20",
+            "2"
+          ],
+          [
+            "B",
+            "64",
+            "12",
+            "1.5"
+          ],
+          [
+            "C",
+            "54",
+            "18",
+            "2"
+          ]
+        ]
+      }
+    ],
+    [
+      "A shop owner describes a shrinking lead for A over B in every successive season despite a change in which of the three products ranked first overall. The gap column compares A with B.",
+      "Which choice best describes data from the table that support the claim?",
+      "A led B by 18, 6 and 1 points as C took first in summer.",
+      "B rose from 22% to 31% as A fell from 40% to 32% between spring and fall.",
+      "C led B in spring, 38% to 22%, and again in fall, 37% to 31%.",
+      "A’s share fell in both intervals as B’s rose and C’s fell in both.",
+      {
+        "caption": "Sales shares (%) and gap (points)",
+        "headers": [
+          "Season",
+          "A",
+          "B",
+          "C",
+          "Gap"
+        ],
+        "rows": [
+          [
+            "Spring",
+            "40",
+            "22",
+            "38",
+            "18"
+          ],
+          [
+            "Summer",
+            "35",
+            "29",
+            "36",
+            "6"
+          ],
+          [
+            "Fall",
+            "32",
+            "31",
+            "37",
+            "1"
+          ]
+        ]
+      }
+    ],
+    [
+      "A planner claims the stop with the greatest proportional rise from May to June also had the greatest proportional rise from June to July. The figures show changes in boardings on comparable survey days, rounded as needed.",
+      "Which choice best describes data from the table that weaken the claim?",
+      "B led at 50%, then rose 25% to C’s roughly 31%.",
+      "A and B each had larger percentage gains in the first interval than in the second.",
+      "C rose by 30% at first and by 31% in the second interval.",
+      "A went from an increase of 33% to one of 12.5%.",
+      {
+        "caption": "Rise in daily boardings (rounded)",
+        "headers": [
+          "Stop",
+          "May–June",
+          "June–July"
+        ],
+        "rows": [
+          [
+            "A",
+            "33%",
+            "12.5%"
+          ],
+          [
+            "B",
+            "50%",
+            "25%"
+          ],
+          [
+            "C",
+            "30%",
+            "31%"
+          ]
+        ]
+      }
+    ],
+    [
+      "Each crew could complete both old and new orders. No orders were canceled or transferred. An analyst says the crew receiving the most new orders finished with the fewest still open.",
+      "Which choice best describes data from the table that support the claim?",
+      "R took 70 new orders and left 8 open, versus 10 for P and 14 for Q.",
+      "R completed 72 orders, ahead of the 60 completed by P and 56 by Q.",
+      "P and Q finished with 10 and 14 open orders after receiving 50 and 40 new ones.",
+      "Q completed 56 orders versus P’s 60, with 14 and 10 still open, respectively.",
+      {
+        "caption": "Work orders by crew",
+        "headers": [
+          "Crew",
+          "New",
+          "Done",
+          "Left open"
+        ],
+        "rows": [
+          [
+            "P",
+            "50",
+            "60",
+            "10"
+          ],
+          [
+            "Q",
+            "40",
+            "56",
+            "14"
+          ],
+          [
+            "R",
+            "70",
+            "72",
+            "8"
+          ]
+        ]
+      }
+    ],
+    [
+      "A manager says each site retained at least 80% of its initial gain at retest. Both gains are in percentage points relative to the same baseline. The manager says one site met the threshold exactly.",
+      "Which choice best describes data from the table that support the claim about a site meeting the threshold exactly?",
+      "A retained 80% of its original gain of 15 points at retest.",
+      "B retained 120% of its original gain of 15 points at retest.",
+      "C retained 180% of its original gain of 5 points at retest.",
+      "A retained 75% of its original 15-point gain at retest.",
+      {
+        "caption": "Gains and retention at retest",
+        "headers": [
+          "Site",
+          "Initial",
+          "Retest",
+          "Retained"
+        ],
+        "rows": [
+          [
+            "A",
+            "15",
+            "12",
+            "80%"
+          ],
+          [
+            "B",
+            "15",
+            "18",
+            "120%"
+          ],
+          [
+            "C",
+            "5",
+            "9",
+            "180%"
+          ]
+        ]
+      }
+    ]
+  ],
+  "try": [
+    "A librarian predicted that the street slot would receive more books than the courtyard slot on both days of a trial. Staff recorded the slot used for each return.",
+    "Which choice best describes data from the table that weaken the claim?",
+    "On Monday, 18 books went through the street slot and 23 through the courtyard slot.",
+    "On Tuesday, 26 books went through the street slot and 20 through the courtyard slot.",
+    "Street returns rose from 18 on Monday to 26 on Tuesday.",
+    "Courtyard returns declined from 23 on Monday to 20 on Tuesday.",
+    {
+      "caption": "Returns through library slots",
+      "headers": [
+        "Slot",
+        "Monday",
+        "Tuesday"
+      ],
+      "rows": [
+        [
+          "Street",
+          "18",
+          "26"
+        ],
+        [
+          "Courtyard",
+          "23",
+          "20"
+        ]
+      ]
+    }
+  ]
+}

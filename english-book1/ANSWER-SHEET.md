@@ -507,3 +507,69 @@ Teacher reference. Practice numbering restarts with each lesson. The worked exam
 | 13 | A | 28 | A | 43 | D |
 | 14 | C | 29 | A | 44 | A |
 | 15 | B | 30 | B | 45 | C |
+
+## Lesson 24 · Supporting a Claim with a Finding
+
+**Try It Yourself** — C
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | C | 16 | A | 31 | D |
+| 2 | D | 17 | A | 32 | A |
+| 3 | B | 18 | B | 33 | A |
+| 4 | D | 19 | B | 34 | B |
+| 5 | A | 20 | C | 35 | C |
+| 6 | A | 21 | A | 36 | D |
+| 7 | B | 22 | D | 37 | A |
+| 8 | D | 23 | D | 38 | D |
+| 9 | C | 24 | C | 39 | D |
+| 10 | C | 25 | C | 40 | B |
+| 11 | B | 26 | D | 41 | C |
+| 12 | A | 27 | D | 42 | B |
+| 13 | B | 28 | A | 43 | A |
+| 14 | C | 29 | B | 44 | C |
+| 15 | D | 30 | C | 45 | B |
+
+## Lesson 25 · Challenging a Claim with a Finding
+
+**Try It Yourself** — B
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | D | 16 | C | 31 | C |
+| 2 | A | 17 | D | 32 | B |
+| 3 | B | 18 | B | 33 | D |
+| 4 | B | 19 | D | 34 | D |
+| 5 | D | 20 | A | 35 | B |
+| 6 | C | 21 | B | 36 | A |
+| 7 | A | 22 | B | 37 | B |
+| 8 | C | 23 | C | 38 | D |
+| 9 | D | 24 | C | 39 | A |
+| 10 | A | 25 | D | 40 | A |
+| 11 | D | 26 | A | 41 | C |
+| 12 | B | 27 | A | 42 | C |
+| 13 | C | 28 | D | 43 | A |
+| 14 | C | 29 | A | 44 | B |
+| 15 | A | 30 | B | 45 | C |
+
+## Lesson 26 · Testing a claim against data
+
+**Try It Yourself** — A
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | A | 16 | C | 31 | C |
+| 2 | C | 17 | D | 32 | A |
+| 3 | A | 18 | C | 33 | C |
+| 4 | D | 19 | C | 34 | B |
+| 5 | B | 20 | A | 35 | C |
+| 6 | C | 21 | A | 36 | B |
+| 7 | D | 22 | B | 37 | A |
+| 8 | D | 23 | C | 38 | B |
+| 9 | B | 24 | B | 39 | D |
+| 10 | C | 25 | D | 40 | A |
+| 11 | A | 26 | B | 41 | D |
+| 12 | A | 27 | B | 42 | C |
+| 13 | B | 28 | A | 43 | D |
+| 14 | D | 29 | A | 44 | B |
+| 15 | B | 30 | D | 45 | D |
