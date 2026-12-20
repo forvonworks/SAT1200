@@ -1,0 +1,392 @@
+{
+  "title": "Function of a passage part",
+  "definition": "An underlined phrase or sentence is the target. A function question asks how that part contributes to the whole passage. You need to explain the job it does.",
+  "steps": [
+    "Read the marked part with its neighbors. Which idea or event does it connect to?",
+    "Imagine removing it. What would disappear, such as an example, a contrast or a reason?",
+    "Check the role and the idea it serves. A choice may describe the right job but attach it to the wrong sentence."
+  ],
+  "worked": [
+    "Researchers once believed that the inland village **had no contact with the coast**. ~A pot found in the village contains clay available only on the seashore.~ How the clay reached the village **remains a puzzle**.",
+    "Which choice best describes the function of the underlined portion in the text as a whole?",
+    "It introduces evidence against an earlier belief about the village.",
+    "It identifies the route that merchants used to reach the village.",
+    "It explains why researchers originally regarded the village as isolated.",
+    "It illustrates a method of producing clay in an inland village."
+  ],
+  "notes": [
+    "The line about the pot belongs with the earlier claim that the village had no contact with the coast.",
+    "Without the pot, we lose the clue that makes the claim hard to believe.",
+    "The pot challenges isolation. It cannot establish a particular trade route because the path inland remains unknown."
+  ],
+  "practice": [
+    [
+      "The library lends much more than books. ~Last week I borrowed a sewing machine from its front desk.~ My neighbor has been using one of its telescopes all summer.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It gives an example of a service mentioned in the first sentence.",
+      "It explains why the library expanded its services.",
+      "It describes a problem with a borrowed machine.",
+      "It compares the prices of two library services."
+    ],
+    [
+      "~How can a fish stay at one depth without swimming constantly?~ Some fish have a small sac filled with gas. Adjusting the amount of gas helps them rise or sink.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It asks the question the passage answers.",
+      "It expresses doubt about a solution presented earlier.",
+      "It lists two kinds of fish with different habits.",
+      "It summarizes the results of a recent experiment."
+    ],
+    [
+      "The sun was still high when we started up the mountain. ~By the time we reached the cabin, the stars were out.~ My brother lit a lamp and began unpacking beside the fireplace.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It indicates how much time passed during the climb.",
+      "It explains why the travelers chose the mountain.",
+      "It reveals what the travelers packed for the trip.",
+      "It describes how the travelers found their way."
+    ],
+    [
+      "Most of the houses on our street have white walls and gray roofs. ~Ours is bright blue from the front steps to the chimney.~ Visitors never have trouble finding it.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It points out what makes one house stand out.",
+      "It explains why the neighbors chose gray roofs.",
+      "It describes a feature shared by the whole street.",
+      "It introduces a complaint made by a visitor."
+    ],
+    [
+      "Each spring the museum invites local schoolchildren to plant flowers in its courtyard. ~The children choose the colors themselves.~ That is why the garden looks different every year.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It gives a reason for the yearly change in the garden.",
+      "It gives the museum’s reason for inviting children.",
+      "It indicates when the annual planting begins.",
+      "It identifies the people who visit the garden most often."
+    ],
+    [
+      "The painter's first studio was an attic above a bakery. ~The ceiling was so low that he had to kneel to paint the tops of his pictures.~ He moved to a larger room as soon as he could.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It illustrates a drawback of the attic.",
+      "It explains why the painter enjoyed working in an attic.",
+      "It describes the subject of one of the painter's pictures.",
+      "It identifies the painter’s reason for choosing the attic."
+    ],
+    [
+      "In cold weather, water may turn to ice on the path beside the river. ~Please use the upper path when temperatures fall below freezing.~ Both paths lead to the same bridge.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It advises visitors how to avoid a hazard.",
+      "It states the reason ice forms on the lower path.",
+      "It compares the distances covered by the two paths.",
+      "It reports a decision to close both paths."
+    ],
+    [
+      "Rainwater runs off the roof into a wooden barrel. ~A pipe carries it from the barrel to the vegetable beds.~ By the end of the day, the soil around the carrots is damp.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It describes one step in a watering system.",
+      "It explains how rainwater first enters the barrel.",
+      "It reports the result of watering the beds.",
+      "It compares two ways of collecting rainwater."
+    ],
+    [
+      "I stood at the door of the dance hall, listening to the music. ~My hands shook so badly that I dropped my ticket twice.~ It was my first time performing in public.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It conveys the narrator's nervousness through a physical detail.",
+      "It explains why the narrator chose to learn a dance.",
+      "It describes a mistake made during the performance.",
+      "It shows how the audience reacted to the music."
+    ],
+    [
+      "The town needs more bicycle racks near the station. ~On Monday I counted thirty bikes tied to trees because all the racks were full.~ The station entrance has room for two more racks.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It offers evidence for adding racks.",
+      "It suggests planting trees to handle extra bicycles.",
+      "It identifies the cost of installing new bicycle racks.",
+      "It describes the station before any racks were installed."
+    ],
+    [
+      "My father taught me that a good cook must be patient. ~“Give the onions time,” he would say~ whenever I tried to turn up the heat beneath the pan. He never rushed a meal.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It recalls words that illustrate the father's advice.",
+      "It explains the narrator’s preference for high heat.",
+      "It shows the narrator offering advice to a parent.",
+      "It indicates that the father wanted dinner served sooner."
+    ],
+    [
+      "The little island once had no trees at all. In 1984 a group of families planted a row of young pines near the harbor. ~Today those trees shade the entire dock.~",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It describes the present result of a past effort.",
+      "It offers a reason the island originally lacked trees.",
+      "It explains how the families reached the island.",
+      "It announces plans to expand the harbor."
+    ],
+    [
+      "~A compass needle usually points toward magnetic north.~ In our classroom, however, the needle swung toward the large magnet my teacher had hidden beneath the table.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It establishes the normal behavior of a compass.",
+      "It explains how the teacher hid a classroom object.",
+      "It identifies the cause of the needle's unexpected movement.",
+      "It reports the outcome of a second demonstration."
+    ],
+    [
+      "The abandoned grain mill beside the river is home to a colony of bats, ~a group of bats that live together~. At sunset they fly out through a gap in the roof to hunt insects.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It explains the meaning of a term used just before it.",
+      "It gives a reason the bats leave at sunset.",
+      "It compares the behavior of two kinds of bats.",
+      "It identifies the site where the bats hunt."
+    ],
+    [
+      "While looking for a lost glove, Sora pulled an old suitcase from beneath her bed. ~Inside lay a bundle of letters addressed to her mother.~ She spent the rest of the afternoon reading them.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It introduces a distraction from the search.",
+      "It explains how Sora lost one of her gloves.",
+      "It reveals the contents of the letters Sora reads.",
+      "It identifies the person who wrote to Sora's mother."
+    ],
+    [
+      "Researchers used a camera to count animals visiting a pool at night. ~The device recorded only when something moved in front of it.~ An animal resting beside the water for an hour could therefore appear in just a few seconds of footage.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It explains a feature of the equipment that limits what the footage shows.",
+      "It proposes a second method for measuring how long animals rest.",
+      "It reports how often animals visited the pool.",
+      "It establishes why the researchers expected few animals at the pool."
+    ],
+    [
+      "In the earliest draft, the hero reaches the city by noon. ~In the published version he spends the entire day at the gate.~ The novelist turned a brief arrival into a long test of the character's patience.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It completes a comparison of versions.",
+      "It explains the novelist’s reasons for extending the wait.",
+      "It describes a feature that remained constant during revision.",
+      "It presents the hero's explanation of his own behavior."
+    ],
+    [
+      "The entire village seemed to be asleep. ~Then a single violin sounded from the dark schoolhouse.~ Within minutes, children were leaning out of windows and neighbors were calling to one another across the street.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It marks the event that interrupts the initial stillness.",
+      "It reveals the identity of the musician in the schoolhouse.",
+      "It describes the immediate response to the music.",
+      "It describes a return to quiet after a burst of activity."
+    ],
+    [
+      "Some critics call the ending of the play abrupt. ~To be sure, the curtain falls in the middle of a conversation.~ But the question that has driven the entire plot has already been answered.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It acknowledges a detail that gives the critics' view some force.",
+      "It introduces the question that drives the plot of the play.",
+      "It states the writer's main reason for rejecting an earlier criticism.",
+      "It suggests a revision that could make the ending more satisfying."
+    ],
+    [
+      "The team wondered whether pigeons could identify a familiar building from an unfamiliar angle. ~To rule out the color of the roof as a clue, the team used only black-and-white photographs.~ The birds recognized the building in most of the images.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It describes a precaution intended to exclude an alternative explanation.",
+      "It reports the pigeons' performance on the recognition task.",
+      "It identifies the clue the pigeons actually used to recognize the building.",
+      "It explains why the team abandoned its original research question."
+    ],
+    [
+      "The guidebook described the lake as a mirror. ~From the deck of a fishing boat I had to look twice to tell which long blue shapes were boats and which were reflections.~ For once, a guidebook had found exactly the right word.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It gives an experience that justifies the narrator's praise of a description.",
+      "It casts doubt on the guidebook’s choice of imagery.",
+      "It explains why the narrator decided to visit a lake.",
+      "It offers an alternative image that the narrator prefers to the guidebook's."
+    ],
+    [
+      "In the last century the town's population tripled. ~During the same period, the area enclosed by the town boundary grew fivefold.~ The increase in residents, then, does not necessarily mean that people now live closer together.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It supplies context needed to interpret a population figure.",
+      "It explains what attracted new residents to the town.",
+      "It gives a direct measure of the change in population density.",
+      "It disputes the accuracy of the reported population growth."
+    ],
+    [
+      "~A single strand of wool breaks under a modest load.~ Twist dozens of strands together, though, and the resulting cord can support a heavy basket. Much of the strength of rope comes from how its parts are combined.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It supplies a baseline for comparing strength.",
+      "It reports the outcome of a test on a finished cord.",
+      "It supplies the main conclusion about how ropes are made.",
+      "It explains why a particular fiber was chosen for a test."
+    ],
+    [
+      "The actor had rehearsed a dozen speeches of welcome. ~“Tea?” was all he managed when his daughter stepped off the bus.~ She smiled and slipped her arm through his.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It highlights the gap between a character's preparation and his response.",
+      "It explains why a character rehearsed his part in a play.",
+      "It reveals that a daughter has failed to recognize her father.",
+      "It explains how a daughter reacts to a surprising greeting."
+    ],
+    [
+      "A seed library works much like a book library. Gardeners take home a packet in spring. ~What they bring back in autumn, however, is a new generation of seeds.~ That difference makes each borrower a grower of the collection.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It marks the limit of the library analogy.",
+      "It attributes the popularity of a library to the growing season.",
+      "It gives an example of the same object being returned unchanged.",
+      "It identifies a practice shared by both kinds of library."
+    ],
+    [
+      "The historian had hoped to trace the spread of a song through printed programs. ~Few programs survive from the years when the song first became popular.~ She turned instead to diaries that mentioned concerts and family gatherings.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It explains why a researcher changed sources.",
+      "It summarizes what a researcher learned from diaries.",
+      "It attributes a song's popularity to public performances.",
+      "It calls into question the reliability of the surviving programs."
+    ],
+    [
+      "A company describes its new packaging as lighter than before. ~Lighter by how much, and compared with which earlier package?~ Until those details are supplied, customers cannot judge the scale of the improvement.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It specifies information missing from a claim.",
+      "It recommends a lighter alternative to the new package.",
+      "It introduces a measurement the writer later supplies.",
+      "It denies that any change in weight has occurred."
+    ],
+    [
+      "The visitor thought the room smelled of fresh paint. ~To the carpenter, it smelled of the pine boards he had cut that morning.~ Each of us, I realized, had brought a different memory of work into the room.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It supplies a second viewpoint for a generalization.",
+      "It corrects a visitor by establishing the actual source of an odor.",
+      "It identifies the reason two workers chose the same materials.",
+      "It suggests that both observers recalled the same experience."
+    ],
+    [
+      "Three recent translations of the poem retain its rhyme. ~Only the newest also preserves the abrupt pauses in the original.~ Readers of this version can hear the speaker's hesitation even as the lines fall neatly into pairs.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It singles out a way of conveying hesitation.",
+      "It explains why earlier translators rejected the use of rhyme.",
+      "It identifies a flaw that all three translations share.",
+      "It attributes a change in rhythm to a loss of rhyme."
+    ],
+    [
+      "The first survey asked visitors whether they liked the park. Nearly everyone said yes. ~But the survey reached only people who were already using the park.~ The planning office still wanted to know why others stayed away.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It identifies a limitation in the group surveyed.",
+      "It shows that visitors misunderstood the survey question.",
+      "It explains why some residents avoided the park.",
+      "It disputes the reported opinions of the people surveyed."
+    ],
+    [
+      "The astronomers reported no signs of a companion star. ~Even the brightest companion predicted by the model would have fallen below the instrument's detection threshold.~ Their result therefore leaves the model much as it stood before the observations.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It explains why an apparent lack of evidence fails to count against a prediction.",
+      "It shows that the model predicted the absence of any companion star.",
+      "It explains why a prediction must be revised downward.",
+      "It offers independent evidence that the predicted companion actually exists."
+    ],
+    [
+      "In the first scene the tailor takes an order for a suit from a stranger. ~“Leave room for growth,” the old man says.~ Only at the end, when a boy arrives to collect the suit, do we understand for whom the suit was intended.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It plants a clue whose significance emerges after a later disclosure.",
+      "It confirms at once that the stranger expects to grow taller.",
+      "It explains why a garment needs to be altered after delivery.",
+      "It signals that the old man has discovered an error in the measurements."
+    ],
+    [
+      "The new museum promises to tell the city's history through objects worn down by use. ~Its entrance hall displays a shovel so polished that every trace of soil has disappeared.~ The first lesson visitors receive may concern the museum's standards of cleanliness more than the labor of the city's gardeners.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It sets up an ironic criticism of the display.",
+      "It confirms that labor is visible in the condition of the tool.",
+      "It establishes that a shovel on display was never used by a gardener.",
+      "It explains why museum officials chose to focus on the work of gardeners."
+    ],
+    [
+      "The composer called the final movement a lullaby. ~The instruction printed above its opening bars is “with great unease.”~ For the critic, the tension between the label and the direction captures a parent's anxiety as a child drifts to sleep.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It provides the second element of a contrast used to interpret a piece of music.",
+      "It attributes the score’s instructions to a critic rather than the composer.",
+      "It identifies the musical feature that led a composer to choose a title.",
+      "It introduces an interpretation that the critic subsequently rejects."
+    ],
+    [
+      "A researcher found that neighborhoods with more trees also had more pedestrians. ~The busiest walking routes, however, had received priority when the trees were planted.~ The records leave open the possibility that foot traffic influenced the distribution of trees.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It suggests a cause may instead be an effect.",
+      "It shows why the original count of pedestrians must have been inaccurate.",
+      "It confirms that planting increased traffic on busy routes.",
+      "It rules out any effect of trees on pedestrian activity."
+    ],
+    [
+      "The novelist describes almost every room in the house twice, once through the eyes of a child and once through those of the same person decades later. ~The hallway alone receives only one description.~ It is the one part of the house that the adult refuses to enter.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It marks an exception explained at the end.",
+      "It identifies the setting in which two descriptions most closely coincide.",
+      "It proposes an explanation for the adult's refusal to enter a familiar space.",
+      "It marks the first shift from the child's perspective to the adult's."
+    ],
+    [
+      "The portrait's sitter holds a book open to a page of music. Some scholars have concluded that she composed the piece. ~Music publishers, too, were often painted with open scores.~ The image establishes a connection with music more securely than it identifies the sitter's occupation.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It limits the conclusions the score can support.",
+      "It offers direct proof of the sitter's employment as a music publisher.",
+      "It identifies a visual test for distinguishing publishers from composers.",
+      "It disputes the observation that the sitter holds a book of music."
+    ],
+    [
+      "On the map the two villages are divided by a single blue line. ~In winter, crossing that line required a walk of nineteen kilometers to the nearest bridge.~ The mapmaker's narrow stroke conceals a considerable human distance.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It shows what the map symbol means for travelers.",
+      "It corrects an error in the location of a bridge on a map.",
+      "It accounts for the mapmaker’s choice of scale.",
+      "It gives the physical width of a river at its narrowest point."
+    ],
+    [
+      "Several letters survive in which the astronomer thanks her assistant for copying tables. ~In one, she also asks whether he still objects to her calculation of the orbit.~ The assistant may have played a larger intellectual role than the routine acknowledgments suggest.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It offers an indirect clue that complicates an initial impression of someone's duties.",
+      "It confirms that a particular orbit was calculated entirely by the assistant.",
+      "It explains why the astronomer rejected the assistant’s calculations.",
+      "It establishes that the assistant eventually accepted the astronomer's result."
+    ],
+    [
+      "The expedition's report devotes a page to every plant collected in the valley. ~Of the guide who supplied the plants' local names, it records only a first initial.~ Such precision, it seems, depended very much on what the writers thought worth preserving.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It exposes a selectivity in the report's attention to detail.",
+      "It provides an example of the report's care in crediting local experts.",
+      "It attributes gaps in the plant descriptions to an unnamed guide.",
+      "It identifies the person responsible for compiling the report."
+    ],
+    [
+      "Some have dismissed the diary as a poor record of prices because the writer entered sums only when she considered them unusual. ~What counted as unusual, though, is precisely what I want to know.~ The entries reveal when a customer felt that ordinary goods had become luxuries.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It recasts a weakness as a research opportunity.",
+      "It disputes the claim that the writer recorded prices selectively.",
+      "It explains how the author reconstructed a complete series of daily prices.",
+      "It questions whether the diarist understood the value of the goods she bought."
+    ],
+    [
+      "The town's first electrical clock was praised for keeping every factory on the same schedule. ~A minute lost by the clock was now a minute lost by every factory.~ Synchronization, it turned out, was perfectly compatible with error.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It shows how a shared standard can spread error.",
+      "It establishes that each factory used to lose one minute every day.",
+      "It reports a correction that made an electrical clock more accurate.",
+      "It explains why the factories initially chose a common schedule."
+    ],
+    [
+      "A translator left the final word of a poem in the original language. ~In a note, she supplied three English equivalents, each plausible in the preceding lines.~ Her decision preserved for readers a choice that selecting any one equivalent would have settled.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It suggests the translator deliberately kept several meanings open.",
+      "It identifies the single English equivalent preferred by the poet.",
+      "It shows that the translator was unable to understand the preceding lines.",
+      "It shows how the translator eliminated two misleading interpretations."
+    ],
+    [
+      "The glass roof was intended to fill the reading room with sunlight. ~For the librarians, the most useful light in the building came through a narrow window facing north.~ Its steady glow allowed them to compare delicate pigments without the shifting shadows cast by the roof.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It shifts the criterion from the amount of light to its usefulness for a particular task.",
+      "It gives the original reason the architects chose glass for the roof.",
+      "It explains how the librarians prevented shadows from reaching the reading room.",
+      "It establishes that a north window admits more light than a glass roof."
+    ],
+    [
+      "According to the traveler's account, every household in the village owned a loom. ~His hosts were the members of a weaving association, and it was they who arranged his visits.~ His account may be an excellent description of the households he entered while telling us little about the village as a whole.",
+      "Which choice best describes the function of the underlined portion in the text as a whole?",
+      "It casts doubt on the sample’s representativeness.",
+      "It challenges the accuracy of the traveler's descriptions of individual looms.",
+      "It establishes that the hosts deliberately misled their guest.",
+      "It establishes that the traveler visited every household in the village."
+    ]
+  ],
+  "try": [
+    "The designer wanted readers to recognize each character before reading a single word of dialogue. ~She gave each speaker a different style of lettering.~ Even in a scene set in complete darkness, readers can tell who is speaking.",
+    "Which choice best describes the function of the underlined portion in the text as a whole?",
+    "It shows how the designer met her goal.",
+    "It explains why the designer chose to set a scene in darkness.",
+    "It identifies a problem the designer was unable to solve.",
+    "It gives an example of a reader's reaction to a character."
+  ]
+}

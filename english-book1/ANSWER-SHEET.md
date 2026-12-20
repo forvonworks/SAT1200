@@ -441,3 +441,25 @@ Teacher reference. Practice numbering restarts with each lesson. The worked exam
 | 13 | A | 28 | B | 43 | B |
 | 14 | B | 29 | C | 44 | D |
 | 15 | C | 30 | A | 45 | B |
+
+## Lesson 21 · Function of a passage part
+
+**Try It Yourself** — B
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | C | 16 | A | 31 | A |
+| 2 | B | 17 | B | 32 | A |
+| 3 | A | 18 | B | 33 | C |
+| 4 | A | 19 | D | 34 | C |
+| 5 | D | 20 | C | 35 | B |
+| 6 | B | 21 | B | 36 | D |
+| 7 | C | 22 | D | 37 | D |
+| 8 | D | 23 | A | 38 | A |
+| 9 | A | 24 | C | 39 | B |
+| 10 | D | 25 | A | 40 | C |
+| 11 | A | 26 | D | 41 | A |
+| 12 | B | 27 | A | 42 | B |
+| 13 | D | 28 | B | 43 | C |
+| 14 | C | 29 | C | 44 | B |
+| 15 | C | 30 | D | 45 | D |

@@ -1,6 +1,6 @@
 # Book 1 production checkpoint
 
-**20/28** standalone lessons checked. Next unfinished lessons, in order: 21, 22, 23, 24, 25, 26, 27, 28. Resume with the first missing number. Additional sources may be in parallel review locally.
+**21/28** standalone lessons checked. Next unfinished lessons, in order: 22, 23, 24, 25, 26, 27, 28. Resume with the first missing number. Additional sources may be in parallel review locally.
 
 Checked means content review, final option mapping, whole-item checks, full rendering and visual spot-check. [Teacher answer sheet](ANSWER-SHEET.md) · [Standards and audit](../research/english/book1-item-quality.md).
 
@@ -26,3 +26,4 @@ Checked means content review, final option mapping, whole-item checks, full rend
 | 18 | [Meaning of a marked word or phrase](lesson-18.pdf) | [JSON](lesson-18.json) | [TSV](vocab/18.tsv) | 8 |
 | 19 | [Central Idea](lesson-19.pdf) | [JSON](lesson-19.json) | [TSV](vocab/19.tsv) | 9 |
 | 20 | [Main purpose](lesson-20.pdf) | [JSON](lesson-20.json) | [TSV](vocab/20.tsv) | 9 |
+| 21 | [Function of a passage part](lesson-21.pdf) | [JSON](lesson-21.json) | [TSV](vocab/21.tsv) | 9 |
