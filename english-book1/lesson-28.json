@@ -1,0 +1,394 @@
+{
+  "title": "Cross-Text Connections",
+  "definition": "Two short texts address the same topic. Look for a request to compare views or predict a response. Your task is to connect the authors’ claims without mixing up who believes what.",
+  "steps": [
+    "Identify the task. For a response, circle the author who must respond.",
+    "Reduce each view to a claim. Keep words that limit when or how far it applies.",
+    "Predict the link. Look for common ground, a disagreement, or a test of one claim using the other text.",
+    "Check both texts. Reject any choice that changes the speaker or adds certainty."
+  ],
+  "worked": [
+    "Text 1\nThe museum should keep its **late hours**. On Thursdays, the galleries are full of people who come straight from work.\nText 2\nI support opening late on Thursdays. But ~we need another guide~ to handle the crowd after six.",
+    "Based on the texts, which statement would both authors most likely agree with?",
+    "Thursday evening hours are worth keeping.",
+    "The museum needs more guides every day.",
+    "Most visitors work near the museum.",
+    "Thursday mornings attract too few visitors."
+  ],
+  "notes": [
+    "Both authors must support the answer.",
+    "The first favors late hours. The second supports them with extra help.",
+    "Both want visitors to have access on Thursday evenings.",
+    "The guide request belongs only to Text 2. Keeping evening hours fits both."
+  ],
+  "practice": [
+    [
+      "Text 1\nPlanting shade trees by the bus stop should be our first priority. On hot days passengers wait there in full sun.\nText 2\nI would put up a shelter at the stop. A roof could protect riders from the sun long before new trees grew tall.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "Riders need shade while they wait.",
+      "Trees would provide shade soon enough.",
+      "A roof would be cheaper than planting trees.",
+      "The stop should move to a cooler street."
+    ],
+    [
+      "Text 1\nIn her new score, Dana gives the flute a bright, quick tune. I wish she had let it continue through the final movement.\nText 2\nThe flute melody is delightful. Its disappearance halfway through the piece makes its unexpected return in the encore especially welcome.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "The flute tune is appealing.",
+      "The flute should play through the finale.",
+      "The encore would work better without a flute.",
+      "The flute part lasts too long."
+    ],
+    [
+      "Text 1\nAll the pears on our test trees ripened early. The warm spring must have caused the change.\nText 2\nThis spring was warm, but we also tried a new variety of pear. We should compare both varieties in the same season before drawing conclusions.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "A change in variety could also explain the timing.",
+      "The new variety certainly caused the early harvest.",
+      "The harvest was probably no earlier than it had been in previous years.",
+      "The spring was cooler than the grower recalls."
+    ],
+    [
+      "Text 1\nThe city archive should scan its maps so that distant readers can use them. Folding and unfolding the originals also damages the paper.\nText 2\nOnline copies would save researchers a trip. The library next door has offered its scanner for the project.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "Digital maps would help readers who live far away.",
+      "The archive needs to buy a scanner.",
+      "Original maps should be kept permanently folded.",
+      "The scanner could reverse the physical damage to the maps."
+    ],
+    [
+      "Text 1\nFor our class play, I suggest a painted forest. A detailed backdrop would give the actors a convincing place to explore.\nText 2\nLet the actors create the forest by ducking under branches we cannot see. A bare stage leaves room for the audience to imagine the trees.",
+      "On which point do the authors of the two texts most clearly disagree?",
+      "Whether scenery should show the forest directly",
+      "Whether the play takes place in a forest",
+      "Whether the performers should move onstage",
+      "Whether the play is suitable for a class"
+    ],
+    [
+      "Text 1\nOur garden gets plenty of bees in July. To welcome more insects, we should plant another row of summer flowers.\nText 2\nIn July nearly every bed already blooms. The real gap is in March, when early bees have little to eat.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "July already offers plenty of flowers.",
+      "It would leave fewer bees to visit flowers in July.",
+      "It would provide food just when early bees need it.",
+      "It would delay the opening of the March flowers."
+    ],
+    [
+      "Text 1\nThe sea voyage occupies only six pages of the novel. Yet the narrator recalls the ship on every birthday for the next fifty years.\nText 2\nThe voyage is brief on the page but central to the book. Even the final chapter returns to the sound of the ship’s bell.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "The voyage has a lasting presence in the story.",
+      "The voyage takes the narrator fifty years.",
+      "The closing chapter describes a second voyage.",
+      "The ship’s bell rings only on birthdays."
+    ],
+    [
+      "Text 1\nOur team counts birds at dawn because many species sing then. Songs help us detect birds hidden by leaves.\nText 2\nI also listen at sunrise. I return at dusk, though, to hear species that are silent in the morning.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "Morning listening helps locate some birds.",
+      "A dawn visit reveals all the local species.",
+      "Evening visits yield more birds than morning visits.",
+      "Birds hidden by leaves sing only at dusk."
+    ],
+    [
+      "Text 1\nAfter the bakery posted photos of its rolls, sales doubled. The photos clearly brought in the new customers.\nText 2\nThe bakery also opened a stall at the station that week. Several commuters told me they discovered the bakery there.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "The new stall may account for some of the increase.",
+      "Commuters were the main audience for the photos.",
+      "Sales rose before the bakery posted any photos.",
+      "The bakery should close the station stall."
+    ],
+    [
+      "Text 1\nThe translator keeps the rhyme at the end of every line. To my ear the resulting rhythm is worth the occasional change in meaning.\nText 2\nI would rather lose a rhyme than change an image. In the last line, a winter moon has become a summer sun just to match a sound.",
+      "On which point do the authors of the two texts most clearly disagree?",
+      "Which feature matters more when rhyme changes meaning",
+      "Whether the translation contains any rhymes",
+      "Whether the poem should be translated into prose",
+      "Which season the translated last line evokes"
+    ],
+    [
+      "Text 1\nA crack runs across the bowl, but the two halves still fit together. With a careful repair we can display the bowl upright.\nText 2\nI agree that the bowl can be mended. I would display it on its side so visitors can see the maker’s seal underneath.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "Repairing the bowl is possible.",
+      "The bowl should stand upright.",
+      "A crack obscures the maker’s seal.",
+      "The repair should hide the base."
+    ],
+    [
+      "Text 1\nAs soon as the park opened a second gate, the line at the main gate grew shorter. The second gate has solved our crowding problem.\nText 2\nThe entrance is easier to use now. Inside, however, the narrow path to the pond is as crowded as ever.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "Entry is easier, but the path remains crowded.",
+      "The main gate still has a line of the same length.",
+      "The pond path has become less crowded since the change.",
+      "Opening a gate caused a new delay at the pond."
+    ],
+    [
+      "Text 1\nWe should record the interviews on video. A speaker’s smile can tell us that a serious remark is really a joke.\nText 2\nSound alone can be misleading. Seeing the speaker’s hands can also help us follow descriptions of how objects were built.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "A visual record can clarify what speakers mean.",
+      "Hand movements are the best way to recognize humor.",
+      "Speakers should avoid jokes during interviews.",
+      "A recording of the sound is unnecessary."
+    ],
+    [
+      "Text 1\nThe new clock on the town hall strikes every hour through the night. I hope this continues because the sound helps me keep track of time when I work late.\nText 2\nI enjoy the chimes during the day, but after dark I would prefer silence. The clock wakes my children several times a night.",
+      "On which point do the authors of the two texts most clearly disagree?",
+      "Whether the clock should sound at night",
+      "Whether the clock strikes on the hour",
+      "Whether daytime chimes disturb the children",
+      "Whether the town needs a second clock"
+    ],
+    [
+      "Text 1\nThis guide lists mushrooms by color. A beginner can quickly turn to the right page after spotting a bright red cap.\nText 2\nSome red caps fade to orange in sunlight. A guide that begins with the shape of the gills would be more reliable.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "A cap’s changing color can lead readers to the wrong page.",
+      "A red mushroom is unusually difficult to notice.",
+      "A guide arranged by color would show how gills change.",
+      "A mushroom’s gills fade faster than its cap."
+    ],
+    [
+      "Text 1\nThe potter stamped a single bird on each jar. Because the same stamp appears on jars found in six settlements, one workshop must have supplied all six.\nText 2\nStamps were easy to carry. A traveling potter could have marked vessels made of local clay at each stop. Comparing the clay would help settle the matter.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "A tool can travel between production sites.",
+      "Distinctive clay proves the stamps were traded between workshops.",
+      "The bird motif is too common to identify a particular stamp.",
+      "The jars probably reached all six settlements by the same route."
+    ],
+    [
+      "Text 1\nIn the first edition the poet calls the harbor “my cradle.” In the revision it becomes “a cradle.” The tiny edit invites any reader to claim the harbor as a birthplace.\nText 2\nThe change in wording matters because it distances the speaker from a once familiar home. Elsewhere in the revision even the names of childhood friends disappear.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "Changing one word alters the relationship between the harbor and personal identity.",
+      "The revised poem explicitly welcomes the reader into the speaker’s family.",
+      "The speaker feels a stronger attachment to the harbor after revision.",
+      "Removing personal names turns the poem into a historical record."
+    ],
+    [
+      "Text 1\nA week after the streetlights were dimmed, our camera recorded twice as many bats crossing the square. Dimming must have increased the local bat population.\nText 2\nA camera at a crossing records trips. A single bat may pass many times on its way between a roost and a feeding site.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "The camera may show more activity without showing more individuals.",
+      "The number of crossings is a reliable count of nearby roosts.",
+      "The camera probably counted fewer trips after the lights changed.",
+      "The records establish that the bats moved to a new feeding site."
+    ],
+    [
+      "Text 1\nCritics often praise the drummer’s steady beat. Listen closely to the last chorus, though, and you can hear her delay each strong beat just enough to create tension.\nText 2\nThe final chorus owes its restless quality to the singer, who rushes ahead. To my ear the drums keep precisely the same pulse throughout.",
+      "On which point do the authors of the two texts most clearly disagree?",
+      "Whether the drummer delays certain beats",
+      "Whether the end of the performance creates tension",
+      "Whether the drummer has earned praise from critics",
+      "Whether the singer performs in the closing chorus"
+    ],
+    [
+      "Text 1\nAn old recipe calls for a handful of salt. Since hands vary in size, modern cooks have no way to reproduce the dish with confidence.\nText 2\nThe same notebook specifies a handful of sugar for a cake and gives its weight in the margin. Such annotations can help estimate what the cook meant by a handful, though ingredients differ in density.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "The sugar note could guide an estimate for salt.",
+      "The sugar weight should be used unchanged for the salt.",
+      "Differences between hands make the marginal note useless.",
+      "The salt quantity can be inferred from the size of the cake."
+    ],
+    [
+      "Text 1\nVisitors who follow the museum’s suggested route spend longer in the galleries than those who wander. Offering a route may help people sustain their attention.\nText 2\nIn our trial visitors could choose whether to take a route card. Those already planning a long visit may have been especially likely to pick one up.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "The visitors’ original plans could explain the association.",
+      "Taking a card probably discouraged visitors from following the route.",
+      "The museum failed to record the duration of each visit.",
+      "The trial shows that leaving visitors to wander improves their attention."
+    ],
+    [
+      "Text 1\nMy reconstruction of the ancient canal follows the shallow depression visible in winter aerial images. Ground surveys miss this feature when the fields are planted.\nText 2\nWinter photographs helped us trace the channel through two farms. Farther east a modern drainage ditch looks much the same from above, so we checked the soil before extending our map.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "Seasonal images can provide useful clues to the canal’s course.",
+      "Aerial images suffice to distinguish channels of different ages.",
+      "The modern drainage ditch must trace the old channel through both farms.",
+      "A ground survey is most informative when crops are tall."
+    ],
+    [
+      "Text 1\nThe editor wisely makes the memoir more accessible by placing a map before the first chapter. Readers can locate each village before following the family’s flight.\nText 2\nOnly in the last chapter does the child narrator learn where the journey began. Printing the map at the front weakens that discovery by giving readers knowledge the child spends years seeking.",
+      "On which point do the authors of the two texts most clearly disagree?",
+      "Whether putting the map first helps readers",
+      "Whether the narrator knows the route at the start of the journey",
+      "Whether the map includes the family’s original village",
+      "Whether the family visits more than one village"
+    ],
+    [
+      "Text 1\nOur lab measured how quickly volunteers identified a tune played on a piano. Musicians answered sooner, suggesting that training speeds recognition of melodies.\nText 2\nThe trained volunteers were all pianists. I would repeat the task using a flute to see whether familiarity with the sound of one instrument explains their advantage.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "The test should separate melodic skill from familiarity with piano tone.",
+      "The musicians’ speed shows that they had heard the tunes before.",
+      "A flute would make the recognition task easier for both groups.",
+      "The study should measure speed instead of musical experience."
+    ],
+    [
+      "Text 1\nWhen the journal began accepting anonymous essays, submissions from young writers rose. Anonymity may have made it easier for newcomers to take a risk.\nText 2\nI was among the new contributors. The promise that editors would read my work without knowing my age mattered more to me than the larger fee announced that month.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "Concealing a writer’s identity could encourage participation.",
+      "The higher fee accounts for most of the additional submissions.",
+      "Editors previously rejected work on the basis of age.",
+      "All the new contributors were publishing for the first time."
+    ],
+    [
+      "Text 1\nThe town’s earliest surviving theater poster dates to 1890. I therefore date the opening of the theater to that year.\nText 2\nThe printer discarded old stock each spring until a collector began saving posters in 1890. The oldest surviving sheet tells us something about collecting as well as performance.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "Collecting could explain the date of the first surviving poster.",
+      "The earliest poster probably advertised an event in a different town.",
+      "The collector’s interest proves the theater opened before 1890.",
+      "The printer kept a complete record of the first season."
+    ],
+    [
+      "Text 1\nAn orchard with several apple varieties can offer ripe fruit over a longer season. I recommend that small growers diversify for this reason.\nText 2\nGrowing several varieties has stretched our harvest over three months. For a farm that rents picking equipment by the week, however, that extension can be expensive.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "A mix of varieties can lengthen the harvest.",
+      "A longer harvest lowers the cost of hiring equipment.",
+      "Small growers should specialize in a single variety.",
+      "All varieties require different picking equipment."
+    ],
+    [
+      "Text 1\nThe sculptor left tool marks on the statue’s back. These rough patches are evidence that the work was abandoned before completion.\nText 2\nThe statue originally stood inside a shallow niche. A sculptor working to a budget might polish only the surfaces visible to a viewer standing in front.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "The original setting may explain the selective finish.",
+      "The statue was moved because its surface was unfinished.",
+      "The artist lacked the tools to polish the surfaces hidden by the niche.",
+      "The niche would have made the rough patches easier to see."
+    ],
+    [
+      "Text 1\nA dictionary for travelers should put the most frequent meaning of each word across all destinations first. Readers in a hurry need the usual sense quickly.\nText 2\nAt a port, a rare nautical sense may be the one a traveler needs most. Our guide ranks meanings by use in the places its readers plan to visit.",
+      "On which point do the authors of the two texts most clearly disagree?",
+      "Which context should determine the order of meanings",
+      "Whether travelers benefit from finding a meaning quickly",
+      "Whether a word can carry a specialized nautical meaning",
+      "Whether guides should include words with several meanings"
+    ],
+    [
+      "Text 1\nNew bus lanes shortened the average trip downtown, even though trips from the outskirts barely changed. The lanes appear to benefit riders unevenly.\nText 2\nNear the center, buses used to lose time in traffic. Beyond the last lane, long waits between departures still dominate the trip. Extending the lanes would do little about those waits.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "The benefits depend on where passengers travel.",
+      "Long waits account for most delays in the center.",
+      "A longer bus lane would eliminate delays on outer routes.",
+      "Average travel times conceal a decline in downtown service."
+    ],
+    [
+      "Text 1\nA survey of homes near the canal found that residents who could see the water reported less stress. The planners propose cutting back reeds to make the water visible from more homes.\nText 2\nWhere reeds screen the canal, they also muffle traffic on the opposite bank. A view gained by cutting reeds may differ from a view across an already quiet reach.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "Opening a view could also expose homes to noise.",
+      "The homes with views probably had denser reeds than homes without views.",
+      "Traffic noise explains why residents who can see the canal report less stress.",
+      "A comparison of existing homes shows that thinning reeds will reduce noise."
+    ],
+    [
+      "Text 1\nWhen the novelist repeats a scene from a different viewpoint, a small discrepancy usually signals that one witness has lied. I read the two accounts of the trial in that light.\nText 2\nBoth witnesses give the same sequence of events. Where one calls the pause a hesitation, the other calls it a deliberate silence. The difference concerns motive, which neither could observe.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "The trial accounts allow a difference of interpretation without deliberate deception.",
+      "Agreement about the sequence makes the witnesses equally reliable about motive.",
+      "A dispute over the length of the pause identifies the less reliable witness.",
+      "The second witness corrects a factual error about when the silence occurred."
+    ],
+    [
+      "Text 1\nIn a trial of reusable cups, most customers brought their cups back to the same shop. I expect returns to rise if the cups can be dropped at any branch.\nText 2\nOur trial already allowed returns anywhere. Most customers still used the original shop, but travelers who would otherwise have kept their cups often used a second branch.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "Additional return sites can recover cups even if most returns stay local.",
+      "Most customers prefer another branch when given a choice.",
+      "The first trial measured the effect of offering several return sites.",
+      "Allowing returns anywhere chiefly changes the behavior of regular local customers."
+    ],
+    [
+      "Text 1\nA historian can date the town’s first market by finding the first year its accounts list stall fees. Before the market opened there would have been no reason to collect those fees.\nText 2\nThe town charged a fee only when a seller occupied a roofed stall. For decades vendors sold goods under open skies on the same square later occupied by the market hall.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "Fee records may date a change in facilities rather than the start of trade.",
+      "The earliest fees probably covered vendors working outside the square.",
+      "The market hall must have opened before vendors began selling outdoors.",
+      "The first accounts can establish when the town began charging all vendors."
+    ],
+    [
+      "Text 1\nThe new edition restores the letters in the order in which they were written. That order alone, the editor argues, is enough to trace the development of the sisters’ disagreement.\nText 2\nA letter sent in April reached its destination in June, after two letters written in May. For a reader tracing how each sister reacted to the other, the record of delivery is indispensable.",
+      "On which point do the authors of the two texts most clearly disagree?",
+      "Whether writing dates alone capture the course of the dispute",
+      "Whether letters reached the sisters in the order in which they were sent",
+      "Whether the sisters’ disagreement developed over several letters",
+      "Whether the edition should reproduce the words of both sisters"
+    ],
+    [
+      "Text 1\nIn a dry year, plants with deep roots produced more seed than shallow-rooted neighbors. I would use seed from the deep-rooted plants to restore the entire hillside.\nText 2\nIn wet years the upper slope still drains rapidly, while water lingers at the foot. In saturated soil our shallow-rooted plants set more seed than the deep-rooted ones.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "The choice may suit the upper slope better than the foot in some years.",
+      "Differences between slopes show that root depth played no role in the dry year.",
+      "The wet-year results favor shallow roots throughout the hillside in every year.",
+      "The dry-year comparison provides stronger guidance for the foot than for the summit."
+    ],
+    [
+      "Text 1\nThe portrait has often been attributed to the master because its blue pigment was costly. An apprentice working alone would have been unlikely to purchase it.\nText 2\nWorkshop ledgers show apprentices could draw on the master’s supplies for commissioned pieces. For private studies, each painter bought supplies separately. We do not know which kind of work the portrait was.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "The pigment’s value as evidence depends partly on the intended use of the portrait.",
+      "The ledger establishes that the master paid for this particular portrait’s pigment.",
+      "The price of blue helps identify the artist more for commissions than for studies.",
+      "An apprentice’s access to supplies excludes the master as a possible painter."
+    ],
+    [
+      "Text 1\nCounting distinct tools gives a better sense of an excavation’s range of activities than counting fragments. A broken knife may account for dozens of fragments.\nText 2\nI count the kinds of wear on each tool. One knife can bear traces of cutting hides and carving wood, while a dozen knives may all have served a single task.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "Many finds can result from relatively few activities.",
+      "Each intact implement should count as exactly one activity.",
+      "Wear on a tool is the only dependable basis for identifying its use.",
+      "Reassembling fragments is enough to establish how many tasks occurred."
+    ],
+    [
+      "Text 1\nA training program asked readers to pause after each paragraph and predict the next event. They later remembered more plot details. Making predictions may have sharpened their attention to the story.\nText 2\nAn equally long pause spent recalling the previous paragraph produced the same improvement in our study. Readers who paused without a task showed little gain.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "Active reflection may help even when it is directed backward rather than forward.",
+      "The extra reading time by itself accounts for the memory advantage.",
+      "The recall group’s success shows that prediction impaired attention.",
+      "Only readers who accurately predicted later events remembered the story."
+    ],
+    [
+      "Text 1\nThe city’s new sound map gives every block a single value based on the loudest minute recorded there. That seems sensible for locating places where sudden noise may interrupt conversation.\nText 2\nFor planning a library I would prefer a measure of how often noise exceeds a threshold. An isolated siren and a train passing every five minutes could produce the same peak.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "A brief loud event can determine a block’s rating on the current map.",
+      "The current map distinguishes recurring noise from isolated peaks.",
+      "A measure designed for library planning best predicts any interruption.",
+      "The loudest minute should be discarded when mapping city sounds."
+    ],
+    [
+      "Text 1\nTo reconstruct the route of the old procession, I followed the order of landmarks in the festival song. Singers still name the fountain immediately before the mill.\nText 2\nThe song groups names by the number of beats they occupy. In an early version, when the mill had a longer name, its verse came much later although the building stood on the same site.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "Rhythm may shape the list even when sites stay put.",
+      "The old name of the mill fixes its original distance from the fountain.",
+      "The change in verse position documents a change in the procession’s route.",
+      "The present song must trace the route more faithfully than the earlier one."
+    ],
+    [
+      "Text 1\nA seed bank should keep several samples of a crop from neighboring farms. Even plants bearing the same local name may differ in their tolerance of salty soil.\nText 2\nWhen our storage space shrank, we screened samples for responses to salt, drought and cold. We kept samples from the same village when each showed a different combination of responses.",
+      "Based on the texts, which statement would both authors most likely agree with?",
+      "Origins close together do not by themselves make two samples redundant.",
+      "Sharing a local name predicts identical responses to environmental stress.",
+      "Each farm should be represented even when its samples duplicate others.",
+      "Salt tolerance should outweigh every other trait in a storage decision."
+    ],
+    [
+      "Text 1\nThe gallery’s free admission policy succeeded in bringing in first-time visitors. Their share of the audience rose substantially in the first month, just as we had hoped.\nText 2\nDuring that month a renovation closed the room used for weekly members’ events. Even if the usual number of newcomers arrived, the absence of regulars could increase the newcomers’ share.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "A change in audience composition need not mean more newcomers entered.",
+      "Closing the room probably increased the absolute number of first visits.",
+      "A higher share proves that membership declined after admission became free.",
+      "An unchanged number of newcomers would leave their audience share unchanged."
+    ],
+    [
+      "Text 1\nThe last line of the play repeats a promise from the opening scene. This return to the beginning makes the ending reassuring, as though order has been restored.\nText 2\nAt the start the promise is made by someone able to keep it. At the end a child repeats it to an empty room. I hear the same words as a measure of what has been lost.",
+      "On which point do the authors of the two texts most clearly disagree?",
+      "Whether repeating the promise conveys loss or reassurance",
+      "Whether the final speaker intends to recall the promise made at the opening",
+      "Whether the audience hears the original promise before the child speaks",
+      "Whether the wording of the promise changes with the identity of the speaker"
+    ],
+    [
+      "Text 1\nThe first coastal survey missed many nests hidden beneath ledges. Later teams used mirrors to look underneath, so the reported increase could be an artifact of the improved search.\nText 2\nWe compared only stretches of beach with no ledges. Search procedures there remained the same, and recorded nests increased on those stretches as well. We have no independent count for the ledges.",
+      "How would the author of Text 2 most likely respond to the argument in Text 1?",
+      "Mirrors might affect counts under ledges but cannot explain the rise elsewhere.",
+      "The unchanged search on open beaches establishes the size of the increase under ledges.",
+      "The rise on open beaches indicates that the mirrors missed more nests than the original search.",
+      "The lack of a second count under ledges prevents any test of the proposed explanation."
+    ]
+  ],
+  "try": [
+    "Text 1\nThe new footbridge has shortened the walk to school. For that reason alone I consider the project a success.\nText 2\nA shorter route matters. Still, until the steep steps are replaced with a ramp, many families cannot use the bridge.",
+    "How would the author of Text 2 most likely respond to the argument in Text 1?",
+    "A shorter route is only one measure of success.",
+    "The bridge has failed to shorten the walk to school.",
+    "A ramp would make the walk longer for most families.",
+    "The shorter route already serves everyone who needs it."
+  ]
+}

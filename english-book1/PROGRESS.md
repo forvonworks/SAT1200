@@ -1,6 +1,6 @@
 # Book 1 production checkpoint
 
-**26/28** standalone lessons checked. Next unfinished lessons, in order: 27, 28. Resume with the first missing number. Additional sources may be in parallel review locally.
+**28/28** standalone lessons checked. Complete. Awaiting owner review. No assembly or volume decision.
 
 Checked means content review, final option mapping, whole-item checks, full rendering and visual spot-check. [Teacher answer sheet](ANSWER-SHEET.md) · [Standards and audit](../research/english/book1-item-quality.md).
 
@@ -32,3 +32,5 @@ Checked means content review, final option mapping, whole-item checks, full rend
 | 24 | [Supporting a Claim with a Finding](lesson-24.pdf) | [JSON](lesson-24.json) | [TSV](vocab/24.tsv) | 10 |
 | 25 | [Challenging a Claim with a Finding](lesson-25.pdf) | [JSON](lesson-25.json) | [TSV](vocab/25.tsv) | 10 |
 | 26 | [Testing a claim against data](lesson-26.pdf) | [JSON](lesson-26.json) | [TSV](vocab/26.tsv) | 15 |
+| 27 | [Logical Inference](lesson-27.pdf) | [JSON](lesson-27.json) | [TSV](vocab/27.tsv) | 9 |
+| 28 | [Cross-Text Connections](lesson-28.pdf) | [JSON](lesson-28.json) | [TSV](vocab/28.tsv) | 12 |

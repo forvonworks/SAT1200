@@ -573,3 +573,47 @@ Teacher reference. Practice numbering restarts with each lesson. The worked exam
 | 13 | B | 28 | A | 43 | D |
 | 14 | D | 29 | A | 44 | B |
 | 15 | B | 30 | D | 45 | D |
+
+## Lesson 27 · Logical Inference
+
+**Try It Yourself** — A
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | A | 16 | D | 31 | A |
+| 2 | B | 17 | C | 32 | B |
+| 3 | A | 18 | A | 33 | D |
+| 4 | B | 19 | D | 34 | C |
+| 5 | A | 20 | B | 35 | B |
+| 6 | B | 21 | D | 36 | C |
+| 7 | D | 22 | C | 37 | C |
+| 8 | D | 23 | C | 38 | D |
+| 9 | C | 24 | A | 39 | A |
+| 10 | B | 25 | B | 40 | D |
+| 11 | C | 26 | C | 41 | A |
+| 12 | C | 27 | D | 42 | D |
+| 13 | D | 28 | A | 43 | B |
+| 14 | A | 29 | B | 44 | A |
+| 15 | C | 30 | B | 45 | C |
+
+## Lesson 28 · Cross-Text Connections
+
+**Try It Yourself** — A
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | C | 16 | D | 31 | A |
+| 2 | C | 17 | A | 32 | B |
+| 3 | D | 18 | C | 33 | B |
+| 4 | A | 19 | D | 34 | A |
+| 5 | B | 20 | D | 35 | D |
+| 6 | D | 21 | B | 36 | D |
+| 7 | A | 22 | A | 37 | A |
+| 8 | A | 23 | C | 38 | D |
+| 9 | C | 24 | B | 39 | B |
+| 10 | B | 25 | A | 40 | C |
+| 11 | B | 26 | C | 41 | A |
+| 12 | D | 27 | C | 42 | C |
+| 13 | D | 28 | D | 43 | D |
+| 14 | C | 29 | A | 44 | C |
+| 15 | B | 30 | B | 45 | B |

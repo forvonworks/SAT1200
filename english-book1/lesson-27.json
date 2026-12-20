@@ -1,0 +1,394 @@
+{
+  "title": "Logical Inference",
+  "definition": "A question asks what follows from the facts or how to complete a passage logically. Connect the clues without assuming the author has proved more than the text supports.",
+  "steps": [
+    "Locate the gap or the claim you must infer. Look for a clue to the relationship, such as “therefore” or “yet.”",
+    "Restate the relevant facts. Preserve dates, groups and words such as “only” or “some.”",
+    "Join the facts in the smallest conclusion they support.",
+    "Check for reversed logic, hidden assumptions and claims of cause based only on a pattern."
+  ],
+  "notes": [
+    "“It follows that” asks what the date rules out.",
+    "Silver ink first reached the workshop in 1890. The label is original to the print.",
+    "An original label using that ink puts the print in 1890 or later.",
+    "“No earlier than 1890” fits. The workshop could have used silver ink for many years."
+  ],
+  "worked": [
+    "A workshop began using silver ink in **1890**. Before that year it had none. The workshop wrote and attached a label to each of its prints on the day it was made. The **original label** on one such print uses silver ink. It follows that ~___~",
+    "Which choice most logically completes the text?",
+    "the print was made no earlier than 1890.",
+    "the print was made in 1890 itself.",
+    "the workshop printed only in silver after 1890.",
+    "the label was attached years after the print was made."
+  ],
+  "practice": [
+    [
+      "The last bus to the lake leaves at six. Ali arrived at the stop for the first time that day at six fifteen to catch a bus to the lake. All buses had left on time. Thus, ___",
+      "Which choice most logically completes the text?",
+      "Ali had missed the last bus to the lake.",
+      "the last bus had been delayed by fifteen minutes.",
+      "Ali had taken an earlier bus to the lake.",
+      "Ali waited for a bus that left at six fifteen."
+    ],
+    [
+      "A pottery shop with several shelves keeps all its handmade bowls on the top shelf. A visitor picked up a bowl from the bottom shelf, where the shopkeeper had placed it that morning. Assuming the shop followed its rule, ___",
+      "Which choice most logically completes the text?",
+      "the visitor chose a bowl that was not handmade.",
+      "every bowl on the top shelf was handmade.",
+      "the visitor preferred handmade bowls to other bowls.",
+      "the shopkeeper had made the bowl that morning."
+    ],
+    [
+      "A small plant in an otherwise dark growth chamber bends toward the brightest light. A gardener moved the only lamp from the left side of the plant to the right. If the plant continues to respond as before, ___",
+      "Which choice most logically completes the text?",
+      "it will begin bending to the right.",
+      "it will continue bending toward the left.",
+      "it will produce larger leaves immediately.",
+      "it will need a second lamp to grow."
+    ],
+    [
+      "The student newspaper prints one poem in every issue. It published twelve issues last year, and no poem appeared twice. Thus, last year the newspaper ___",
+      "Which choice most logically completes the text?",
+      "printed twelve different poems.",
+      "featured exactly twelve different poets.",
+      "published a new poem every week.",
+      "printed only poems by students."
+    ],
+    [
+      "Birds built a nest in a tree outside a classroom. Before the pupils went home on Friday, the nest held three unbroken eggs. On Monday morning, three newly hatched chicks occupied that same nest. Most likely, while the pupils were away, ___",
+      "Which choice most logically completes the text?",
+      "the eggs hatched over the weekend.",
+      "the pupils brought the chicks to school.",
+      "the birds built a second nest nearby.",
+      "the chicks learned to fly on Friday."
+    ],
+    [
+      "A guide can take at most eight people into a cave at a time. A group of ten arrives, and every member wants to enter with the same guide. To take them all through the cave, the guide must ___",
+      "Which choice most logically completes the text?",
+      "lead at least two trips.",
+      "take exactly five people on each trip.",
+      "bring in a second guide.",
+      "leave two people outside for the whole visit."
+    ],
+    [
+      "The material used for a jacket changes from white to blue when wet and turns white again as soon as it dries. After a walk in the rain, the sleeves were blue and the back was white. These details suggest that ___",
+      "Which choice most logically completes the text?",
+      "the sleeves were still wet when examined.",
+      "the back had never been touched by rain.",
+      "the jacket was entirely dry after the walk.",
+      "the sleeves had been blue before the rain began."
+    ],
+    [
+      "The concert program lists the flute solo immediately after the choir and immediately before the violin duet. If the performance follows the program and the choir has just finished, ___",
+      "Which choice most logically completes the text?",
+      "the flute solo will be next.",
+      "the violin duet will begin immediately.",
+      "the flute solo has already ended.",
+      "the concert has reached its final piece."
+    ],
+    [
+      "The west gate of a botanical garden is open only on days when the gardener is present. A runner entered through that gate on Tuesday while it was open. It follows that ___",
+      "Which choice most logically completes the text?",
+      "the gardener was present on Tuesday.",
+      "the gardener opened every gate on Tuesday.",
+      "the runner was the first visitor on Tuesday.",
+      "the gardener is present every Tuesday."
+    ],
+    [
+      "A family stores all its winter blankets in a chest each spring. This year the chest would hold only six of the family’s eight blankets, even when each was rolled as tightly as possible. To store all eight without changing the capacity of the chest, the family must ___",
+      "Which choice most logically completes the text?",
+      "find another place for at least two blankets.",
+      "roll all eight blankets more tightly to fit them inside.",
+      "set aside at least six blankets for storage elsewhere.",
+      "purchase exactly two more chests."
+    ],
+    [
+      "A camp requires a parent’s signature before a child can join a canoe trip. Zoya’s form still lacked that signature when the group set out. Under the camp’s rule, ___",
+      "Which choice most logically completes the text?",
+      "Zoya was ineligible to join that trip.",
+      "Zoya had chosen to stay at camp.",
+      "Zoya’s parents were away on a trip.",
+      "no child with a signed form stayed behind."
+    ],
+    [
+      "An outdoor screen is easy to see only after dark. Sunset will be an hour later in June than it was in April. To keep the same interval between sunset and the start of each film, the organizers should ___",
+      "Which choice most logically completes the text?",
+      "begin June screenings an hour later.",
+      "begin June screenings an hour earlier.",
+      "make the June films an hour shorter.",
+      "keep the same start time in both months."
+    ],
+    [
+      "Every book returned to the library after closing goes into a locked box. Only the morning staff have keys to the box. Rina returned a book an hour after closing. These details suggest that ___",
+      "Which choice most logically completes the text?",
+      "it would stay locked away until a key holder arrived.",
+      "it was the only book returned after closing.",
+      "the evening staff would place it on a shelf that night.",
+      "Rina would have to return to the library the next morning."
+    ],
+    [
+      "A wildlife camera takes a picture whenever an animal crosses a marked line. The camera worked throughout the night, but its memory card contained no new pictures at dawn. Assuming it stored every picture it took, ___",
+      "Which choice most logically completes the text?",
+      "no animal crossed the line overnight.",
+      "no animal came near the camera overnight.",
+      "the marked line was invisible in the dark.",
+      "an animal crossed the line before midnight without being recorded."
+    ],
+    [
+      "A row of lamps draws power from a single battery. When that battery is disconnected, all the lamps go dark. One lamp is now dark, but the others are shining. Hence, ___",
+      "Which choice most logically completes the text?",
+      "a disconnected battery cannot explain the dark lamp.",
+      "the battery has been disconnected from the entire row.",
+      "every lamp needs a new bulb.",
+      "the dark lamp draws more power than the others."
+    ],
+    [
+      "The town clock was installed in 1912. A photograph in an undated album shows the clock in its tower and a bakery that closed permanently and was demolished in 1920. These details suggest that ___",
+      "Which choice most logically completes the text?",
+      "it dates from 1912 through 1920, inclusive.",
+      "it must have been taken in 1912.",
+      "it was taken before construction of the tower began.",
+      "it must date from the year the bakery closed."
+    ],
+    [
+      "A writing club accepts stories and poems. Each member submitted at most one entry in each category. The number of entries exceeded the number of members, even though some members submitted nothing. Therefore, ___",
+      "Which choice most logically completes the text?",
+      "some members submitted both a story and a poem.",
+      "some members submitted two different poems.",
+      "all members who submitted poems also submitted stories.",
+      "every member who submitted a story also submitted a poem."
+    ],
+    [
+      "Biologists inspecting flowers found slightly more striped beetles on white blooms than on yellow ones. Yet stripes appeared on just 15 percent of the beetles on white blooms and on half of those on yellow blooms. The apparent discrepancy is possible because ___",
+      "Which choice most logically completes the text?",
+      "the researchers found more beetles in total on white blooms.",
+      "the two groups of beetles were equal in size.",
+      "striped beetles outnumbered unstriped ones on yellow blooms.",
+      "the researchers found more beetles in total on yellow blooms."
+    ],
+    [
+      "In an old play, a messenger tells the audience about a battle that takes place offstage. The surviving script omits the speech, but the following scene begins with characters arguing about the messenger’s exact choice of words. This suggests that ___",
+      "Which choice most logically completes the text?",
+      "the characters were meant to have heard a report of the battle.",
+      "the actors staged the entire battle for the audience.",
+      "the messenger was absent from all early versions of the play.",
+      "the characters agreed on the meaning of the report."
+    ],
+    [
+      "A survey asked residents to name one public space they used most. The riverside park received the most mentions. A smaller survey limited to people over seventy placed the central square first. These details suggest that ___",
+      "Which choice most logically completes the text?",
+      "the two groups of respondents differed in their top choice.",
+      "most residents over seventy never visit the riverside park.",
+      "the central square was the least popular space in the broader survey.",
+      "the age of a respondent determines which public space that person uses."
+    ],
+    [
+      "Moss from two valleys grew equally well in a laboratory when given the same amount of water. In the wild, however, the moss grew faster in the wetter valley. These observations most directly support the possibility that ___",
+      "Which choice most logically completes the text?",
+      "differences in water supply contributed to the field pattern.",
+      "the moss from the wetter valley grew faster regardless of water supply.",
+      "laboratory conditions prevented either sample from growing.",
+      "the slower-growing valley received more rain than the other."
+    ],
+    [
+      "A publisher pays an illustrator a fixed fee for the first 500 copies of a book and a fixed additional payment for each copy beyond 500. Two books brought the illustrator equal payments under these same terms, although one sold more copies than the other. Therefore, ___",
+      "Which choice most logically completes the text?",
+      "neither book sold more than 500 copies.",
+      "both books sold exactly 500 copies.",
+      "only the better-selling book earned an additional sum.",
+      "the lower-selling book must have earned a higher fee per extra copy."
+    ],
+    [
+      "Two soil layers are undisturbed, and the lower one formed first. A seed in the lower layer dates to around 900 CE. A ceramic fragment lies in the upper layer. If the seed was deposited around 900 CE, ___",
+      "Which choice most logically completes the text?",
+      "the ceramic fragment was deposited after the seed.",
+      "the ceramic fragment was made before 900 CE.",
+      "the upper layer formed exactly one year after the lower one.",
+      "the two objects came from the same settlement."
+    ],
+    [
+      "In a public reading, a poet paused after the first line of each stanza. The printed poem has no punctuation at those points, and the sentences continue onto the next lines. A reader following punctuation alone would therefore ___",
+      "Which choice most logically completes the text?",
+      "miss a recurring feature of the poet’s delivery.",
+      "take longer pauses than the poet did at every line break.",
+      "find each stanza written as a separate sentence.",
+      "recognize all the pauses intended by the poet."
+    ],
+    [
+      "An orchard has two varieties of apple trees. The early variety is already in bloom at the last spring frost in most years, while the late variety usually blossoms afterward. Frost damages open flowers but leaves unopened buds unharmed. Under these conditions, ___",
+      "Which choice most logically completes the text?",
+      "the early variety is more exposed to frost damage during flowering.",
+      "the late variety will always produce more fruit per tree.",
+      "frost protects open flowers on trees that bloom early.",
+      "the two varieties are equally likely to have flowers open during frost."
+    ],
+    [
+      "A travel diary describes a market held every fifth day. The writer visited the market on the first day of a month and again on the eleventh. Assuming the schedule was followed, ___",
+      "Which choice most logically completes the text?",
+      "one market day fell between the writer’s two visits.",
+      "the market was open continuously between the visits.",
+      "the next market after the first visit fell on the eleventh.",
+      "exactly five market days passed between the visits."
+    ],
+    [
+      "Engineers added a layer of insulating material to one wall of a test room. The windows remained open at the same settings and continued to lose heat. Less heat escaped through that wall, but the room’s total heat loss stayed the same. If the measurements were accurate, ___",
+      "Which choice most logically completes the text?",
+      "heat loss through the rest of the room increased overall.",
+      "every other wall must have lost more heat than before.",
+      "the added material failed to reduce heat loss through the treated wall.",
+      "heat loss through the windows fell to zero."
+    ],
+    [
+      "One translator gives different English names to two plants described by the same local term. Her field notes explain that speakers point to one plant in spring and to another in autumn when using that term. These details suggest that ___",
+      "Which choice most logically completes the text?",
+      "she treated the season as relevant to identifying the plant intended.",
+      "she concluded that the two plants belong to the same species.",
+      "she used two names to reproduce a difference in local spelling.",
+      "she believed the speakers had stopped using the local term in autumn."
+    ],
+    [
+      "A new museum counted visits by scanning tickets at the entrance. Each visitor used a personal ticket that could not be transferred. Visitors who left for lunch had to scan the same ticket again on returning. The museum reported 1,800 scans in a week during which some visitors returned after lunch. Thus, ___",
+      "Which choice most logically completes the text?",
+      "fewer than 1,800 people generated those scans.",
+      "exactly 900 ticket holders visited the museum that week.",
+      "half the visitors returned at least once during the week.",
+      "the museum sold more tickets than it recorded scans."
+    ],
+    [
+      "A painter labeled a view of the bell tower “Early Morning.” Yet the direction of the painted shadow matches only the afternoon sun at that site. The painter often worked from sketches made at several times of day. Together, these clues suggest that ___",
+      "Which choice most logically completes the text?",
+      "the painting combines details observed at different times.",
+      "the artist never saw the tower in the morning.",
+      "the tower cast that shadow throughout the entire day.",
+      "the signature was added by someone other than the artist."
+    ],
+    [
+      "To study migration, fieldworkers attached a unique tag to each fish they released. A receiver near the coast operated throughout April. An upstream receiver ran only in May. Seventeen tags appeared in both records. The tags stayed on the fish, but the receivers sometimes missed passing tags. The team can therefore conclude that ___",
+      "Which choice most logically completes the text?",
+      "at least seventeen fish were detected near the coast in April and upstream in May.",
+      "exactly seventeen fish traveled between the two sites during the study.",
+      "each fish first recorded upstream had avoided the coast in April.",
+      "the seventeen fish stayed near the coast until the upstream receiver began operating."
+    ],
+    [
+      "A composer reused an eight-bar melody in two works. The manuscript of the first bears the date 1846. The second survives only in a copy made in 1852, but a concert review from 1843 describes the second work without quoting its music. These details suggest that ___",
+      "Which choice most logically completes the text?",
+      "the dated sources alone cannot establish which work first contained the melody.",
+      "the 1843 review proves that the second work already included the melody by then.",
+      "the melody must have passed from the first work to the second between 1846 and 1852.",
+      "both works were performed with the same melody before the 1843 review appeared."
+    ],
+    [
+      "A survey of woodland birds identifies species by their calls. During nesting season, males of one species become quieter while remaining in their usual territories. Females of that species are equally quiet throughout the year. If the survey method stays the same, a decline in detections during nesting season ___",
+      "Which choice most logically completes the text?",
+      "could reflect reduced calling even if the number of birds stayed constant.",
+      "would demonstrate that pairs had abandoned their territories.",
+      "could be attributed specifically to a seasonal change in female behavior.",
+      "would necessarily be smaller than the actual decline in population."
+    ],
+    [
+      "Only a manuscript bearing the royal seal could enter an archive through the main office. The archive also accepted unsealed donations through a separate office until it closed in 1750. A manuscript that never bore a seal entered through one of these two offices, though its entry date is missing. Thus, ___",
+      "Which choice most logically completes the text?",
+      "the manuscript entered through the donation office no later than 1750.",
+      "the manuscript must have been written in the year the donation office closed.",
+      "the manuscript could have entered through the main office before 1750.",
+      "the manuscript was accepted after the archive stopped taking unsealed donations."
+    ],
+    [
+      "A town gives every street an annual safety rating based on the number of accidents per thousand trips. On Mill Street the number of accidents rose by one-quarter after a new bridge opened, while the number of trips doubled over the same period. These details suggest that ___",
+      "Which choice most logically completes the text?",
+      "the rate fell even though the accident count rose.",
+      "the rate rose by one-quarter because more accidents occurred.",
+      "the rate dropped to exactly half its earlier value.",
+      "the bridge made each individual driver more cautious."
+    ],
+    [
+      "To identify the source of pottery clay, a laboratory compares six mineral concentrations. Clay from valley A and valley B matches on five. On the sixth, the valleys differ sharply, but firing pottery changes that concentration unpredictably. If a fired vessel matches both valleys on the first five measures, ___",
+      "Which choice most logically completes the text?",
+      "the laboratory’s six measures may leave its source unresolved.",
+      "the vessel’s source must be the valley with the higher sixth concentration.",
+      "the vessel must contain an equal mixture of clays from both valleys.",
+      "firing must have changed all six concentrations by the same amount."
+    ],
+    [
+      "Researchers compared two treatments for a leaf disease. The plants given treatment X were already less severely affected than those given Y. After a month, the X group still had fewer damaged leaves on average. These details suggest that ___",
+      "Which choice most logically completes the text?",
+      "the final averages alone cannot establish that X reduced damage more than Y did.",
+      "the difference at the beginning proves that neither treatment helped.",
+      "Y must have caused damage because its group had more damaged leaves at the end.",
+      "X must have produced the larger improvement because its group finished ahead."
+    ],
+    [
+      "A critic argues that in a certain novel each chapter narrated by the child contains a detail the adult narrator later explicitly contradicts. A newly recovered chapter is told by the child and contains no detail contradicted anywhere in the surviving adult narration. If the critic’s account holds for the complete novel, ___",
+      "Which choice most logically completes the text?",
+      "some relevant adult narration may still be missing.",
+      "the child cannot have narrated the recovered chapter.",
+      "the adult narrator must correct every detail in the new chapter.",
+      "the recovered chapter must follow the last adult chapter in the complete novel."
+    ],
+    [
+      "An underground tank receives water only from rainfall and loses water only through a drain. After a week of heavy rain, the water level was lower than at the start of the week. An inspection confirmed that the level gauge worked properly and that rainwater had entered the tank. This apparent paradox is resolved if ___",
+      "Which choice most logically completes the text?",
+      "more water passed through the drain than entered the tank.",
+      "rainfall exactly balanced losses through the drain over the week.",
+      "the drain remained closed throughout the entire week.",
+      "rainwater entered faster than the drain could release it all week."
+    ],
+    [
+      "A study of newspaper language counted a term once per article, no matter how often it occurred within that article. The number of articles containing the term doubled between two years, while the total number of articles tripled. Accordingly, ___",
+      "Which choice most logically completes the text?",
+      "the term appeared in a smaller fraction of articles in the second year.",
+      "the total number of individual uses of the term must have doubled.",
+      "each article containing the term used it fewer times in the second year.",
+      "readers encountered the term in exactly one-third of all articles in the second year."
+    ],
+    [
+      "An exhibit groups masks by the ceremonies in which they were used. Earlier records classified the same masks by the materials from which they were made. Although a material could be used in many ceremonies, each mask was assigned to just one. Two masks that occupied different material categories now share a display case devoted to a single ceremony. These details suggest that ___",
+      "Which choice most logically completes the text?",
+      "a common use could bring together masks that differ in material.",
+      "the earlier records must have misidentified the material of one mask.",
+      "the masks were made by the same person for the same performance.",
+      "a material category uniquely predicted how every mask in it was used."
+    ],
+    [
+      "Some pollen remains identifiable in lake sediments for centuries. However, pollen from one tree species breaks down rapidly in acidic water. A core from a lake known to have been acidic for centuries contains no identifiable pollen of that tree. Therefore, ___",
+      "Which choice most logically completes the text?",
+      "pollen loss could conceal a former population of the tree.",
+      "the tree could not have grown near the lake at any time in the past.",
+      "the lake must have become acidic after the tree disappeared.",
+      "the tree certainly grew nearby but produced no pollen."
+    ],
+    [
+      "A committee adopted a proposal only if it passed both a cost review and a safety review. A surviving note reports that one proposal passed the safety review but was never adopted. The records do not say whether any other conditions applied. It follows that ___",
+      "Which choice most logically completes the text?",
+      "the note leaves the cost review’s outcome uncertain.",
+      "the proposal necessarily failed the cost review.",
+      "the proposal passed both reviews because it passed one.",
+      "the committee adopted every proposal that passed both reviews."
+    ],
+    [
+      "Two villages recorded equal numbers of households in a census. In one village, a household meant everyone sharing a roof. In the other, people under one roof counted as separate households if they prepared meals separately. Each meal group lived under just one roof. Several roofs in the second village sheltered more than one such group. Using the first village’s definition for both would therefore ___",
+      "Which choice most logically completes the text?",
+      "give the second village fewer households than the first.",
+      "increase the recorded number of households in the first village.",
+      "leave the two counts equal unless the villages differed in population.",
+      "show that the first village had more residents per household."
+    ],
+    [
+      "To use a tunnel, a robot must fit through its narrowest point and carry enough power to complete the crossing. A new battery extends the robot’s range beyond the tunnel’s length but adds four centimeters to its width. Before the change, the robot had only three centimeters of total clearance at the narrowest point. Assuming its orientation is fixed, ___",
+      "Which choice most logically completes the text?",
+      "the extra range cannot enable a crossing with the battery installed.",
+      "the robot can now cross because the battery provides sufficient power.",
+      "the robot could cross with its original battery because it fit the opening.",
+      "the new battery leaves a centimeter of clearance for the robot."
+    ]
+  ],
+  "try": [
+    "Only instruments that have passed their most recent safety test may be used in the school concert. A cello with a cracked neck failed the test yesterday, and no further tests will take place until after the concert. Therefore, ___",
+    "Which choice most logically completes the text?",
+    "the cello cannot be used in this concert.",
+    "every other instrument passed the test yesterday.",
+    "the cello will pass its next safety test.",
+    "the school will have to cancel the entire concert."
+  ]
+}
