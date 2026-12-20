@@ -1,0 +1,390 @@
+{
+  "title": "Pronoun Agreement",
+  "definition": "When choices change a pronoun or a pointing word such as this or these, trace the reference. The form must fit the noun it represents or introduces.",
+  "steps": [
+    "Name the intended referent. For a pointing word before a noun, find the noun it introduces.",
+    "Check number and role. Substitute the noun to test the meaning, especially if a closer noun could distract you."
+  ],
+  "worked": [
+    "A **pair of binoculars** lay beside **three maps** on the counter. The guide folded ~___~ and slipped all three into a waterproof folder.",
+    "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "them",
+    "it",
+    "they",
+    "its"
+  ],
+  "notes": [
+    "The guide folds the three maps. The clue “all three” rules out the pair of binoculars.",
+    "Maps is plural and receives the action folded. The object form them fits both conditions."
+  ],
+  "practice": [
+    [
+      "A pear tree stands in the school garden. Each spring ___ produces hundreds of white flowers.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "they",
+      "we",
+      "he"
+    ],
+    [
+      "After collecting the shells, Mina rinsed ___ in clean water.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "them",
+      "it",
+      "they",
+      "its"
+    ],
+    [
+      "A bicycle tire needs enough air to hold ___ shape.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "its",
+      "their",
+      "your",
+      "our"
+    ],
+    [
+      "The soil contains small pieces of rock. ___ pieces become smoother as water moves them downstream.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "These",
+      "This",
+      "That",
+      "It"
+    ],
+    [
+      "When the museum acquired a new painting, workers hung ___ near the entrance.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "them",
+      "they",
+      "its"
+    ],
+    [
+      "The swans raised ___ wings as a boat approached.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "their",
+      "its",
+      "our",
+      "your"
+    ],
+    [
+      "The paper is folded into a triangle. ___ shape gives the model a pointed nose.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "This",
+      "These",
+      "Those",
+      "They"
+    ],
+    [
+      "Before a seed can grow, ___ must absorb water.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "they",
+      "them",
+      "we"
+    ],
+    [
+      "At dawn the lamps turn off automatically. At sunset ___ light up again.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "they",
+      "it",
+      "them",
+      "we"
+    ],
+    [
+      "An explorer found an old coin in the sand. She took ___ to a historian for examination.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "them",
+      "they",
+      "its"
+    ],
+    [
+      "The two kittens followed a trail back to ___ mother.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "their",
+      "its",
+      "our",
+      "your"
+    ],
+    [
+      "Some birds bury nuts in autumn and dig ___ up in winter.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "them",
+      "it",
+      "they",
+      "its"
+    ],
+    [
+      "The island is surrounded by a reef. A line of red buoys marks the outer edge of ___ reef.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "this",
+      "these",
+      "those",
+      "them"
+    ],
+    [
+      "The dancers practiced a difficult turn until ___ could perform it without stopping.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "they",
+      "it",
+      "them",
+      "its"
+    ],
+    [
+      "A sunflower turns toward the light as ___ grows taller.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "they",
+      "them",
+      "us"
+    ],
+    [
+      "The photographer packed a flash and a spare battery in a soft pouch. She later removed both items and tested ___ separately.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "them",
+      "it",
+      "they",
+      "its"
+    ],
+    [
+      "One of the wheels on the cart has lost several spokes. The carpenter will replace the damaged wheel before ___ breaks completely.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "they",
+      "them",
+      "we"
+    ],
+    [
+      "The tiny seeds of the poppy travel far from the original plant when the wind carries ___ away.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "them",
+      "it",
+      "they",
+      "its"
+    ],
+    [
+      "A row of tall windows lights the room. Each window has a latch that keeps ___ shut on windy days.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "them",
+      "they",
+      "its"
+    ],
+    [
+      "A team measured the depth of a lake at eighteen points. ___ measurements helped reveal a channel hidden beneath the surface.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "These",
+      "That",
+      "This",
+      "It"
+    ],
+    [
+      "The museum owns two copies of an early printed book. Although the covers differ, the copies still have all ___ original pages.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "their",
+      "its",
+      "his",
+      "our"
+    ],
+    [
+      "The weight of the newly fallen snow bent several young trees until ___ touched the ground with their tips.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "they",
+      "it",
+      "them",
+      "its"
+    ],
+    [
+      "To keep the silk from fading, workers store ___ in boxes lined with acid-free paper.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "them",
+      "they",
+      "its"
+    ],
+    [
+      "Two brief flashes appeared on the monitor. The delay between ___ lasted less than a second.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "them",
+      "it",
+      "they",
+      "their"
+    ],
+    [
+      "A process called evaporation changes liquid water into vapor. Heat from the sun can speed up ___ process.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "this",
+      "those",
+      "these",
+      "they"
+    ],
+    [
+      "The musicians in the quartet take turns choosing the opening piece. Before a performance, ___ meet to discuss their selections.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "they",
+      "it",
+      "them",
+      "its"
+    ],
+    [
+      "Each page of the journal contains a drawing. A date beneath each drawing indicates when the artist completed ___.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "them",
+      "they",
+      "its"
+    ],
+    [
+      "Three bridges connect the village to the mainland. Built at different times, ___ share a distinctive pattern of arches.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "they",
+      "it",
+      "them",
+      "us"
+    ],
+    [
+      "The city added a second entrance to the station. The architect placed ___ closer to the bus stop than the original entrance.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "them",
+      "they",
+      "its"
+    ],
+    [
+      "In 1900, several ponds dotted the valley floor. A survey published last year found that only two of ___ still held water throughout the summer.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "them",
+      "it",
+      "they",
+      "their"
+    ],
+    [
+      "A sequence of five notes opens the opera. When the entire sequence returns in the final scene, ___ has a slower rhythm.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "them",
+      "they",
+      "its"
+    ],
+    [
+      "Each of the boats in the harbor has a unique registration number. Before a boat may dock, the harbor master must verify that ___ matches the number in the ledger.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "them",
+      "they",
+      "those"
+    ],
+    [
+      "The daily readings in a research notebook had almost faded away. After enhancing the contrast on the page, a technician was able to read ___ one by one.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "them",
+      "it",
+      "they",
+      "their"
+    ],
+    [
+      "The lower shelves of the cabinet contain fragments of a single vase. To reconstruct the vessel, conservators must determine how ___ fragments once fit together.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "these",
+      "this",
+      "that",
+      "it"
+    ],
+    [
+      "At the center of the painted ceiling is a small star surrounded by dozens of dots. Unlike the dots that surround it, ___ has a thin ring of gold.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "them",
+      "they",
+      "its"
+    ],
+    [
+      "The three letters that survived the fire were stored in a badly warped cabinet. A specialist photographed ___ individually before opening the first of the three.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "them",
+      "it",
+      "they",
+      "its"
+    ],
+    [
+      "A new survey of coastal wetlands draws on photographs taken during storms. Despite the unusual conditions under which the photographs were taken, ___ show the shoreline clearly.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "they",
+      "it",
+      "them",
+      "its"
+    ],
+    [
+      "Every copy of the chart includes a scale in the lower corner. Without ___ scale, the distances between the islands would be impossible to estimate from the chart alone.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "that",
+      "these",
+      "those",
+      "them"
+    ],
+    [
+      "The ink used for the comments in the margins differs from the ink in the main text. A chemical analysis of the marginal ink revealed that ___ contains traces of copper.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "they",
+      "them",
+      "we"
+    ],
+    [
+      "The engines were once attached to a single shaft. After the shaft fractured, technicians disconnected both engines and mounted ___ on separate stands.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "them",
+      "it",
+      "they",
+      "its"
+    ],
+    [
+      "A particular species of orchid depends on several kinds of bees. As the insects enter a flower, pollen sticks to ___ backs and travels to other flowers.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "their",
+      "its",
+      "our",
+      "your"
+    ],
+    [
+      "A recording of the songs of several whales contains a stretch of silence. When replayed at half speed, ___ reveals a faint whistle during that interval.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "it",
+      "they",
+      "them",
+      "its"
+    ],
+    [
+      "The west wall of the ruins bears two inscriptions in the same language. A small difference in the way the dates are written suggests that ___ were carved decades apart.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "they",
+      "it",
+      "them",
+      "its"
+    ],
+    [
+      "The introduction of a single new ferry shortened travel times for hundreds of commuters. The port later documented the effect of ___ change on traffic across the nearby bridge.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "this",
+      "those",
+      "these",
+      "they"
+    ],
+    [
+      "Researchers marked the positions of several pebbles on a sheet of glass. By comparing the sheet with a later photograph, the researchers could tell which pebbles had shifted and how far each of ___ had moved.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "them",
+      "it",
+      "they",
+      "their"
+    ]
+  ],
+  "try": [
+    "A miniature camera sits inside the model train. As the train moves, the camera sends ___ images to a screen in the next room.",
+    "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "its",
+    "their",
+    "our",
+    "his"
+  ]
+}

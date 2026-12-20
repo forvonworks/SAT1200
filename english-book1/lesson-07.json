@@ -1,0 +1,392 @@
+{
+  "title": "Subject–Verb Agreement",
+  "definition": "When choices offer singular and plural verbs, identify the subject that controls the verb. A nearby noun can belong to a different phrase.",
+  "steps": [
+    "Find the verb slot. Ask who or what performs the action or has the stated property.",
+    "Set aside intervening descriptions. Keep the whole subject if two things are joined by and.",
+    "Match the verb to the subject in number. For there is or there are, look after the verb for the subject."
+  ],
+  "worked": [
+    "The **pattern** ~of dark lines~ on the two wings of this butterfly ___ remarkably similar to the pattern on a dry leaf.",
+    "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "is",
+    "are",
+    "have been",
+    "were"
+  ],
+  "notes": [
+    "What is similar to the leaf pattern? The pattern on the wings.",
+    "Set aside “of dark lines” and the description of the wings. The subject is pattern.",
+    "One pattern calls for is. Lines and wings are plural, but neither controls the verb."
+  ],
+  "practice": [
+    [
+      "A large wooden wheel ___ the stone inside the mill.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "turns",
+      "turn",
+      "are turning",
+      "have turned"
+    ],
+    [
+      "Both of the town’s libraries ___ open on Saturdays.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "are",
+      "is",
+      "was",
+      "being"
+    ],
+    [
+      "Each ticket ___ a small map on the back.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "has",
+      "have",
+      "having",
+      "to have"
+    ],
+    [
+      "The dancers ___ their rehearsal with a slow stretch.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "begin",
+      "begins",
+      "is beginning",
+      "has begun"
+    ],
+    [
+      "The roof of the station ___ passengers from the rain.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "protects",
+      "protect",
+      "are protecting",
+      "have protected"
+    ],
+    [
+      "Two lamps beside the door ___ the path at night.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "light",
+      "lights",
+      "lighting",
+      "to light"
+    ],
+    [
+      "The youngest member of the choir ___ the opening line alone.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "sings",
+      "sing",
+      "are singing",
+      "have sung"
+    ],
+    [
+      "There ___ a fountain in the center of the square.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "is",
+      "are",
+      "were",
+      "being"
+    ],
+    [
+      "The two halves of this shell ___ together perfectly.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "fit",
+      "fits",
+      "has fit",
+      "is fitting"
+    ],
+    [
+      "A single button ___ all four fans in the room.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "controls",
+      "control",
+      "are controlling",
+      "have controlled"
+    ],
+    [
+      "The apple tree and the pear tree ___ in different months.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "bloom",
+      "blooms",
+      "has bloomed",
+      "is blooming"
+    ],
+    [
+      "Every page of the old book ___ a sketch in the corner.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "includes",
+      "include",
+      "including",
+      "to include"
+    ],
+    [
+      "The doors to the main hall ___ outward for safety.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "open",
+      "opens",
+      "has opened",
+      "is opening"
+    ],
+    [
+      "A model of the city gates ___ on display at the museum.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "is",
+      "are",
+      "were",
+      "being"
+    ],
+    [
+      "The two lenses in this camera ___ different purposes.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "serve",
+      "serves",
+      "serving",
+      "has served"
+    ],
+    [
+      "The sound of footsteps in the empty corridors ___ from the upper floor.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "comes",
+      "come",
+      "are coming",
+      "have come"
+    ],
+    [
+      "One of the boats that carry passengers across the bay ___ on solar power alone.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "runs",
+      "run",
+      "are running",
+      "have run"
+    ],
+    [
+      "At either end of the long corridor ___ a staircase leading to the roof.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "stands",
+      "stand",
+      "are standing",
+      "have stood"
+    ],
+    [
+      "The ceramic tiles on the front of the building ___ scenes from local history.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "depict",
+      "depicts",
+      "is depicting",
+      "has depicted"
+    ],
+    [
+      "Neither route proposed by the engineers ___ a bridge across the deepest part of the valley.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "requires",
+      "require",
+      "requiring",
+      "have required"
+    ],
+    [
+      "A series of narrow channels beneath the fields ___ water away from the roots.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "directs",
+      "direct",
+      "are directing",
+      "have directed"
+    ],
+    [
+      "The instruments in the glass case, including a flute carved from bone, ___ to a private collector.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "belong",
+      "belongs",
+      "has belonged",
+      "belonging"
+    ],
+    [
+      "What appears to be one bright star ___ actually a pair of stars close together in the sky.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "is",
+      "are",
+      "were",
+      "being"
+    ],
+    [
+      "Both the speed of the wind and the height of the waves ___ the length of the crossing.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "affect",
+      "affects",
+      "has affected",
+      "affecting"
+    ],
+    [
+      "The trail that winds past the orchards and vineyards ___ at a small lake.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "ends",
+      "end",
+      "are ending",
+      "have ended"
+    ],
+    [
+      "Each of the desert plants in these two displays ___ a different method of storing water.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "uses",
+      "use",
+      "have used",
+      "are using"
+    ],
+    [
+      "Among the objects recovered from the shipwreck ___ three silver cups bearing the same emblem.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "are",
+      "is",
+      "was",
+      "being"
+    ],
+    [
+      "The number of languages spoken in the district ___ larger than the survey first suggested.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "is",
+      "are",
+      "were",
+      "being"
+    ],
+    [
+      "The artist, along with her two assistants, ___ the gallery windows before every exhibition.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "cleans",
+      "clean",
+      "are cleaning",
+      "have cleaned"
+    ],
+    [
+      "The records kept by the head of the expedition ___ a detailed account of the journey.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "provide",
+      "provides",
+      "has provided",
+      "is providing"
+    ],
+    [
+      "The extent to which the tiny cracks in the outer walls affect the strength of the entire structure ___ unknown.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "remains",
+      "remain",
+      "have remained",
+      "remaining"
+    ],
+    [
+      "Unlike the maps displayed near the entrance, the one mounted beside the stairs ___ the boundaries of all three provinces.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "shows",
+      "show",
+      "are showing",
+      "have shown"
+    ],
+    [
+      "The paintings that the curator of the new exhibition considers most significant ___ in the smallest room.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "hang",
+      "hangs",
+      "is hanging",
+      "has hung"
+    ],
+    [
+      "Behind the row of houses that faces the harbor ___ two workshops where fishing nets are still made by hand.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "lie",
+      "lies",
+      "has lain",
+      "lying"
+    ],
+    [
+      "A careful comparison of the two accounts, both of which describe the same meeting, ___ several differences in the order of events.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "reveals",
+      "reveal",
+      "have revealed",
+      "are revealing"
+    ],
+    [
+      "To measure the distance between two points on opposite sides of a canyon without crossing it ___ a useful skill for a surveyor.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "is",
+      "are",
+      "were",
+      "being"
+    ],
+    [
+      "The positions of the antenna and the metal screen that surrounds it ___ the strength of the signal reaching the receiver.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "determine",
+      "determines",
+      "has determined",
+      "determining"
+    ],
+    [
+      "The glaze on these bowls, unlike the pigments used to paint the rims, ___ traces of volcanic ash.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "contains",
+      "contain",
+      "have contained",
+      "containing"
+    ],
+    [
+      "That two unrelated groups of birds use nearly identical signals to warn their young ___ a puzzle for biologists.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "poses",
+      "pose",
+      "have posed",
+      "are posing"
+    ],
+    [
+      "More than one wooden panel from the rooms that underwent repairs ___ evidence of an earlier layer of paint.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "bears",
+      "bear",
+      "have borne",
+      "are bearing"
+    ],
+    [
+      "The scale of the repairs needed to restore the water channels that supply the city ___ larger than engineers had anticipated.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "is",
+      "are",
+      "were",
+      "being"
+    ],
+    [
+      "At the heart of the dispute between the two landowners ___ a question about the original course of the river.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "lies",
+      "lie",
+      "have lain",
+      "lying"
+    ],
+    [
+      "A number of sketches attributed to a single artist by the museum's first director ___ signatures in distinctly different handwriting.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "carry",
+      "carries",
+      "has carried",
+      "is carrying"
+    ],
+    [
+      "The fact that several of the smaller lakes freeze before the first snowfall ___ little about the depth of the largest lake.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "indicates",
+      "indicate",
+      "have indicated",
+      "are indicating"
+    ],
+    [
+      "The curve of the roof and the angle at which sunlight enters through the upper windows together ___ a narrow band of light across the floor.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "create",
+      "creates",
+      "has created",
+      "is creating"
+    ]
+  ],
+  "try": [
+    "Near the mouth of the cave, there ___ several narrow openings through which bats can enter at dusk.",
+    "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "are",
+    "is",
+    "has been",
+    "was"
+  ]
+}

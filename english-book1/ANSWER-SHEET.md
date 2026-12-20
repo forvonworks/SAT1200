@@ -67,3 +67,69 @@ Teacher reference. Practice numbering restarts with each lesson. The worked exam
 | 13 | D | 28 | C | 43 | D |
 | 14 | A | 29 | D | 44 | D |
 | 15 | B | 30 | B | 45 | A |
+
+## Lesson 05 · Pronoun Agreement
+
+**Try It Yourself** — D
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | A | 16 | D | 31 | B |
+| 2 | D | 17 | A | 32 | A |
+| 3 | B | 18 | C | 33 | A |
+| 4 | C | 19 | D | 34 | C |
+| 5 | B | 20 | B | 35 | C |
+| 6 | A | 21 | C | 36 | A |
+| 7 | B | 22 | B | 37 | C |
+| 8 | D | 23 | A | 38 | C |
+| 9 | A | 24 | D | 39 | B |
+| 10 | D | 25 | A | 40 | D |
+| 11 | C | 26 | D | 41 | B |
+| 12 | C | 27 | B | 42 | B |
+| 13 | D | 28 | C | 43 | A |
+| 14 | A | 29 | A | 44 | D |
+| 15 | C | 30 | B | 45 | D |
+
+## Lesson 06 · Finite or Nonfinite Verb
+
+**Try It Yourself** — B
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | A | 16 | D | 31 | D |
+| 2 | D | 17 | A | 32 | A |
+| 3 | D | 18 | B | 33 | D |
+| 4 | A | 19 | B | 34 | B |
+| 5 | D | 20 | C | 35 | C |
+| 6 | C | 21 | A | 36 | B |
+| 7 | B | 22 | C | 37 | C |
+| 8 | C | 23 | C | 38 | C |
+| 9 | D | 24 | B | 39 | A |
+| 10 | A | 25 | C | 40 | B |
+| 11 | B | 26 | B | 41 | D |
+| 12 | A | 27 | A | 42 | A |
+| 13 | B | 28 | D | 43 | B |
+| 14 | C | 29 | A | 44 | C |
+| 15 | B | 30 | D | 45 | D |
+
+## Lesson 07 · Subject–Verb Agreement
+
+**Try It Yourself** — A
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | C | 16 | D | 31 | B |
+| 2 | A | 17 | A | 32 | A |
+| 3 | D | 18 | B | 33 | C |
+| 4 | C | 19 | A | 34 | A |
+| 5 | A | 20 | B | 35 | C |
+| 6 | A | 21 | C | 36 | D |
+| 7 | D | 22 | C | 37 | D |
+| 8 | B | 23 | D | 38 | B |
+| 9 | D | 24 | B | 39 | D |
+| 10 | B | 25 | C | 40 | C |
+| 11 | C | 26 | D | 41 | B |
+| 12 | B | 27 | C | 42 | A |
+| 13 | A | 28 | D | 43 | A |
+| 14 | B | 29 | B | 44 | D |
+| 15 | C | 30 | A | 45 | C |
