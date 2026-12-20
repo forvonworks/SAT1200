@@ -54,6 +54,16 @@ def verify(n,render=None):
         def normalize(t):return canon(re.sub(r'1 Explicit Detail\nSAT 1200\+ \d+\n|Question \d+ continued\n','',t))
         assert normalize(raw)==normalize(proof)
     ct=canon(raw)
+    # Include punctuation in final answer matching. PDF extraction adds line hyphens.
+    def tokens(s):
+        s=unicodedata.normalize('NFKC',s)
+        return re.sub(r'[\s_~*‐-]','',s).replace("'",'’').replace('−','').replace('“','"').replace('”','"')
+    blocks=re.split(r'(?m)^\(A\) ',raw)
+    assert len(blocks)==48,(n,len(blocks))
+    for i,r in enumerate(source,1 if n==1 else -1):
+        rendered=tokens('(A) '+blocks[i+2])
+        expected=tokens(''.join('('+letter+') '+s for letter,s in zip('ABCD',arrange(n,i,r,k[i+1]))))
+        assert rendered.startswith(expected),(n,i,rendered[:120],expected[:120])
     for i,r in enumerate(source,1 if n==1 else -1):
         options=arrange(n,i,r,k[i+1])
         for field in r[:2]+options:

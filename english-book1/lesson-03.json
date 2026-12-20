@@ -1,0 +1,392 @@
+{
+  "title": "Rhetorical Synthesis",
+  "definition": "A set of notes comes with a writing goal. Choose the sentence that uses accurate details to accomplish that goal for the intended readers. This tests selection, emphasis and the ability to combine information.",
+  "steps": [
+    "Mark the action and subject in the goal. Check what the audience already knows.",
+    "Screen for that action. A comparison needs a shared feature, while an introduction may need background.",
+    "Check the surviving facts against the notes. Watch dates, units and limits."
+  ],
+  "notes": [
+    "“Emphasize a difference” calls for a contrast in materials, not in size.",
+    "Both boats are six meters long. That detail shows a similarity.",
+    "Pair willow with Reed and pine with Swift. The two hulls supply the requested contrast."
+  ],
+  "worked": [
+    "• A workshop built two boats, Reed and Swift.\n• Reed has a **willow** hull.\n• Swift has a **pine** hull.\n• Both boats are six meters long.",
+    "The student wants to emphasize a difference in the boats’ ~construction materials~. Which choice most effectively uses the notes to achieve this goal?",
+    "Reed has a willow hull, whereas Swift has a pine hull.",
+    "The workshop built both Reed and Swift with wooden hulls.",
+    "Reed and Swift each measure six meters in length.",
+    "The same workshop built Swift and the willow boat Reed."
+  ],
+  "practice": [
+    [
+      "• Silver Drizzle is an art installation.\n• Its creator is Lian Su.\n• Visitors walk past a wall of water.\n• Sensors change the rate of the falling water.",
+      "The student wants to identify the artist who made Silver Drizzle. Which choice most effectively uses the notes to achieve this goal?",
+      "Lian Su created the installation Silver Drizzle.",
+      "Visitors pass a wall of water in Silver Drizzle.",
+      "Sensors control the water in Silver Drizzle.",
+      "Falling water is part of this installation."
+    ],
+    [
+      "• A loft houses a seed library.\n• It opened in May.\n• Members borrow seeds at no cost.\n• They return seeds from the plants they grow.",
+      "The student wants to tell new members how to repay a seed loan. Which choice most effectively uses the notes to achieve this goal?",
+      "Members return seeds collected from their own crop.",
+      "Members can borrow seeds without paying a fee.",
+      "The seed library began lending seeds in May.",
+      "A loft serves as the library’s storage space."
+    ],
+    [
+      "• Ko Ridge is 620 meters high.\n• Pine Ridge is 740 meters high.\n• Both ridges have marked paths.",
+      "The student wants to compare the heights of the two ridges. Which choice most effectively uses the notes to achieve this goal?",
+      "At 740 meters, Pine Ridge rises higher than Ko Ridge, at 620 meters.",
+      "Both Pine Ridge and Ko Ridge have paths with clear markers.",
+      "Paths lead hikers along the slopes of the 620-meter Ko Ridge.",
+      "The trail on Pine Ridge takes hikers up a 740-meter ridge."
+    ],
+    [
+      "• Mira hosts a science show on the radio.\n• Each week she interviews a researcher.\n• On Monday she spoke with a bee expert.\n• On Friday the show will repeat.",
+      "The student wants to give an example of someone Mira interviewed. Which choice most effectively uses the notes to achieve this goal?",
+      "One guest on Mira’s show was a specialist in bees.",
+      "Mira’s science show features a researcher every week.",
+      "The radio station will repeat Mira’s show on Friday.",
+      "Mira talks to people about science for a radio program."
+    ],
+    [
+      "• A ferry links two islands.\n• Its old motor ran on oil.\n• Its new motor runs on electricity.\n• The first electric trip was in June.",
+      "The student wants to state when the electric ferry first sailed. Which choice most effectively uses the notes to achieve this goal?",
+      "The ferry made its first electric crossing in June.",
+      "The ferry once used oil to travel between the islands.",
+      "A new electric motor powers the island ferry.",
+      "The two islands are connected by a ferry service."
+    ],
+    [
+      "• Two pottery studios opened downtown.\n• Lake Studio offers weekend lessons.\n• Clay Hall offers weekend lessons.\n• Clay Hall also sells tools.",
+      "The student wants to highlight a service the studios share. Which choice most effectively uses the notes to achieve this goal?",
+      "Both studios hold classes on weekends.",
+      "Clay Hall sells tools for making pottery.",
+      "The two studios opened in the same district.",
+      "Lake Studio gives lessons on weekends."
+    ],
+    [
+      "• A reed bed provides shelter for small birds.\n• Foxes can reach the bed by a narrow path.\n• Volunteers blocked that path with a gate.",
+      "The student wants to explain how volunteers kept foxes away from the birds. Which choice most effectively uses the notes to achieve this goal?",
+      "Volunteers put a gate across the foxes’ route into the reeds.",
+      "Small birds find cover in a bed of reeds near a narrow path.",
+      "A footpath leads straight into the birds’ shelter.",
+      "The reeds in the bed offer birds a place to hide."
+    ],
+    [
+      "• Dusk is a dance by Rina Ota.\n• The work lasts twelve minutes.\n• It features one dancer.\n• A flute player provides the music.",
+      "The student wants to introduce Dusk to readers who have never heard of it. Which choice most effectively uses the notes to achieve this goal?",
+      "Dusk is a short solo dance created by Rina Ota.",
+      "It lasts just twelve minutes from start to finish.",
+      "A single dancer performs to the sound of a flute.",
+      "Ota chose a flute player to provide the music."
+    ],
+    [
+      "• A glacier is a large moving mass of ice.\n• One glacier in a coastal park is blue.\n• Visitors can see it from a bridge.",
+      "The student wants to define glacier. Which choice most effectively uses the notes to achieve this goal?",
+      "A glacier is a large body of ice that moves.",
+      "A park on the coast contains a blue glacier.",
+      "A bridge offers a clear view of a glacier.",
+      "Visitors can see blue ice in a coastal park."
+    ],
+    [
+      "• East Hall seats 90 people.\n• West Hall seats 90 people.\n• Only East Hall has a stage.",
+      "The student wants to identify a feature unique to East Hall. Which choice most effectively uses the notes to achieve this goal?",
+      "East Hall alone includes a stage.",
+      "The two halls have equal seating capacity.",
+      "West Hall can hold up to 90 people.",
+      "East Hall has space for 90 guests."
+    ],
+    [
+      "• Newspapers printed the first chapters of River Town in 1926.\n• The complete novel appeared in 1928.\n• A play based on it opened in 1934.",
+      "The student wants to describe the novel’s first appearance in print. Which choice most effectively uses the notes to achieve this goal?",
+      "Readers first encountered River Town in newspapers in 1926.",
+      "A stage version of River Town opened in 1934.",
+      "The entire novel became available in 1928.",
+      "A play followed the release of the complete book."
+    ],
+    [
+      "• A team wanted to measure night air temperatures.\n• Members fixed sensors to roofs.\n• They checked the readings every morning.",
+      "The student wants to state the team’s research goal. Which choice most effectively uses the notes to achieve this goal?",
+      "The team aimed to learn how warm the air was at night.",
+      "The researchers placed sensors on several roofs.",
+      "Each morning the team examined the recorded figures.",
+      "The sensors stayed on rooftops during the night."
+    ],
+    [
+      "• A campus cafe replaced plastic cups with glass ones.\n• It wanted to reduce waste.\n• Staff now wash the cups after use.",
+      "The student wants to explain why the cafe switched to glass cups. Which choice most effectively uses the notes to achieve this goal?",
+      "The cafe chose glass cups to cut down on waste.",
+      "Workers wash the glass cups after customers use them.",
+      "Glass cups have replaced plastic cups at the cafe.",
+      "Staff handle glass cups as part of their daily work."
+    ],
+    [
+      "• A diver found a brass bell.\n• The bell lay near a shipwreck.\n• It is now in the town museum.\n• Its maker is unknown.",
+      "The student wants to identify where the bell was discovered. Which choice most effectively uses the notes to achieve this goal?",
+      "A diver came across the bell beside a sunken ship.",
+      "A local museum now displays the brass bell.",
+      "The person who made the bell remains unknown.",
+      "The bell the diver found was made of brass."
+    ],
+    [
+      "• The festival includes music and crafts.\n• On Saturday a choir performs.\n• On Sunday a weaver demonstrates a loom.",
+      "The student wants to invite readers specifically to the craft event. Which choice most effectively uses the notes to achieve this goal?",
+      "Come see a weaver operate a loom on Sunday.",
+      "Enjoy a live choir performance on Saturday.",
+      "Explore the festival’s program of music and crafts.",
+      "The festival includes events on both weekend days."
+    ],
+    [
+      "• A solar oven traps sunlight to heat food.\n• The Box model folds flat.\n• The Bowl model has a curved reflector.\n• Both models need direct sun.",
+      "The student wants to explain to readers familiar with solar ovens how the Box model is convenient for travel. Which choice most effectively uses the notes to achieve this goal?",
+      "The Box folds flat, making it easy to pack.",
+      "Solar ovens use sunlight to cook food.",
+      "Like the Box, the Bowl needs direct sunlight.",
+      "The Bowl collects light with a curved surface."
+    ],
+    [
+      "• A survey covered 80 shops.\n• Fifty offered bicycle delivery.\n• Twenty offered delivery on foot.\n• Some offered both services.",
+      "The student wants to report the number of businesses offering bicycle delivery without implying that it was their only option. Which choice most effectively uses the notes to achieve this goal?",
+      "Fifty of the shops offered delivery by bicycle.",
+      "Fifty shops delivered goods only by bicycle.",
+      "Seventy different shops offered at least one delivery service.",
+      "Twenty shops used workers who delivered goods on foot."
+    ],
+    [
+      "• A kariz is an underground water channel.\n• It brings water from higher ground.\n• A village restored its kariz in 2017.\n• The repair reopened six farms.",
+      "The student wants to introduce the local project to readers unfamiliar with the word kariz. Which choice most effectively uses the notes to achieve this goal?",
+      "In 2017 the village restored its kariz, an underground channel carrying water from higher ground.",
+      "The village restored its kariz in 2017, allowing six farms to open again.",
+      "A kariz carries water underground from higher land to places below it.",
+      "Six farms began operating again when the village finished the repairs."
+    ],
+    [
+      "• Botanist Pia Lin collected specimens in 1981.\n• Her notebooks describe flowers in detail.\n• Her pressed specimens lost their color.\n• A curator used Lin’s descriptions to restore the colors in a display.",
+      "The student wants to show how Lin’s written work helped solve a problem. Which choice most effectively uses the notes to achieve this goal?",
+      "Lin’s notes let a curator recreate colors that had faded from pressed flowers.",
+      "Lin collected flowers in 1981 and kept detailed notebooks about them.",
+      "A curator displayed plants that Lin had collected and pressed years earlier.",
+      "The pressed specimens faded despite the detailed descriptions in Lin’s notebooks."
+    ],
+    [
+      "• North district added 12 trees in March and 18 in April.\n• South district added 20 in March and 8 in April.\n• Both districts used volunteers.",
+      "The student wants to contrast the direction of change in planting rates from March to April. Which choice most effectively uses the notes to achieve this goal?",
+      "Monthly planting rose in North but fell in South.",
+      "North planted 18 trees in April and South planted 8.",
+      "Volunteers planted trees in both districts over two months.",
+      "South planted more trees than North did in March."
+    ],
+    [
+      "• A short story contest began in 2005.\n• In 2010 the organizers added a poetry prize.\n• In 2018 they began accepting plays.\n• All three categories remain open.",
+      "The student wants to emphasize the gradual expansion of eligible genres. Which choice most effectively uses the notes to achieve this goal?",
+      "The contest grew from stories alone to include poetry and, later, plays.",
+      "The contest began in 2005 and still welcomes short stories.",
+      "Writers can currently submit plays, poetry or short stories.",
+      "Organizers established a prize for poetry five years after the contest began."
+    ],
+    [
+      "• A school tested two roof coatings.\n• Researchers measured indoor temperatures at noon.\n• Rooms under white roofs averaged 24 degrees Celsius.\n• Rooms under gray roofs averaged 27 degrees Celsius.",
+      "The student wants to summarize the measured result with an exact temperature difference. Which choice most effectively uses the notes to achieve this goal?",
+      "At noon, rooms under white roofs averaged three degrees Celsius cooler than those under gray roofs.",
+      "The school measured temperatures at noon under roofs of two different colors.",
+      "At noon the white roofs themselves averaged three degrees Celsius below the gray roofs.",
+      "Gray roofs covered rooms where the average noon temperature was 27 degrees Celsius."
+    ],
+    [
+      "• Several desert animals avoid daytime heat.\n• Sand cats hunt after sunset.\n• Some lizards hide under rocks at noon.\n• A sand cat has fur on its feet.",
+      "The student wants to illustrate heat avoidance with a specific example of shelter use. Which choice most effectively uses the notes to achieve this goal?",
+      "Some lizards escape midday heat by taking cover under rocks.",
+      "Sand cats wait until after sunset to hunt for food.",
+      "Desert animals use a variety of ways to stay cool.",
+      "Fur covers the feet of one desert hunter, the sand cat."
+    ],
+    [
+      "• Nora Day wrote the words of Homeward.\n• Ivo Sen composed the melody.\n• The Bay Choir first performed it.\n• Day later joined the choir.",
+      "The student wants to distinguish between the two creators’ contributions. Which choice most effectively uses the notes to achieve this goal?",
+      "Day supplied the lyrics for Homeward, and Sen wrote the tune.",
+      "Day joined the choir that first performed Homeward.",
+      "Homeward was a collaboration between Day and Sen.",
+      "The Bay Choir gave the first performance of the song."
+    ],
+    [
+      "• A sensor detects soil moisture.\n• It triggers a pump when moisture falls below a set level.\n• The pump stops once moisture returns to that level.",
+      "The student wants to describe the condition that starts irrigation. Which choice most effectively uses the notes to achieve this goal?",
+      "The system begins watering when soil moisture drops below a preset threshold.",
+      "A pump stops watering as soon as the target level returns.",
+      "The sensor measures soil moisture throughout the irrigation cycle.",
+      "Watering begins when the soil reaches the target level from below."
+    ],
+    [
+      "• A town archive contains 900 photographs.\n• Only 300 have captions.\n• Archivists asked residents to identify people pictured in the others.\n• The archive opened in 1961.",
+      "The student wants to explain why the archive requested help from residents. Which choice most effectively uses the notes to achieve this goal?",
+      "To identify people in 600 uncaptioned photos, archivists turned to residents.",
+      "The town opened an archive in 1961 that now holds 900 photographs.",
+      "Residents gave archivists 600 photographs with no captions attached.",
+      "Of the archive’s photographs, 300 carry written descriptions."
+    ],
+    [
+      "• Arin wrote a biography of a pilot.\n• The opening chapter describes the pilot’s last flight.\n• The remaining chapters start with childhood and proceed in time order.",
+      "The student wants to point out a departure from chronological order. Which choice most effectively uses the notes to achieve this goal?",
+      "Arin places the pilot’s last flight before the account of childhood.",
+      "Arin recounts the pilot’s life in time order after the opening chapter.",
+      "The biography includes both childhood memories and accounts of flights.",
+      "The pilot’s most dangerous flight occupies the closing chapter of the biography."
+    ],
+    [
+      "• In a trial, half the runners trained on sand.\n• The other half trained on grass.\n• All ran the same distance daily.\n• At the end, both groups completed a hill race.",
+      "The student wants to identify the intentionally varied feature of the training. Which choice most effectively uses the notes to achieve this goal?",
+      "The runners practiced on different surfaces, either sand or grass.",
+      "Both groups covered equal distances during each training session.",
+      "Half of the participants in the trial trained on sand.",
+      "The trial ended with a hill race for both groups."
+    ],
+    [
+      "• A weather station recorded rainfall in millimeters.\n• In 2019 it recorded 440 millimeters.\n• In 2020 it recorded 550 millimeters.\n• In 2021 it recorded 440 millimeters.",
+      "The student wants to highlight the return to an earlier rainfall level. Which choice most effectively uses the notes to achieve this goal?",
+      "After rising in 2020, rainfall in 2021 matched the 2019 total.",
+      "Rainfall reached 550 millimeters in 2020 and then declined.",
+      "The station measured yearly rainfall in millimeters for three years.",
+      "The rainfall total rose by 110 millimeters from 2019 to 2020."
+    ],
+    [
+      "• A poet repeats the line “I wait” throughout a poem.\n• The speaker waits for a delayed ship.\n• Critic Hana Yu argues that repetition makes readers feel the delay.",
+      "The student wants to attribute a specific interpretation of the repeated line to its source. Which choice most effectively uses the notes to achieve this goal?",
+      "According to Yu, the recurring “I wait” makes readers experience the delay.",
+      "The poem’s speaker repeats “I wait” while expecting a ship.",
+      "Yu discusses a poem in which a ship fails to arrive on time.",
+      "The poet says that repeating “I wait” was intended to slow readers down."
+    ],
+    [
+      "• A census counted 120 nests on Isle A and 80 on Isle B.\n• Teams searched all of A but only the northern half of B.\n• The islands are equal in area.",
+      "The student wants to compare the counts while explaining why they may misrepresent the relative abundance of nests. Which choice most effectively uses the notes to achieve this goal?",
+      "Teams found more nests on A, but they surveyed only part of B.",
+      "A had more nests than B, although both islands cover equal areas.",
+      "Surveyors counted 120 nests on A and 80 on the smaller island B.",
+      "Since teams covered half of B, its actual total was twice the count."
+    ],
+    [
+      "• A textile guide defines a resist as a substance that blocks dye.\n• Wax served as a resist in cloth X.\n• Paste served as a resist in cloth Y.\n• The curator has already explained the term resist to visitors.",
+      "The student wants to emphasize a shared function of the two substances for these visitors. Which choice most effectively uses the notes to achieve this goal?",
+      "Despite their different forms, wax on X and paste on Y both acted as resists.",
+      "The makers of X chose wax, whereas those of Y chose paste.",
+      "Resists are substances that keep dye from entering parts of a fabric.",
+      "The curator used two cloths to explain the term resist to visitors."
+    ],
+    [
+      "• A research group associated tree cover with lower stress scores.\n• It measured stress once per person.\n• It did not assign people to neighborhoods.\n• Residents chose where to live.",
+      "The student wants to report the association and identify a reason to avoid a causal claim. Which choice most effectively uses the notes to achieve this goal?",
+      "Stress scores were lower in greener areas, but residents selected their own neighborhoods.",
+      "The researchers showed that adding trees reduced stress among residents who chose greener areas.",
+      "Residents selected their own neighborhoods and reported their stress levels on a single occasion.",
+      "People who moved into greener neighborhoods experienced a drop in stress after the move."
+    ],
+    [
+      "• Two editions of a map show different river channels.\n• The first edition appeared in 1840 and the second in 1860.\n• A journal dates a flood to 1851.\n• The mapmaker’s sources are unknown.",
+      "The student wants to suggest a possible explanation for the difference without treating the maps as direct observations. Which choice most effectively uses the notes to achieve this goal?",
+      "The flood between editions may account for the changed channel shown on the later map.",
+      "The mapmaker witnessed a shift in the channel during the flood of 1851.",
+      "The river must have changed course between 1840 and 1860 because the maps differ.",
+      "The maps appeared twenty years apart and the mapmaker’s sources remain unknown."
+    ],
+    [
+      "• In 2012, 40 of 100 stalls sold local produce.\n• In 2022, 60 of 200 stalls did so.\n• The market added a new wing during that decade.",
+      "The student wants to highlight opposing changes in the number and share of stalls selling local produce. Which choice most effectively uses the notes to achieve this goal?",
+      "The number grew by 20 even as the share fell from 40% to 30%.",
+      "The number grew by 20 and the share rose by ten percentage points.",
+      "The market doubled its total stall count and added a wing in ten years.",
+      "The share fell by ten percentage points as 20 local produce stalls closed."
+    ],
+    [
+      "• A fossil cast records the shape of a footprint.\n• The original footprint was destroyed during a storm.\n• A close-up photo shows the original color but only part of the print.\n• The cast is uniformly gray.",
+      "The student wants to explain why a team needed two records to reconstruct both shape and original color. Which choice most effectively uses the notes to achieve this goal?",
+      "The cast preserved the print’s shape, while the photograph supplied color missing from the cast.",
+      "Both the photograph and the cast survived the storm that erased the original footprint.",
+      "The uniformly gray cast preserved the color that the photograph could no longer show.",
+      "A team used the cast to reconstruct the outline of a print destroyed in a storm."
+    ],
+    [
+      "• A play premiered in Lisbon in 1910.\n• Its translation appeared in a Cairo journal in 1913.\n• A 1915 Cairo production used a different translation.\n• No earlier production in Cairo is documented.",
+      "The student wants to describe the earliest known Cairo staging while distinguishing it from the journal text. Which choice most effectively uses the notes to achieve this goal?",
+      "The first documented Cairo performance, in 1915, used a translation other than the one printed in 1913.",
+      "The play premiered in Lisbon in 1910 before a translation reached a Cairo journal three years later.",
+      "The earliest Cairo production introduced the translation that readers had encountered in the journal in 1913.",
+      "The 1915 performance established that no previous staging had ever taken place in Cairo."
+    ],
+    [
+      "• A device filters water in two stages.\n• A screen captures large particles.\n• A carbon layer traps dissolved chemicals.\n• Changing the screen alone left chemical levels unchanged.",
+      "The student wants to use the test result to illustrate the division of labor between the stages. Which choice most effectively uses the notes to achieve this goal?",
+      "Changing only the particle screen left chemicals unchanged, consistent with their removal by carbon.",
+      "The screen catches large particles, and the second stage uses carbon to trap chemicals.",
+      "Chemical levels stayed constant after the team made a change to the filtration device.",
+      "The unchanged chemical levels show that neither stage plays a role in chemical removal."
+    ],
+    [
+      "• Art historian Sato proposes that a wall painting dates from 1620.\n• An unsigned receipt mentions pigments purchased in 1619.\n• Conservator Lee identified a pigment first made in 1640.\n• Lee found it in an original layer of the painting.",
+      "The student wants to present Lee’s evidence as a challenge to Sato’s date. Which choice most effectively uses the notes to achieve this goal?",
+      "An original pigment Lee identified was unavailable in 1620, calling Sato’s date into question.",
+      "Lee and Sato studied the painting, which an unsigned receipt dates firmly to 1619.",
+      "Lee’s discovery confirms that the painting was completed in the first year the pigment was made.",
+      "Sato assigns the painting to 1620, a year after a receipt records a purchase of pigments."
+    ],
+    [
+      "• A nonprofit trains guides for two trails.\n• The coast trail requires bird identification.\n• The hill trail requires geological mapping.\n• Both require first aid.\n• Guides have already completed first aid.",
+      "The student wants to tell new guides which additional task is specific to each assignment. Which choice most effectively uses the notes to achieve this goal?",
+      "Coast guides still need bird identification, while hill guides need geological mapping.",
+      "Both groups must complete first aid before learning bird identification and geological mapping.",
+      "Bird identification and mapping are among the subjects offered to the nonprofit’s trail guides.",
+      "Hill guides need geological mapping as well as the first aid course their colleagues have completed."
+    ],
+    [
+      "• A survey estimates a village’s population at 850 to 950.\n• A tax list names 630 individuals.\n• The list excludes children and some seasonal workers.\n• The survey includes both groups.",
+      "The student wants to reconcile the estimates by explaining the difference in coverage. Which choice most effectively uses the notes to achieve this goal?",
+      "The tax count may be lower because it omits children and some workers included in the survey.",
+      "The survey places the population at about 900, whereas the tax list names exactly 630 individuals.",
+      "The two records establish that about 270 children lived in the village when taxes were assessed.",
+      "The survey included all seasonal workers, a group entirely absent from the village tax list."
+    ],
+    [
+      "• Two fabrics were tested in dry and humid rooms.\n• In dry air, A dried in 30 minutes and B in 45.\n• In humid air, both dried in 70 minutes.\n• Both fabrics were the same size.",
+      "The student wants to qualify a claim that fabric A always dries faster by specifying when the advantage disappears. Which choice most effectively uses the notes to achieve this goal?",
+      "A dried faster in dry air, but its lead vanished in the humid room.",
+      "A’s drying time rose by 40 minutes when the researchers increased humidity.",
+      "The fabrics took the same time to dry under both conditions despite their equal size.",
+      "In dry air, A dried 15 minutes sooner than B in a test using equal-sized fabrics."
+    ],
+    [
+      "• A journal rewards articles with the most downloads each year.\n• One article ranked first in downloads in 2020.\n• It ranked third in citations that year.\n• Downloads measure file requests, while citations record references by other authors.",
+      "The student wants to explain how the article could win despite its citation rank. Which choice most effectively uses the notes to achieve this goal?",
+      "The prize tracks file requests, in which the article led, rather than references by other authors.",
+      "The article ranked first by one measure and third by another in the same publication year.",
+      "Both citations and downloads reflect interest in an article, which received an award in 2020.",
+      "The journal gave the award to the article that other authors referenced most frequently."
+    ],
+    [
+      "• Each spring a survey records the date of the first open flower.\n• At site P the first bloom shifted from May 9 to May 2.\n• At site Q it shifted from April 25 to April 23.\n• The dates compare 2000 with 2020.",
+      "The student wants to distinguish the site with the earlier 2020 first bloom from the site with the larger advance. Which choice most effectively uses the notes to achieve this goal?",
+      "Q still bloomed first in 2020, although P’s first bloom shifted earlier by more days.",
+      "P’s first bloom advanced seven days, so P had the earlier first bloom in 2020.",
+      "Q’s first bloom fell in April in both years, whereas P’s fell in May in both years.",
+      "First blooms advanced at both sites between 2000 and 2020, with Q moving by two days."
+    ],
+    [
+      "• A translator kept the rhyme of a set of songs but changed the order of images.\n• Another kept the order of images but used unrhymed lines.\n• Both worked from the same original songs.",
+      "The student wants to generalize about a shared compromise and illustrate it with both approaches. Which choice most effectively uses the notes to achieve this goal?",
+      "Each preserved one feature at another’s expense, one keeping rhyme and the other image order.",
+      "The translators worked from the same songs but produced versions that differed in their use of rhyme.",
+      "One translator moved images to retain rhyme, and the other rearranged images to avoid rhyme.",
+      "Both versions preserved the songs’ sequence of images while taking different approaches to rhyme."
+    ]
+  ],
+  "try": [
+    "• Toma and Ana made short films.\n• Toma filmed a market at dawn.\n• Ana filmed a railway station at dawn.\n• Ana also recorded the evening train.",
+    "The student wants to emphasize a similarity in the timing of the two shoots. Which choice most effectively uses the notes to achieve this goal?",
+    "Both filmmakers worked as the day was beginning.",
+    "Toma filmed a market, while Ana filmed a station.",
+    "Ana visited the station again for an evening recording.",
+    "Toma caught a market early in the morning."
+  ]
+}
