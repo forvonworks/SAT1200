@@ -463,3 +463,47 @@ Teacher reference. Practice numbering restarts with each lesson. The worked exam
 | 13 | D | 28 | B | 43 | C |
 | 14 | C | 29 | C | 44 | B |
 | 15 | C | 30 | D | 45 | D |
+
+## Lesson 22 · Overall Structure
+
+**Try It Yourself** — B
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | C | 16 | C | 31 | B |
+| 2 | D | 17 | B | 32 | A |
+| 3 | B | 18 | D | 33 | B |
+| 4 | D | 19 | A | 34 | C |
+| 5 | A | 20 | C | 35 | B |
+| 6 | B | 21 | A | 36 | C |
+| 7 | D | 22 | D | 37 | B |
+| 8 | B | 23 | D | 38 | D |
+| 9 | B | 24 | C | 39 | D |
+| 10 | A | 25 | B | 40 | C |
+| 11 | D | 26 | A | 41 | D |
+| 12 | C | 27 | B | 42 | A |
+| 13 | A | 28 | C | 43 | D |
+| 14 | A | 29 | B | 44 | A |
+| 15 | C | 30 | A | 45 | C |
+
+## Lesson 23 · Evidence from a quotation
+
+**Try It Yourself** — C
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | B | 16 | B | 31 | C |
+| 2 | D | 17 | C | 32 | A |
+| 3 | C | 18 | D | 33 | D |
+| 4 | A | 19 | A | 34 | B |
+| 5 | B | 20 | D | 35 | B |
+| 6 | D | 21 | B | 36 | D |
+| 7 | D | 22 | D | 37 | C |
+| 8 | B | 23 | C | 38 | B |
+| 9 | A | 24 | B | 39 | D |
+| 10 | C | 25 | C | 40 | A |
+| 11 | C | 26 | D | 41 | C |
+| 12 | A | 27 | C | 42 | A |
+| 13 | A | 28 | A | 43 | D |
+| 14 | C | 29 | A | 44 | A |
+| 15 | B | 30 | B | 45 | C |

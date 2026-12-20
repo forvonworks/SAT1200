@@ -1,0 +1,392 @@
+{
+  "title": "Overall Structure",
+  "definition": "An overall structure question asks how the text is organized. Look for the order of the writer’s moves and how each move relates to the one before it. A choice can name the right topic but put the moves in the wrong order.",
+  "steps": [
+    "Mark each shift in focus. Give each part a short action label.",
+    "Compare the opening moves. Eliminate choices that start in the wrong place.",
+    "Check the link between the parts, especially what the ending actually establishes."
+  ],
+  "worked": [
+    "On hot afternoons, **the handles of the garden tools became too warm to hold**. The gardeners ~moved the racks~ from the sunny wall to a covered passage where the handles would stay in the shade.",
+    "Which choice best describes the overall structure of the text?",
+    "It identifies a difficulty and describes a change intended to address it.",
+    "It describes a change and explains the unexpected difficulty it caused.",
+    "It presents two possible solutions and explains why one was rejected.",
+    "It describes a tool and gives instructions for using it safely."
+  ],
+  "notes": [
+    "The hot handles create a problem. Moving the racks is a response.",
+    "The problem comes first. The relocation did not cause it.",
+    "Shade is intended to keep the handles cool. Choose the description of a difficulty followed by an attempted remedy."
+  ],
+  "practice": [
+    [
+      "The library had more requests for the latest novels than copies to lend. To give more readers a turn, the staff shortened the loan period for those titles from four weeks to two.",
+      "Which choice best describes the overall structure of the text?",
+      "It describes a problem and a measure taken in response.",
+      "It describes a policy and a problem caused by that policy.",
+      "It compares two libraries and their different lending rules.",
+      "It announces a change and reports readers’ reactions."
+    ],
+    [
+      "Some birds use objects as tools to obtain food. A small bird on a rocky island, for example, uses a broken shell to scrape insects from narrow cracks in the cliffs.",
+      "Which choice best describes the overall structure of the text?",
+      "It illustrates a general claim with a particular case.",
+      "It describes an event and predicts its consequences.",
+      "It compares two ways of obtaining the same food.",
+      "It gives an example and questions whether it is typical."
+    ],
+    [
+      "Where does the water in the hillside fountain come from? A pipe running beneath the orchard carries water from a spring almost a kilometer farther up the slope.",
+      "Which choice best describes the overall structure of the text?",
+      "It asks about a source and then identifies that source.",
+      "It presents a puzzle and leaves the answer open.",
+      "It suggests two sources and rules one of them out.",
+      "It identifies a resource and warns of a threat to it."
+    ],
+    [
+      "At first, ticket sellers at the theater marked each sale on a paper chart of the seats. Today the sellers tap a seat on an electronic map that updates as soon as a ticket is sold.",
+      "Which choice best describes the overall structure of the text?",
+      "It contrasts an earlier practice with a current one.",
+      "It identifies a present need and proposes a future change.",
+      "It describes a tool and traces the steps in its manufacture.",
+      "It introduces a new practice and then explains why it failed."
+    ],
+    [
+      "A seed bank is a place where seeds are stored for future use. One reason to keep such a collection is that growers can use the seeds to restore a local crop lost during a flood.",
+      "Which choice best describes the overall structure of the text?",
+      "It defines a term and explains one benefit of what it describes.",
+      "It lists the steps in a process and then estimates its cost.",
+      "It raises a concern about a practice and then defends the practice.",
+      "It describes a disaster and then defines a term related to it."
+    ],
+    [
+      "At noon the courtyard rang with the voices of children waiting for lunch. An hour later the benches stood empty, and the only sound was the steady tapping of a branch against the gate.",
+      "Which choice best describes the overall structure of the text?",
+      "It depicts the same place at two different times.",
+      "It follows one child from one setting to another.",
+      "It presents the same event from two points of view.",
+      "It explains how a quiet setting became crowded."
+    ],
+    [
+      "Each tile in the mural was first painted with a thin layer of colored glaze. After the glaze dried, the tiles were fired in a kiln and then set into a bed of wet mortar on the wall.",
+      "Which choice best describes the overall structure of the text?",
+      "It outlines in order the steps by which the work was made.",
+      "It examines two competing methods of decorating a wall.",
+      "It describes a finished work and explains its meaning.",
+      "It identifies a material and lists its various uses."
+    ],
+    [
+      "The town’s two swimming pools differ in more than size. The larger one is open only during the summer, whereas the smaller one has a roof and welcomes swimmers throughout the year.",
+      "Which choice best describes the overall structure of the text?",
+      "It introduces a difference and specifies what it is.",
+      "It describes a shared feature and explains its origin.",
+      "It presents a choice and recommends one alternative.",
+      "It describes a change in size and explains its effect."
+    ],
+    [
+      "A heavy fall of snow bent the branches of several young trees over the footpath. As a result, walkers had to leave the path and cross the field to reach the station that morning.",
+      "Which choice best describes the overall structure of the text?",
+      "It describes an event and then a consequence for travelers.",
+      "It reports a delay and then investigates its possible causes.",
+      "It describes a route and proposes a way to improve it.",
+      "It contrasts how two groups responded to the same event."
+    ],
+    [
+      "Most of the instruments in the orchestra were made close to the city where the musicians perform. The large brass gong is an exception, having been made in a distant port and shipped to the city.",
+      "Which choice best describes the overall structure of the text?",
+      "It states a pattern and singles out a departure from it.",
+      "It describes an unusual object and suggests that it is typical.",
+      "It identifies a shared feature and traces it to a common cause.",
+      "It compares two objects and judges one superior to the other."
+    ],
+    [
+      "From the road the old fort looked like a gray block against the sky. As I drew closer, I could make out narrow windows, carved stone birds, and the delicate iron hinges of a small door.",
+      "Which choice best describes the overall structure of the text?",
+      "It moves from a distant impression to a detailed view.",
+      "It shifts from one observer’s opinion to another’s.",
+      "It describes a building and imagines its future use.",
+      "It lists separate details before giving an overall impression."
+    ],
+    [
+      "Nila expected the tiny booklet to contain no more than a few lines of verse. When she unfolded its single sheet, however, she found a long poem printed in a spiral around a drawing of the moon.",
+      "Which choice best describes the overall structure of the text?",
+      "It presents an expectation and then a discovery that overturns it.",
+      "It describes an object and then explains how it was made.",
+      "It follows a reader as she tests and confirms an initial guess.",
+      "It introduces a poem and then offers two readings of its meaning."
+    ],
+    [
+      "A group of engineers wanted to find out how much noise a row of shrubs could block. They placed a loudspeaker on one side of a hedge and recorded the sound level on the other side.",
+      "Which choice best describes the overall structure of the text?",
+      "It states a research aim and describes a method used to pursue it.",
+      "It reports a measurement and explains why it was unexpected.",
+      "It describes an experiment and offers a reason to repeat it.",
+      "It introduces a method and then lists several applications."
+    ],
+    [
+      "The market sells more than food. At the northern gate, a repairer fits new handles to old umbrellas. Farther along the same aisle, a tailor adjusts the sleeves of customers’ jackets.",
+      "Which choice best describes the overall structure of the text?",
+      "It makes a point and gives two examples that support it.",
+      "It describes two trades and explains why one has declined.",
+      "It lists several observations and ends with a general claim.",
+      "It raises a question and compares two proposed answers."
+    ],
+    [
+      "In her first play, Sima told the story entirely through conversations between two sisters. In her next play, she kept the two central characters but added a narrator who addressed the audience directly.",
+      "Which choice best describes the overall structure of the text?",
+      "It describes an approach and then shows how the writer modified it.",
+      "It introduces two characters and then explains why they disagree.",
+      "It compares two authors and then identifies a feature they share.",
+      "It describes a revision and then gives the reason for making it."
+    ],
+    [
+      "A patch of snow lingered in one corner of the orchard long after the rest had melted. Suspecting that the barn cast a shadow there, Jo marked the edge of the shadow every hour. Even at noon, the patch lay entirely within the shaded area.",
+      "Which choice best describes the overall structure of the text?",
+      "An observation prompts a possible explanation, and a check on that explanation provides evidence in its favor.",
+      "A prediction leads to an experiment, followed by an explanation of why the experiment had to be abandoned.",
+      "A general account of melting snow is followed by two examples that illustrate opposite effects of shade.",
+      "An explanation is proposed, a competing one is tested, and the two are compared in light of new evidence."
+    ],
+    [
+      "The first street maps of the capital marked the homes of prominent families. As visitors began to outnumber residents among the buyers of maps, printers shifted their emphasis. A map printed in 1880 labels every inn but only two private houses.",
+      "Which choice best describes the overall structure of the text?",
+      "A change in the audience for a product is linked to a change in its design, which a later example illustrates.",
+      "An early example of a map is described, its accuracy is questioned, and a later map is offered as a correction.",
+      "Two groups of map buyers are identified, their preferences are compared, and an effort to satisfy both is described.",
+      "A later map is introduced, the history of one of its features is traced, and the original reason for that feature is questioned."
+    ],
+    [
+      "Marta held the letter above the candle as she had seen her aunt do. In her aunt’s stories, hidden writing always appeared when the paper grew warm. On Marta’s sheet, a thin brown line crept across the bottom and a corner curled into ash.",
+      "Which choice best describes the overall structure of the text?",
+      "An action gives way to a recollection that explains the action, and the narrative returns to the immediate outcome.",
+      "A memory prompts an action, and the narrative then describes the occasion on which the memory was formed.",
+      "A warning leads to a mistake, and the narrative closes with the character explaining what she has learned.",
+      "A familiar action is described twice, first as another character sees it and then as the person performing it does."
+    ],
+    [
+      "The usual way to count individual visitors to the park is to record each entry at the gate. A walker who leaves for lunch and returns is therefore counted twice. The park now issues a dated wristband so that returning visitors can be recognized.",
+      "Which choice best describes the overall structure of the text?",
+      "It outlines a method, shows a source of error through an example, and describes a response.",
+      "It introduces a source of error, compares two corrective measures, and reports their success.",
+      "It explains a new method, gives an example of its use, and notes a limitation that remains.",
+      "It describes a method, provides evidence for its accuracy, and recommends using it elsewhere."
+    ],
+    [
+      "One might expect the cheapest fabric in a costume shop to be the least durable. Yet a cotton cloth costing half as much as the shop’s imported silk survived twice as many washes. The shop now tests samples before ordering fabric for long runs.",
+      "Which choice best describes the overall structure of the text?",
+      "It raises an expectation, reports a comparison that challenges it, and describes a resulting change in practice.",
+      "It compares prices, describes a decision based on price, and questions the wisdom of that decision.",
+      "It announces a change, explains what led to it, and offers evidence that it has saved money.",
+      "It introduces a prediction, reports a test supporting it, and suggests an additional comparison."
+    ],
+    [
+      "In the valley, a stretch of land called a common is available to all residents for grazing. Access does not imply unlimited use. Each household may bring only six sheep onto the common, and grazing ends when the first autumn rains arrive.",
+      "Which choice best describes the overall structure of the text?",
+      "A term is explained, a possible misunderstanding is corrected, and two limits are specified.",
+      "A custom is described, two problems with it are raised, and a change in the custom is proposed.",
+      "A rule is stated, an exception to it is introduced, and the origin of the exception is traced.",
+      "Two definitions are presented, their differences are outlined, and one definition is preferred."
+    ],
+    [
+      "A narrow blue line crosses the painter’s three harbor scenes. In the first two it marks the horizon. In the third it becomes the rope connecting two boats. The painter thus links the scenes without giving the line a fixed meaning.",
+      "Which choice best describes the overall structure of the text?",
+      "It identifies a recurring feature, contrasts its uses, and draws a conclusion about its effect.",
+      "It states a theory about three paintings, identifies an exception, and revises the theory.",
+      "It describes a sequence of events, compares two depictions of them, and judges their accuracy.",
+      "It traces a motif to its source, compares two artists’ uses of it, and notes their influence."
+    ],
+    [
+      "The orchestra rehearsed in an empty station so that the musicians could hear how long each note echoed. The echo lasted nearly four seconds. To keep one chord from obscuring the next, the conductor inserted longer pauses between them.",
+      "Which choice best describes the overall structure of the text?",
+      "An activity is linked to its purpose, its result is reported, and an adjustment follows.",
+      "A musical difficulty is identified, two explanations are weighed, and a test is planned.",
+      "A change in a performance is described, its effect is measured, and the change is reversed.",
+      "An aim is stated, a technique is recommended, and an objection to the technique is answered."
+    ],
+    [
+      "At first I blamed the clicking in the kitchen on the clock. I took out its battery and waited. The clicking continued. Then a small crab emerged from the basket of mussels, tapping the tiles with one hard claw.",
+      "Which choice best describes the overall structure of the text?",
+      "A possible cause is proposed and eliminated through a test before an alternative source becomes apparent.",
+      "An observation confirms a suspicion before the observer sets out to find further proof.",
+      "Two explanations are offered together before a test shows that both are partly right.",
+      "A discovery is described before the narrator recalls the failed search that preceded it."
+    ],
+    [
+      "An editor praised the novel’s short chapters as ideal for reading on a train. A teacher valued the pauses between chapters because they gave her students time to predict what might happen next. Both readers appreciated the same formal choice for different reasons.",
+      "Which choice best describes the overall structure of the text?",
+      "It reports two assessments and then identifies the relationship between them.",
+      "It identifies a point of disagreement and then uses an example to resolve it.",
+      "It compares two reading habits and then recommends one for the classroom.",
+      "It announces a conclusion and then reports two readers’ attempts to challenge it."
+    ],
+    [
+      "A recording of a single frog call tells a listener little about how often the animal calls. To capture the intervals, biologists left microphones at a pond for an entire night. The recording revealed that brief bursts of sound alternated with long silences.",
+      "Which choice best describes the overall structure of the text?",
+      "A limit of one observation motivates a different approach, whose result is reported.",
+      "A finding is presented, its reliability is questioned, and a new approach is proposed.",
+      "Two recording techniques are compared, an advantage of each is given, and both are recommended.",
+      "A general pattern is described, a departure from it is noted, and a possible cause is tested."
+    ],
+    [
+      "At the center of the plaza stood a fountain shaped like an open shell. Around it vendors had set out rings of baskets, the smallest near the water. Beyond the last ring, the streets of the town spread toward the hills like spokes.",
+      "Which choice best describes the overall structure of the text?",
+      "The description moves outward through successively larger parts of a setting.",
+      "The description follows one person from a busy street toward a central landmark.",
+      "The description alternates between natural objects and the people who made copies of them.",
+      "The description traces the expansion of a town over several periods of its history."
+    ],
+    [
+      "The old name for this lane means “path of the mills.” No mills stand here today, but a row of stone channels still carries water under the shops. Water flowing through those channels once turned wheels in the buildings that gave the lane its name.",
+      "Which choice best describes the overall structure of the text?",
+      "A name is explained, a surviving clue is identified, and its historical connection to the name is shown.",
+      "An old practice is reconstructed, a name is proposed for it, and evidence for a rival name is assessed.",
+      "A familiar account of a name is introduced, an inconsistency is found, and the account is rejected.",
+      "A present-day landmark is described, a plan to preserve it is outlined, and a historical reason is offered."
+    ],
+    [
+      "Some seed packets list a single day on which seedlings should appear. In one tray of seeds from the same packet, however, the first shoot emerged on day five and the last on day eleven. For gardeners deciding when to sow again, a range of days would be more useful.",
+      "Which choice best describes the overall structure of the text?",
+      "A familiar practice is introduced, a case illustrates a limitation of that practice, and a replacement is recommended.",
+      "A recommendation is offered, a trial tests it, and the results call the recommendation into question.",
+      "A difference is observed, two causes are suggested, and a second trial is proposed to distinguish them.",
+      "A claim is introduced, a counterexample is considered, and the original claim is ultimately defended."
+    ],
+    [
+      "When the curtain rose, a single chair stood under a lamp. The actors never sat in it. Only in the final scene, when a letter addressed to the absent father was laid on the seat, did I understand whose place the family had been saving.",
+      "Which choice best describes the overall structure of the text?",
+      "A detail is introduced, its unusual treatment is noted, and a late event clarifies its significance.",
+      "A character is introduced, a conflict is described, and a final gesture shows how the conflict is resolved.",
+      "A setting is described, two interpretations are compared, and the narrator leaves the difference unresolved.",
+      "An object is given a meaning, the actors challenge that meaning, and a final scene restores the original reading."
+    ],
+    [
+      "Reviewers once treated the long pauses in director Elin Rao’s early films as signs of technical inexperience. Rao’s notebooks, written before filming began, specify the duration of many pauses to the second. That precision suggests deliberate timing, though it tells us little about what audiences were meant to feel.",
+      "Which choice best describes the overall structure of the text?",
+      "A judgment is challenged through written evidence, then a distinction is drawn between what the evidence suggests and what it leaves open.",
+      "A critical judgment is explained through the director’s notes, then an objection to the reliability of the notes is raised.",
+      "An account of audience reactions is contrasted with the director’s intentions, then the disagreement is attributed to technique.",
+      "A technical feature is traced to its origin in planning, then critics’ success in interpreting that feature is evaluated."
+    ],
+    [
+      "A field guide credits the recovery of the marsh with bringing herons back to the bay. The first nesting pair, however, arrived two years before restoration began. The later increase in the number of nests may well owe something to the restored marsh, a distinction the guide overlooks.",
+      "Which choice best describes the overall structure of the text?",
+      "An explanation is disputed on chronological grounds, then allowed a narrower application.",
+      "A sequence of events is questioned, then reconstructed using evidence from a field guide.",
+      "A proposed cause is supported by a later trend, then rejected for the entire period.",
+      "Two rival causes are introduced, then assigned equal weight at different points in time."
+    ],
+    [
+      "I used to picture my grandfather composing his songs alone beside the stove. Now, listening to a tape he made there, I hear a woman in the background trying out different endings to each line. I still see him by the stove when I close my eyes, but I have had to make room on the bench.",
+      "Which choice best describes the overall structure of the text?",
+      "An imagined scene is revised in light of a recording, with the revision conveyed through a return to the opening image.",
+      "A scene recalled from experience is confirmed by a recording, with a closing description supplying previously forgotten details.",
+      "An imagined encounter is contrasted with a recorded one, with the narrator finally choosing the imagined encounter over the recording.",
+      "A recording prompts a childhood memory, with an image from the memory then used to identify a voice on the recording."
+    ],
+    [
+      "Two catalogs give different dates for the opening of the city’s first public garden. A council notice from the earlier year admits only subscribers, while one from the later year invites everyone. The discrepancy may reflect different ideas of what counts as an opening rather than an error in either date.",
+      "Which choice best describes the overall structure of the text?",
+      "A disagreement is presented, records are compared, and a distinction is offered that could reconcile the accounts.",
+      "A disagreement is traced to a faulty document, the document is corrected, and the later account is endorsed.",
+      "Two definitions are contrasted, an example is offered for each, and the examples are shown to undermine both.",
+      "A possible reconciliation is proposed, records are examined, and their wording is found to rule out that possibility."
+    ],
+    [
+      "Orchard managers often count visits by bees to estimate how much pollen flowers receive. That estimate assumes that each visit delivers roughly the same amount. By measuring the amount of pollen left on individual flowers, researchers found large differences even among visits of equal length. Their findings leave open whether averaging over an entire orchard reduces the error.",
+      "Which choice best describes the overall structure of the text?",
+      "A practice is linked to an assumption that is tested and challenged, with the effect at a larger scale left unresolved.",
+      "A practice is linked to an assumption that is tested and confirmed, with a new method proposed for applying it more widely.",
+      "An unexpected result is introduced and then attributed to differences in visit length, with a test of that explanation outlined.",
+      "A small study is contrasted with a larger one, and the size of the second study is used to explain their conflicting results."
+    ],
+    [
+      "When her sister called the old coat a burden, Dara began to list its virtues. She spoke of the lining and the careful stitches. Halfway through her defense she slipped her hand into the torn pocket, where it closed around a ticket from the last journey the three of them had made with their mother. She said nothing more about the stitches.",
+      "Which choice best describes the overall structure of the text?",
+      "An objection elicits a practical defense, then a discovery shifts attention to an unspoken personal attachment.",
+      "A disagreement prompts an appeal to shared memories, then a reply redirects attention to the condition of an object.",
+      "A practical concern is raised and answered, then the sisters explicitly agree on the emotional value of a keepsake.",
+      "A memory prompts an argument over an object, then the account moves back in time to show how the object was acquired."
+    ],
+    [
+      "The museum label calls the vase a rare example of a local potter copying a foreign design. Its painted birds do closely resemble birds on imported plates. Yet the same birds appear on local tiles older than any imported plate found in the city. The resemblance alone cannot tell us which craft supplied the model.",
+      "Which choice best describes the overall structure of the text?",
+      "An interpretation is introduced, a point in its favor is conceded, and earlier evidence limits what can be inferred.",
+      "A resemblance is explained, a competing interpretation is considered, and the first interpretation is judged more likely.",
+      "A date is disputed, two sets of objects are compared, and the older objects are established as the source of the newer design.",
+      "A label is criticized, its wording is replaced with a local account, and a final example confirms the replacement."
+    ],
+    [
+      "To a reader of the published diary, the voyage seems to consist almost entirely of storms. The original notebooks give as much space to mending nets as to bad weather. By gathering scattered accounts of rough seas into consecutive chapters, the editor turned an occasional hazard into the organizing principle of the book.",
+      "Which choice best describes the overall structure of the text?",
+      "An impression is contrasted with the underlying record, then an editorial decision is shown to account for the difference.",
+      "An editorial decision is described, then two readers’ responses to the resulting book are compared and their differences explained.",
+      "A discrepancy between records is identified, then the more dramatic account is defended on the grounds that it preserves more detail.",
+      "An impression is traced to the diarist’s interests, then an editor’s attempt to correct that impression is evaluated."
+    ],
+    [
+      "The town’s annual report describes a drop in water use per household as evidence that a conservation campaign worked. During the campaign, several large houses were divided into apartments, each counted as a household. Even if the buildings used just as much water as before, the reported average could have fallen.",
+      "Which choice best describes the overall structure of the text?",
+      "An interpretation of a statistic is followed by a change in counting units and a hypothetical showing why that change matters.",
+      "A decline is attributed to two causes, then a comparison of buildings before and after the campaign establishes which cause dominated.",
+      "A hypothetical concern about measurement is tested against a report, then the report’s conclusion is accepted with a qualification.",
+      "A change in record keeping is introduced, its effects are measured directly, and a revised estimate of actual savings is supplied."
+    ],
+    [
+      "In the first stanza of the poem, the speaker asks the wind to carry a message across the sea. The second stanza repeats the request almost word for word, except that “carry” becomes “keep.” What sounded at first like impatience to be heard begins to sound like a wish to remain unknown.",
+      "Which choice best describes the overall structure of the text?",
+      "A request is described, a small change in its repetition is isolated, and the shift is interpreted as a change in apparent desire.",
+      "A request is quoted, its meaning is explained, and a later stanza is shown to reinforce that meaning through nearly exact repetition.",
+      "Two speakers’ wishes are contrasted, a word shared by both is singled out, and the contrast is resolved by a third interpretation.",
+      "A view of the speaker’s motives is rejected, a competing view is introduced, and the poem’s form is shown to support both equally."
+    ],
+    [
+      "It was easy to dismiss the fishermen’s account of a second current beneath the surface. Every drifting marker the survey team released moved toward shore. But the markers floated, as the fishermen pointed out. When the team suspended a meter near the bottom, it recorded a steady flow out to sea.",
+      "Which choice best describes the overall structure of the text?",
+      "Initial evidence appears to weaken a claim, but a limitation emerges, and evidence from a revised test supports the claim.",
+      "Two groups propose competing tests of a claim, and a shared flaw in the tests prevents either group from settling the issue.",
+      "A claim is supported by the first measurements, then narrowed when a different instrument detects variation near the surface.",
+      "An objection to a method is raised and tested, and the original measurements are shown to be inaccurate even at the surface."
+    ],
+    [
+      "The essay opens by promising a history of the bicycle in one city. After two pages, the bicycle all but disappears as the writer follows a family of wheel makers through three generations. Only at the end, when the last daughter cycles past the boarded workshop, does the machine return, now a reminder of a trade the family has lost.",
+      "Which choice best describes the overall structure of the text?",
+      "An announced subject gives way to a family history and reappears in the closing scene as a symbol of loss.",
+      "An announced subject is illustrated by a family account and returns unchanged in a summary of the city’s history.",
+      "A family account gives way to a history of an invention and ends with a prediction about the family’s work.",
+      "A historical claim is challenged through a family account and then restored by an example from the last generation."
+    ],
+    [
+      "The planner argued that the empty benches proved residents had little interest in the square. A shopkeeper agreed that the benches were empty but pointed to the people standing in the shade against her wall. A week after workers moved two benches under the trees, the shopkeeper could no longer see an empty seat there.",
+      "Which choice best describes the overall structure of the text?",
+      "A conclusion is drawn from an observation, a second observer questions its meaning, and a change yields evidence for the second view.",
+      "An observation is disputed by a second observer, a change is introduced to settle the factual dispute, and the first observer is vindicated.",
+      "A recommendation is offered and resisted, then a later observation reveals that the two observers had favored the same solution all along.",
+      "Two locations are compared, a reason for preferring one is proposed, and a later observation casts doubt on that preference."
+    ],
+    [
+      "The research team set out to date an abandoned canal by examining wood from its gates. The outer rings needed to date the cutting of the trees had worn away. Yet the inner rings preserved a record of unusually dry summers, giving the team a way to study the conditions under which farmers might have needed the canal.",
+      "Which choice best describes the overall structure of the text?",
+      "The loss of evidence frustrates one research aim, but surviving evidence suggests a related line of inquiry.",
+      "An initial aim is refined after a setback, and an alternative method supplies the date originally sought.",
+      "An unexpected discovery leads to a new research aim, but the condition of the material prevents further study.",
+      "Evidence for two aims is weighed, and the second aim is rejected because it requires more precise dates."
+    ],
+    [
+      "My aunt insisted that the empty space at the edge of her photographs was there to give the eye a rest. For years I repeated that explanation. Lately I have noticed that the space always opens in the direction a person in the picture is looking. Perhaps the quiet margin also asks us to imagine what that person sees beyond the frame.",
+      "Which choice best describes the overall structure of the text?",
+      "An accepted explanation is reconsidered after a recurring feature is noticed, and an additional interpretation is tentatively offered.",
+      "An explanation is challenged by an exception, and a new interpretation is presented as the photographer’s own correction of her earlier view.",
+      "A recurring feature is linked to two explanations, and the narrator ultimately favors the one originally offered by the photographer.",
+      "A personal interpretation is presented, then set aside when the photographer explains how the recurring feature came about."
+    ]
+  ],
+  "try": [
+    "A border in a woven rug can tell a story about the place where the rug was made. In one fishing village, for instance, weavers often alternate rows of silver fish with narrow bands of blue waves.",
+    "Which choice best describes the overall structure of the text?",
+    "It makes a general observation and illustrates it with a particular case.",
+    "It recounts an incident and then traces its effects on a local industry.",
+    "It describes two crafts and then identifies a technique they share.",
+    "It introduces a local tradition and then explains how it has changed."
+  ]
+}
