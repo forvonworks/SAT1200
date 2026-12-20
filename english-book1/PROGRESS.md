@@ -2,7 +2,7 @@
 
 **8/28** standalone lessons checked. Next unfinished lessons, in order: 08, 09, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28. Resume with the first missing number. Additional sources may be in parallel review locally.
 
-Checked means content review, final option mapping, whole-item checks, full rendering and visual spot-check. [Teacher answer sheet](ANSWER-SHEET.md).
+Checked means content review, final option mapping, whole-item checks, full rendering and visual spot-check. [Teacher answer sheet](ANSWER-SHEET.md) · [Standards and audit](../research/english/book1-item-quality.md).
 
 | Lesson | PDF | Editable source | Words | Pages |
 |---|---|---|---|---:|
@@ -11,6 +11,6 @@ Checked means content review, final option mapping, whole-item checks, full rend
 | 03 | [Rhetorical Synthesis](lesson-03.pdf) | [JSON](lesson-03.json) | [TSV](vocab/03.tsv) | 11 |
 | 04 | [Plurals and Possessives](lesson-04.pdf) | [JSON](lesson-04.json) | [TSV](vocab/04.tsv) | 8 |
 | 05 | [Pronoun Agreement](lesson-05.pdf) | [JSON](lesson-05.json) | [TSV](vocab/05.tsv) | 8 |
-| 06 | [Finite or Nonfinite Verb](lesson-06.pdf) | [JSON](lesson-06.json) | [TSV](vocab/06.tsv) | 7 |
-| 07 | [Subject–Verb Agreement](lesson-07.pdf) | [JSON](lesson-07.json) | [TSV](vocab/07.tsv) | 7 |
+| 06 | [Finite or Nonfinite Verb](lesson-06.pdf) | [JSON](lesson-06.json) | [TSV](vocab/06.tsv) | 8 |
+| 07 | [Subject–Verb Agreement](lesson-07.pdf) | [JSON](lesson-07.json) | [TSV](vocab/07.tsv) | 8 |
 | 16 | [Transitions](lesson-16.pdf) | [JSON](lesson-16.json) | [TSV](vocab/16.tsv) | 8 |

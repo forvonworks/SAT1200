@@ -52,7 +52,7 @@ def verify(n,render=None):
         old=ROOT.parent/'research/english/prototypes/lesson-01-sample-v2.pdf'
         proof=subprocess.check_output(['pdftotext','-raw',str(old),'-']).decode()
         def normalize(t):return canon(re.sub(r'1 Explicit Detail\nSAT 1200\+ \d+\n|Question \d+ continued\n','',t))
-        assert normalize(raw)==normalize(proof)
+        assert normalize(raw.split('Easy 1–15')[0])==normalize(proof.split('Easy 1–15')[0])
     ct=canon(raw)
     # Include punctuation in final answer matching. PDF extraction adds line hyphens.
     def tokens(s):

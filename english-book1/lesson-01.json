@@ -53,9 +53,9 @@
     [
       "A potter keeps a notebook beside her kiln. Before each firing, she draws a small diagram showing where each bowl sits. Later, she uses the drawing to check whether the position of a bowl affected the color of its glaze.",
       "What information does the potter record in each diagram?",
-      "The bowls’ positions",
-      "The price of each finished bowl",
-      "The length of time each bowl dried",
+      "The location of each bowl",
+      "The color of each fired glaze",
+      "The length of each firing",
       "The amount of clay in each bowl"
     ],
     [
@@ -101,7 +101,7 @@
     [
       "A small theater once announced its plays by painting the titles on a wall. When the wall needed repairs, the manager began hanging paper posters in shop windows. The wall is sound again, but the theater still uses the posters.",
       "What first led the manager to put up posters?",
-      "Damage to the wall",
+      "The wall needed repairs.",
       "The titles were too long to paint.",
       "Shop owners requested new signs.",
       "The theater moved to another street."
@@ -149,7 +149,7 @@
     [
       "My father promised to teach me to mend a fishing net once I could tie three knots without looking at my hands. For a week I practiced on the thick rope that held our gate shut. When at last I passed his test, he put away the net he had been using and brought out an old one with a hole as wide as my hat.",
       "What did the narrator have to do before the father would teach the repair technique?",
-      "Tie three knots without looking",
+      "Make three knots by touch alone",
       "Fasten the gate with a net",
       "Mend a net without help",
       "Identify three ropes by touch"
@@ -181,7 +181,7 @@
     [
       "Three years ago, a cooperative began renting out tools for bicycle repairs. Members initially had to collect each tool from the central workshop. They can now pick up small tools at neighborhood kiosks as well. The cooperative still requires members to bring every rented tool back to the workshop, where a mechanic inspects it before it goes out again.",
       "What does the cooperative still require members to do?",
-      "Bring every tool back to the workshop",
+      "Return all rentals to the workshop",
       "Return small tools to a local kiosk",
       "Pick up all equipment at the workshop",
       "Check the tools before borrowing them"
@@ -229,7 +229,7 @@
     [
       "A chef preparing a cookbook asked her uncle to demonstrate how he made a traditional soup. He measured the spices in his palm, as he always did. Before he tipped each portion into the pot, the chef transferred it to a small scale. She wrote down the weights so that readers could reproduce the proportions with their own kitchen equipment.",
       "Why did the chef weigh the spices?",
-      "To let readers reproduce the spice proportions",
+      "To help cooks match her uncle’s ingredient ratios",
       "To teach her uncle how to use a kitchen scale",
       "To compare her uncle’s recipe with another version of the soup",
       "To determine which spice contributed the most flavor"
@@ -243,12 +243,12 @@
       "To learn how many drawers the students wanted in a desk"
     ],
     [
-      "A handwritten inventory of the town observatory lists a telescope as a gift from its first director. For years, guides repeated that account. When a box of correspondence surfaced, a historian found a letter in which the director thanked a group of railway workers for buying the instrument. A second letter showed that the director had paid to have it shipped. The historian’s revised inventory credits the workers with the purchase and the director with the cost of transport.",
+      "A handwritten inventory of the town observatory lists a telescope as a gift from its first director. For years, guides repeated that account. When a box of correspondence surfaced, a historian found a letter in which the director thanked a group of railway workers for buying the instrument. A second letter showed that the director had paid to have it shipped to the observatory to the observatory. The historian’s revised inventory credits the workers with the purchase and the director with the cost of transport.",
       "According to the revised inventory, what expense did the director cover?",
-      "Transport of the instrument",
-      "Purchase of the telescope itself",
-      "Restoration of the original inventory",
-      "Storage of the workers’ letters"
+      "The cost of getting the telescope to the observatory",
+      "The original purchase price of the telescope",
+      "The cost of installing the telescope after delivery",
+      "Delivery of the correspondence to the historian"
     ],
     [
       "Two teams studying the same cave agreed to mark the limits of their surveys with removable flags. The first team mapped every passage it could enter safely, including those too narrow for its equipment cart. The second team restricted its survey to passages the cart could enter. It also photographed the entrances to several narrower passages, but those photographs appear only in an appendix and did not extend the boundaries of its map.",
@@ -294,9 +294,9 @@
       "A report on an island’s footpaths describes one path as “open throughout the winter.” A note beneath the map explains that the description applies to the stretch between the harbor and the school. Beyond the school, a section crossing a marsh is closed from November through February. Residents may use a raised boardwalk to bypass that section, but the boardwalk is maintained by a separate agency and is listed as a different route in the report.",
       "Which part of the footpath does the report describe as remaining open all winter?",
       "The section linking the harbor and the school",
-      "The raised boardwalk and the marsh crossing together",
-      "The entire path, including the section beyond the school",
-      "The entire stretch crossing the marsh"
+      "The stretch between the harbor and the far side of the marsh",
+      "Only the stretch immediately beyond the school",
+      "The route from the school to the end of the boardwalk"
     ],
     [
       "For the winter issue of a regional magazine, the editor invited readers to submit photographs of streets they knew well. The magazine would usually print the name of the street beneath each photograph. This time, though, the editor wanted readers to guess the locations. She moved the street names to the last page, along with a map showing where each photographer had stood. Beneath each image she kept just one caption giving the date on which the picture was taken. She listed the photographers on the contents page.",
@@ -309,7 +309,7 @@
     [
       "A theater company invited audience members to describe a performance in a single sentence. The director had planned to print the first ten responses in the program for the next performance. After reading the submissions, she decided instead to use every response that mentioned the stage lighting, regardless of when it arrived. The first ten submissions were preserved together in the company archive, even though only two of them met the new criterion.",
       "What determined whether a response was printed in the next program?",
-      "Whether the response mentioned stage lighting",
+      "Whether it referred to how the stage was lit",
       "Whether it had already been placed in the archive",
       "Whether it praised the director’s use of lighting",
       "Whether it was one of the first ten submissions"
@@ -357,7 +357,7 @@
     [
       "A coastal research station lends notebooks to fishers who record changes in the color of the sea. The station’s annual summary uses only observations made from shore at noon. An earlier draft of the summary said that observations from boats were discarded. In a correction, the station explained that it kept the boat observations in a separate file for a study of offshore currents. Entries made from shore outside the noon hour were returned to the fishers without being copied.",
       "According to the correction, what happened to observations made from boats?",
-      "The station kept them separately for a study of offshore currents.",
+      "The station filed them apart for research on currents at sea.",
       "The station grouped them with shore entries made earlier in the day.",
       "The station added them to its annual summary if recorded at noon.",
       "The fishers received them back without the station making copies."

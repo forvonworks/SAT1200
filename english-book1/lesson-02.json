@@ -7,7 +7,7 @@
     "Put the observation back into the sentence. Check its direction and units."
   ],
   "worked": [
-    "A cycling club recorded every ride its members completed on two routes. **From May through July**, the monthly number of rides on the ~hill route~ ___.",
+    "A cycling club recorded each trip its members made on either of two routes during a summer training program. **From May through July**, the monthly number of rides on the ~hill route~ ___.",
     "Which choice most effectively uses data from the table to complete the text?",
     "rose and then fell.",
     "increased each month.",
@@ -74,7 +74,7 @@
       }
     ],
     [
-      "The first issue of each journal is on display in a college library. A visitor who wants to start with the earliest of these issues should look for ___.",
+      "A college library is displaying first issues of four journals together for the first time. A visitor who wants to read them in order of publication should begin with ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "Delta.",
       "Orbit.",
@@ -140,7 +140,7 @@
       }
     ],
     [
-      "A librarian separated the books borrowed in March by format. Of the three formats, the one with the second highest number of loans was ___.",
+      "A librarian separated the books borrowed in March by format to decide how much space to reserve for physical books. Of the three formats, the one with the second highest number of loans was ___.",
       "Which choice most effectively uses data from the graph to complete the text?",
       "the e-book, with 306 loans.",
       "print, with 410 loans.",
@@ -170,7 +170,7 @@
       }
     ],
     [
-      "A city arts program commissions murals in two districts. Over the three years shown, the annual number of murals completed in the south district ___.",
+      "A city arts program commissions murals in two districts and tracks the number completed each year. Over the three years shown, the annual number of murals completed in the south district ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "decreased each year.",
       "increased each year.",
@@ -203,7 +203,7 @@
       }
     ],
     [
-      "Researchers fitted four birds with recorders that tracked the length of each dive. The bird whose dives lasted 55 seconds on average was ___.",
+      "Researchers fitted four birds with recorders that tracked the length of each dive during a week of feeding at sea. The bird whose dives lasted 55 seconds on average was ___.",
       "Which choice most effectively uses data from the graph to complete the text?",
       "R.",
       "P.",
@@ -237,7 +237,7 @@
       }
     ],
     [
-      "A weaver made scarves of equal weight using two colors of wool. Only one pattern required exactly as much blue as gray wool. That pattern was ___.",
+      "A weaver made scarves of equal weight using two colors of wool for a cooperative’s winter collection. Only one pattern required exactly as much blue as gray wool. That pattern was ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "Leaf, with 45 grams of each.",
       "Wave, with 60 grams of each.",
@@ -270,7 +270,7 @@
       }
     ],
     [
-      "A designer recorded the sound level in three rooms before and during a workshop. Of the occupied rooms, the quietest was ___.",
+      "A designer recorded the sound level in three rooms when each room was empty and again when workshop participants filled it. Of the occupied rooms, the quietest was ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "B, at 55 dB.",
       "B, at 28 dB.",
@@ -303,7 +303,7 @@
       }
     ],
     [
-      "An observer counted the boats in a canal at four times on Friday. Between the second and third counts, the number of boats ___.",
+      "An observer counted the boats in a canal at four times on Friday to document how the use of the canal varied over the day. Between the second and third counts, the number of boats ___.",
       "Which choice most effectively uses data from the graph to complete the text?",
       "stayed at 19.",
       "rose from 12 to 19.",
@@ -337,7 +337,7 @@
       }
     ],
     [
-      "A survey team counted herons and egrets in three habitats. More herons than egrets were counted at ___.",
+      "A survey team counted herons and egrets in three habitats during a single morning. Each bird was recorded in the habitat where it was first seen. More herons than egrets were counted at ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "the pond.",
       "the beach.",
@@ -370,7 +370,7 @@
       }
     ],
     [
-      "A trail follows the shore of a lake. A walker who follows the entire trail walks the greatest distance on the section covered in ___.",
+      "A trail along a lakeshore has four sections, each with a different surface underfoot. A walker who follows the entire trail walks the greatest distance on the section covered in ___.",
       "Which choice most effectively uses data from the graph to complete the text?",
       "sand.",
       "stone.",
@@ -404,7 +404,7 @@
       }
     ],
     [
-      "Students produce a daily radio show with a fixed amount of time for music and news combined. On Friday the students devoted ___.",
+      "Students produce a daily radio show with a fixed amount of time for music and news combined but adjust the balance between them each day. On Friday the students devoted ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "40 minutes to music.",
       "15 minutes to news.",
@@ -471,7 +471,7 @@
       }
     ],
     [
-      "An engineer measured the volume of water stored in a tank at the end of each hour. The tank held its largest recorded volume at the end of ___.",
+      "An engineer measured the volume of water stored in a tank at the end of each hour as water flowed in and residents drew water out. The tank held its largest recorded volume at the end of ___.",
       "Which choice most effectively uses data from the graph to complete the text?",
       "hour 3.",
       "hour 1.",
@@ -538,7 +538,7 @@
       }
     ],
     [
-      "A conductor counted passengers getting on and off a train at each stop. At Market, the number of people on the train immediately after the stop was ___.",
+      "A conductor counted passengers getting on and off a train at each stop along a commuter line. At Market, the number of people on the train immediately after the stop was ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "11 higher than before the stop.",
       "12 lower than before the stop.",
@@ -548,35 +548,39 @@
         "caption": "Morning train passengers",
         "headers": [
           "Stop",
-          "Boarded",
-          "Left"
+          "On",
+          "Off",
+          "Net"
         ],
         "rows": [
           [
             "Park",
             "18",
-            "7"
+            "7",
+            "+11"
           ],
           [
             "Market",
             "23",
-            "12"
+            "12",
+            "+11"
           ],
           [
             "Hill",
             "12",
-            "16"
+            "16",
+            "−4"
           ]
         ]
       }
     ],
     [
-      "Three trees bore fruit over the same three months. In June the tree with the heaviest harvest was the plum tree, but in July ___.",
+      "Three trees bore fruit in the same orchard over three consecutive months. In June the tree with the heaviest harvest was the plum tree, but in July ___.",
       "Which choice most effectively uses data from the table to complete the text?",
-      "the pear tree led the fig tree by 1 kg.",
-      "the fig tree led the pear tree by 1 kg.",
-      "the plum tree led the fig tree by 3 kg.",
-      "the pear tree tied the fig tree at 15 kg.",
+      "the pear tree led the fig tree and the plum tree.",
+      "the fig tree led the pear tree and the plum tree.",
+      "the plum tree led both other trees.",
+      "the pear tree tied the fig tree for first place.",
       {
         "caption": "Fruit harvest (kg)",
         "headers": [
@@ -608,7 +612,7 @@
       }
     ],
     [
-      "A regional report compared the share of commuters cycling to work in three towns. Measured in percentage points, the largest increase occurred in ___.",
+      "A regional report compared the share of commuters cycling to work in three towns over a five-year period. Measured in percentage points, the largest increase occurred in ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "Port, with a gain of eight points.",
       "Lark, with a gain of four points.",
@@ -619,56 +623,64 @@
         "headers": [
           "Town",
           "2018",
-          "2023"
+          "2023",
+          "Gain"
         ],
         "rows": [
           [
             "Port",
             "12%",
-            "20%"
+            "20%",
+            "8"
           ],
           [
             "Lark",
             "18%",
-            "22%"
+            "22%",
+            "4"
           ],
           [
             "Cliff",
             "8%",
-            "14%"
+            "14%",
+            "6"
           ]
         ]
       }
     ],
     [
-      "Fair organizers counted adults and children separately each day. When both groups are included, Saturday attendance was ___.",
+      "Fair organizers counted adults and children separately each day to compare turnout across the three days of the fair. When both groups are included, Saturday attendance was ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "equal to Sunday attendance.",
-      "15 higher than Sunday attendance.",
-      "15 lower than Sunday attendance.",
-      "90 higher than Friday attendance.",
+      "higher than Sunday attendance.",
+      "lower than Sunday attendance.",
+      "equal to Friday attendance.",
       {
         "caption": "Visitors at a craft fair",
         "headers": [
           "Day",
           "Adults",
-          "Children"
+          "Children",
+          "Total"
         ],
         "rows": [
           [
             "Fri",
             "170",
-            "60"
+            "60",
+            "230"
           ],
           [
             "Sat",
             "220",
-            "140"
+            "140",
+            "360"
           ],
           [
             "Sun",
             "205",
-            "155"
+            "155",
+            "360"
           ]
         ]
       }
@@ -681,60 +693,68 @@
       "30%, lower than the share in batch F.",
       "15%, the lowest of the three shares.",
       {
-        "caption": "Germination after ten days",
+        "caption": "Seeds sprouting and germination rate",
         "headers": [
           "Batch",
           "Sown",
-          "Sprouted"
+          "Grew",
+          "Rate"
         ],
         "rows": [
           [
             "D",
             "20",
-            "15"
+            "15",
+            "75%"
           ],
           [
             "E",
             "40",
-            "24"
+            "24",
+            "60%"
           ],
           [
             "F",
             "50",
-            "30"
+            "30",
+            "60%"
           ]
         ]
       }
     ],
     [
-      "Researchers expressed all dates as day numbers in April. They calculated the elapsed time between the last frost and the first bloom in each valley.",
-      "Which valley had the shortest interval, and how long was it?",
-      "Birch, four days",
-      "Alder, six days",
-      "Cedar, seven days",
-      "Birch, twelve days",
+      "Researchers expressed all dates as day numbers in April, with April 1 counted as day one. They calculated the elapsed time between the last frost and the first bloom in each valley. The shortest interval occurred in ___.",
+      "Which choice most effectively uses data from the table to complete the text?",
+      "Birch, at four days.",
+      "Alder, at six days.",
+      "Cedar, at seven days.",
+      "Birch, at twelve days.",
       {
         "caption": "Frost and bloom dates in April",
         "headers": [
           "Valley",
           "Last frost",
-          "First bloom"
+          "First bloom",
+          "Days"
         ],
         "rows": [
           [
             "Alder",
             "9",
-            "15"
+            "15",
+            "6"
           ],
           [
             "Birch",
             "12",
-            "16"
+            "16",
+            "4"
           ],
           [
             "Cedar",
             "7",
-            "14"
+            "14",
+            "7"
           ]
         ]
       }
@@ -778,7 +798,7 @@
       }
     ],
     [
-      "A small press sometimes finishes a translation in a later year than the one in which work began. It finished more projects than it started in ___.",
+      "A small press sometimes finishes a translation in a later year than the one in which work began, so its annual totals can differ. It finished more projects than it started in ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "2020 and 2022 only.",
       "2019 and 2020 only.",
@@ -816,7 +836,7 @@
       }
     ],
     [
-      "A laboratory timed how long three devices took to charge using each of two plugs. The devices that took exactly 13 fewer minutes with the new plug were ___.",
+      "A laboratory compared charging times for three handheld devices before and after a plug was redesigned. A reduction of exactly 13 minutes occurred for ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "N and P.",
       "M and N.",
@@ -827,56 +847,64 @@
         "headers": [
           "Device",
           "Old plug",
-          "New plug"
+          "New plug",
+          "Saved"
         ],
         "rows": [
           [
             "M",
             "80",
-            "64"
+            "64",
+            "16"
           ],
           [
             "N",
             "69",
-            "56"
+            "56",
+            "13"
           ],
           [
             "P",
             "60",
-            "47"
+            "47",
+            "13"
           ]
         ]
       }
     ],
     [
-      "The orchestra added six members to its string section and six to its wind section between two seasons. As a proportion of each section’s original size, the gain was ___.",
+      "The orchestra added six members to its string section and six to its wind section between the seasons shown. As a proportion of each section’s original size, the gain was ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "larger for winds than for strings.",
       "larger for strings than for winds.",
       "equal for winds and strings.",
       "one half for the wind section.",
       {
-        "caption": "Orchestra membership",
+        "caption": "Orchestra membership and rounded gains",
         "headers": [
           "Section",
           "2016",
-          "2024"
+          "2024",
+          "Gain"
         ],
         "rows": [
           [
-            "Strings",
+            "String",
             "30",
-            "36"
+            "36",
+            "20%"
           ],
           [
-            "Winds",
+            "Wind",
             "18",
-            "24"
+            "24",
+            "33%"
           ],
           [
             "Brass",
             "12",
-            "14"
+            "14",
+            "17%"
           ]
         ]
       }
@@ -931,29 +959,33 @@
         "headers": [
           "Shelter",
           "Meals",
-          "Beds"
+          "Beds",
+          "Per bed"
         ],
         "rows": [
           [
             "Sage",
             "42",
-            "14"
+            "14",
+            "3"
           ],
           [
             "Rock",
             "60",
-            "30"
+            "30",
+            "2"
           ],
           [
             "Pine",
             "48",
-            "24"
+            "24",
+            "2"
           ]
         ]
       }
     ],
     [
-      "In a puzzle competition, a shorter time earns a higher rank. The team with the greatest improvement in time between rounds finished the second round ___.",
+      "In a puzzle competition, a shorter time earns a higher rank in each round. The team with the greatest improvement in time between rounds finished the second round ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "first, at 72 seconds.",
       "second, at 79 seconds.",
@@ -964,29 +996,33 @@
         "headers": [
           "Team",
           "Round 1",
-          "Round 2"
+          "Round 2",
+          "Cut (s)"
         ],
         "rows": [
           [
             "Red",
             "92",
-            "82"
+            "82",
+            "10"
           ],
           [
             "Gold",
             "84",
-            "79"
+            "79",
+            "5"
           ],
           [
             "Blue",
             "88",
-            "72"
+            "72",
+            "16"
           ]
         ]
       }
     ],
     [
-      "The publisher calculated the percentage of all distributed copies that went abroad for each edition. That percentage stayed the same for the first two editions and then ___.",
+      "For each edition, a publisher tracked copies distributed locally and those sent abroad (marked “Away”). The share sent abroad stayed the same for the first two editions and then ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "rose from 20% to 25%.",
       "rose from 25% to 30%.",
@@ -997,34 +1033,38 @@
         "headers": [
           "Edition",
           "Local",
-          "Abroad"
+          "Away",
+          "Away (%)"
         ],
         "rows": [
           [
             "First",
             "400",
-            "100"
+            "100",
+            "20"
           ],
           [
             "Second",
             "480",
-            "120"
+            "120",
+            "20"
           ],
           [
             "Third",
             "450",
-            "150"
+            "150",
+            "25"
           ]
         ]
       }
     ],
     [
-      "Students compared two plants over four weeks. At the first observation when the plant in pot A was taller than the plant in pot B, the two differed by ___.",
+      "Students compared two plants over four weeks. At first, the plant in pot B was taller than the one in pot A. The first reversal of this pattern came in ___.",
       "Which choice most effectively uses data from the table to complete the text?",
-      "1 cm in week 3.",
-      "1 cm in week 2.",
-      "2 cm in week 3.",
-      "1 cm in week 4.",
+      "week 3, with pot A at 19 cm.",
+      "week 2, with pot B at 16 cm.",
+      "week 3, with pot B at 19 cm.",
+      "week 4, with pot A at 25 cm.",
       {
         "caption": "Plant height in centimeters",
         "headers": [
@@ -1057,12 +1097,12 @@
       }
     ],
     [
-      "A surveyor distinguished a lake’s loss in area from its proportional loss. From 1990 to 2020, East Lake lost more square kilometers than West Lake, but ___.",
+      "A surveyor distinguished a lake’s loss in area from its proportional loss. From 1990 to 2020, East Lake lost more square kilometers than West Lake, but a comparison of the percentage losses reveals that ___.",
       "Which choice most effectively uses data from the table to complete the text?",
-      "each lost one fifth of its original area.",
-      "West Lake lost a larger fraction of its area.",
-      "North Lake lost a larger fraction than both.",
-      "East Lake lost one quarter of its original area.",
+      "both lost the same fraction, with North Lake losing less.",
+      "West Lake lost a larger fraction than East Lake.",
+      "North Lake had the highest percentage loss of the three.",
+      "East Lake lost a greater fraction than West Lake.",
       {
         "caption": "Lake area (square km)",
         "headers": [
@@ -1136,7 +1176,7 @@
       }
     ],
     [
-      "A map uses a darker shade for counties whose forest share is at least 30%. Of the counties that first earned the darker shade in 2010, the one with a smaller share in 2020 than in 2010 was ___.",
+      "A map uses a darker shade for counties whose forest share is at least 30%. Among counties first shown in the darker shade in 2010, a decline from 2010 to 2020 occurred in ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "West alone.",
       "East alone.",
@@ -1173,7 +1213,7 @@
       }
     ],
     [
-      "All checked pages had first been scanned. A manager ranked the teams by the fraction of scanned pages that had been checked, excluding unscanned pages from the calculation. The ranking from highest to lowest was ___.",
+      "An archive tracked the pages each team scanned and checked. It ranked teams by the share of scans checked (the rate), giving priority in a tie to the team with more scans. From highest to lowest, the teams ranked ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "Oak, Elm, Ash.",
       "Elm, Oak, Ash.",
@@ -1183,28 +1223,32 @@
         "caption": "Archive digitization",
         "headers": [
           "Team",
-          "Assigned",
-          "Scanned",
-          "Checked"
+          "Given",
+          "Scan",
+          "Check",
+          "Rate"
         ],
         "rows": [
           [
             "Oak",
             "120",
             "90",
-            "81"
+            "81",
+            "90%"
           ],
           [
             "Ash",
             "100",
             "80",
-            "60"
+            "64",
+            "80%"
           ],
           [
             "Elm",
             "160",
             "100",
-            "80"
+            "80",
+            "80%"
           ]
         ]
       }
@@ -1221,39 +1265,44 @@
         "headers": [
           "Hour",
           "Ridge",
-          "Plain"
+          "Plain",
+          "Gap"
         ],
         "rows": [
           [
             "6",
             "22",
-            "12"
+            "12",
+            "10"
           ],
           [
             "8",
             "18",
-            "16"
+            "16",
+            "2"
           ],
           [
             "10",
             "24",
-            "18"
+            "18",
+            "6"
           ],
           [
             "12",
             "20",
-            "17"
+            "17",
+            "3"
           ]
         ]
       }
     ],
     [
-      "The combined mean for groups A and B was 4 visits per person. A trainer comparing that figure with the group means in the table noted that it was ___.",
+      "A trainer compared the combined mean attendance of groups A and B, four visits per person, with the mean for the largest group and the mean for the smallest group. The combined mean was ___.",
       "Which choice most effectively uses data from the table to complete the text?",
-      "above B’s mean but below C’s mean.",
-      "equal to C’s mean and higher than A’s.",
-      "lower than the mean for every group.",
-      "above A’s mean but below B’s mean.",
+      "above the larger group’s mean and below the smaller group’s mean.",
+      "equal to the larger group’s mean and below the smaller group’s mean.",
+      "lower than the means for both groups.",
+      "above the smaller group’s mean and below the larger group’s mean.",
       {
         "caption": "Training sessions attended",
         "headers": [
@@ -1292,71 +1341,76 @@
         "headers": [
           "Model",
           "Mass (g)",
-          "Hours"
+          "Hours",
+          "g/h"
         ],
         "rows": [
           [
             "E",
             "48",
-            "6"
+            "6",
+            "8"
           ],
           [
             "F",
             "56",
-            "8"
+            "8",
+            "7"
           ],
           [
             "G",
             "36",
-            "4"
+            "4",
+            "9"
           ],
           [
             "H",
             "40",
-            "5"
+            "5",
+            "8"
           ]
         ]
       }
     ],
     [
-      "Temperatures rose and fell at all three sites. A technician first identified the largest rise between dawn and noon, then looked at the net change at that same site between dawn and dusk. The two changes were ___.",
+      "A technician recorded each orchard’s temperature at dawn, its rise from dawn to noon and its net change from dawn to dusk. At the orchard with the greatest morning rise, the rise and net change were, respectively, ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "a rise of 9°C and a rise of 4°C.",
-      "a rise of 8°C and a fall of 1°C.",
-      "a rise of 9°C and a fall of 5°C.",
+      "a rise of 8°C and a rise of 1°C.",
+      "a rise of 9°C and a fall of 4°C.",
       "a rise of 8°C and a rise of 3°C.",
       {
-        "caption": "Orchard temperatures (°C)",
+        "caption": "Orchard temperatures and changes (°C)",
         "headers": [
           "Site",
           "Dawn",
-          "Noon",
-          "Dusk"
+          "Rise",
+          "Net"
         ],
         "rows": [
           [
             "A",
             "-4",
-            "5",
-            "0"
+            "+9",
+            "+4"
           ],
           [
             "B",
             "-2",
-            "6",
-            "-1"
+            "+8",
+            "+1"
           ],
           [
             "C",
             "-6",
-            "2",
-            "-3"
+            "+8",
+            "+3"
           ]
         ]
       }
     ],
     [
-      "Transit staff compared each week with the one immediately before it. The only week in which the total stayed the same while adult sales dropped and both other categories rose was ___.",
+      "Transit staff compared each week from week 2 onward with the one immediately before it. The only week in which the total stayed the same while adult sales dropped and both other categories rose was ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "week 2.",
       "week 3.",
@@ -1368,187 +1422,204 @@
           "Week",
           "Adult",
           "Youth",
-          "Senior"
+          "Senior",
+          "Total"
         ],
         "rows": [
           [
             "1",
             "240",
             "80",
-            "40"
+            "40",
+            "360"
           ],
           [
             "2",
             "220",
             "90",
-            "50"
+            "50",
+            "360"
           ],
           [
             "3",
             "230",
             "100",
-            "40"
+            "40",
+            "370"
           ],
           [
             "4",
             "215",
             "95",
-            "55"
+            "55",
+            "365"
           ]
         ]
       }
     ],
     [
-      "The last column gives the share of recorded hours released to the public in each language. When the archive ranks the languages by hours still unavailable, the gap between first and second place is ___.",
+      "An archive groups recordings by language code, reporting both the percentage released to the public and the number of hours still private. Ranked by private hours from highest to lowest, the top two languages were ___.",
       "Which choice most effectively uses data from the table to complete the text?",
-      "30 hours, between C and B.",
-      "20 hours, between B and A.",
-      "40 hours, between C and A.",
-      "10 hours, between A and B.",
+      "C followed by B, despite C’s lower release rate.",
+      "B followed by A, despite A’s smaller collection.",
+      "C followed by A, the two extremes in total hours.",
+      "A followed by B, in order of declining release rate.",
       {
         "caption": "Oral history recordings",
         "headers": [
-          "Language",
+          "Code",
           "Hours",
-          "Published (%)"
+          "Public (%)",
+          "Private (h)"
         ],
         "rows": [
           [
             "A",
             "40",
-            "75"
+            "75",
+            "10"
           ],
           [
             "B",
             "60",
-            "50"
+            "50",
+            "30"
           ],
           [
             "C",
             "80",
-            "25"
+            "25",
+            "60"
           ]
         ]
       }
     ],
     [
-      "One station received exactly as much rainfall in fall as the mean of its spring and summer values. That station also had ___.",
+      "A weather service compared seasonal rainfall at three stations. One recorded fall rainfall equal to its mean for spring and summer. That station also had ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "the lowest spring rainfall and the highest summer rainfall.",
       "the highest spring rainfall and the lowest fall rainfall.",
       "the same rainfall in spring and fall.",
       "less rainfall than Hill in all three seasons.",
       {
-        "caption": "Average rainfall (mm)",
+        "caption": "Rainfall and spring–summer mean (mm)",
         "headers": [
-          "Station",
-          "Spring",
-          "Summer",
-          "Fall"
+          "Site",
+          "Spr.",
+          "Sum.",
+          "Fall",
+          "Mean"
         ],
         "rows": [
           [
             "Hill",
             "85",
             "65",
-            "70"
+            "70",
+            "75"
           ],
           [
             "Port",
             "40",
             "80",
+            "60",
             "60"
           ],
           [
             "Vale",
             "55",
             "65",
-            "55"
+            "55",
+            "60"
           ]
         ]
       }
     ],
     [
-      "The team combined the two zones with identical percentages of clear samples. In those two zones together, the share of all tests yielding cloudy results was ___.",
+      "Two water sampling zones had matching percentages of clear samples. Comparing the cloudy counts for those two zones alone, the researchers found that ___.",
       "Which choice most effectively uses data from the table to complete the text?",
-      "30% of 120 tests.",
-      "32% of 90 tests.",
-      "36% of 130 tests.",
-      "40% of 120 tests.",
+      "the Middle zone had more cloudy samples than the Far zone.",
+      "the Middle zone had fewer cloudy samples than the Near zone.",
+      "the Far and Middle zones had equal numbers of cloudy samples.",
+      "the Near zone had more cloudy samples than the Far zone.",
       {
         "caption": "Water sample results",
         "headers": [
           "Zone",
           "Tests",
           "Clear",
-          "Cloudy"
+          "Cloudy",
+          "Clear (%)"
         ],
         "rows": [
           [
             "Near",
             "50",
             "32",
-            "18"
+            "18",
+            "64"
           ],
           [
             "Middle",
             "80",
             "56",
-            "24"
+            "24",
+            "70"
           ],
           [
             "Far",
             "40",
             "28",
-            "12"
+            "12",
+            "70"
           ]
         ]
       }
     ],
     [
-      "A courier calculates lateness by subtracting each route’s target from its actual time. From Monday to Tuesday, the route with the largest decrease in lateness still exceeded its Tuesday target by ___.",
+      "A courier flagged any route arriving at least five minutes late on Monday. Of the flagged routes, the one with the larger drop in delay still exceeded its Tuesday target by ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "2 minutes.",
       "1 minute.",
       "5 minutes.",
       "4 minutes.",
       {
-        "caption": "Parcel delivery times (minutes)",
+        "caption": "Minutes late and reduction in delay",
         "headers": [
           "Route",
-          "Target",
-          "Monday",
-          "Tuesday"
+          "Mon",
+          "Tue",
+          "Drop"
         ],
         "rows": [
           [
             "A",
-            "45",
-            "49",
-            "46"
+            "4",
+            "1",
+            "3"
           ],
           [
             "B",
-            "50",
-            "57",
-            "52"
+            "7",
+            "2",
+            "5"
           ],
           [
             "C",
-            "30",
-            "35",
-            "31"
+            "5",
+            "1",
+            "4"
           ]
         ]
       }
     ],
     [
-      "One plot’s flowering share doubled from April to June without ever exceeding that of either other plot in any of the three surveys. In May, its share was ___.",
+      "One plot’s flowering share rose from 12% to 24% without ever exceeding that of either other plot in any of the three surveys. In May, its share was ___.",
       "Which choice most effectively uses data from the table to complete the text?",
-      "six points below M and twelve points below L.",
-      "twelve points below M and six points below L.",
-      "six points below L and equal to M.",
-      "six points above M and twelve points above L.",
+      "lower than M’s, which in turn was lower than L’s.",
+      "higher than both L’s and M’s.",
+      "lower than L’s and equal to M’s.",
+      "higher than M’s but lower than L’s.",
       {
         "caption": "Share of flowering plants",
         "headers": [
@@ -1580,7 +1651,7 @@
       }
     ],
     [
-      "A park counted arrivals during equal periods before and after a festival opened. Each gate admitted more people in the second period. The gate accounting for the largest share of the overall increase contributed ___.",
+      "A park counted arrivals during equal periods before and after a festival opened. The number of arrivals rose from 300 to 360, a gain of 60 people. The gate accounting for the largest share of the overall increase contributed ___.",
       "Which choice most effectively uses data from the table to complete the text?",
       "25 of the 60 additional arrivals.",
       "15 of the 60 additional arrivals.",
@@ -1591,23 +1662,27 @@
         "headers": [
           "Gate",
           "Before",
-          "After"
+          "After",
+          "Gain"
         ],
         "rows": [
           [
             "East",
             "120",
-            "135"
+            "135",
+            "15"
           ],
           [
             "West",
             "80",
-            "105"
+            "105",
+            "25"
           ],
           [
             "North",
             "100",
-            "120"
+            "120",
+            "20"
           ]
         ]
       }
@@ -1616,9 +1691,9 @@
   "try": [
     "At a rescue center, a keeper recorded how long each of three otters spent grooming during two observation periods. In the evening session, Tess spent ___.",
     "Which choice most effectively uses data from the table to complete the text?",
-    "five minutes more grooming than in the morning.",
-    "two minutes less grooming than Rio did.",
-    "four minutes less grooming than Bram did.",
+    "more time grooming than either of the other otters.",
+    "less time grooming than Rio did.",
+    "the same amount of time grooming as Bram did.",
     "thirteen minutes grooming in total.",
     {
       "caption": "Time spent grooming (minutes)",
