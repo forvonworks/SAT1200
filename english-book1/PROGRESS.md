@@ -1,6 +1,6 @@
 # Book 1 production checkpoint
 
-**12/28** standalone lessons checked. Next unfinished lessons, in order: 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28. Resume with the first missing number. Additional sources may be in parallel review locally.
+**15/28** standalone lessons checked. Next unfinished lessons, in order: 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28. Resume with the first missing number. Additional sources may be in parallel review locally.
 
 Checked means content review, final option mapping, whole-item checks, full rendering and visual spot-check. [Teacher answer sheet](ANSWER-SHEET.md) · [Standards and audit](../research/english/book1-item-quality.md).
 
@@ -17,4 +17,7 @@ Checked means content review, final option mapping, whole-item checks, full rend
 | 09 | [Punctuation in a Sentence Core](lesson-09.pdf) | [JSON](lesson-09.json) | [TSV](vocab/09.tsv) | 8 |
 | 10 | [Direct and Embedded Questions](lesson-10.pdf) | [JSON](lesson-10.json) | [TSV](vocab/10.tsv) | 8 |
 | 11 | [Joining Clauses](lesson-11.pdf) | [JSON](lesson-11.json) | [TSV](vocab/11.tsv) | 8 |
+| 12 | [Supplementary Information](lesson-12.pdf) | [JSON](lesson-12.json) | [TSV](vocab/12.tsv) | 8 |
+| 13 | [Separating Series Members](lesson-13.pdf) | [JSON](lesson-13.json) | [TSV](vocab/13.tsv) | 8 |
+| 14 | [Introducing an Explanation or List](lesson-14.pdf) | [JSON](lesson-14.json) | [TSV](vocab/14.tsv) | 8 |
 | 16 | [Transitions](lesson-16.pdf) | [JSON](lesson-16.json) | [TSV](vocab/16.tsv) | 8 |

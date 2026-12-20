@@ -244,6 +244,72 @@ Teacher reference. Practice numbering restarts with each lesson. The worked exam
 | 14 | C | 29 | B | 44 | C |
 | 15 | A | 30 | D | 45 | B |
 
+## Lesson 12 · Supplementary Information
+
+**Try It Yourself** — B
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | B | 16 | B | 31 | B |
+| 2 | A | 17 | C | 32 | B |
+| 3 | C | 18 | B | 33 | C |
+| 4 | D | 19 | A | 34 | D |
+| 5 | B | 20 | A | 35 | A |
+| 6 | C | 21 | C | 36 | C |
+| 7 | A | 22 | D | 37 | B |
+| 8 | C | 23 | A | 38 | A |
+| 9 | A | 24 | A | 39 | A |
+| 10 | D | 25 | C | 40 | D |
+| 11 | B | 26 | C | 41 | C |
+| 12 | D | 27 | D | 42 | A |
+| 13 | D | 28 | B | 43 | D |
+| 14 | C | 29 | D | 44 | D |
+| 15 | B | 30 | D | 45 | B |
+
+## Lesson 13 · Separating Series Members
+
+**Try It Yourself** — B
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | A | 16 | B | 31 | A |
+| 2 | D | 17 | C | 32 | B |
+| 3 | C | 18 | D | 33 | A |
+| 4 | C | 19 | A | 34 | A |
+| 5 | D | 20 | D | 35 | C |
+| 6 | B | 21 | A | 36 | B |
+| 7 | A | 22 | B | 37 | D |
+| 8 | B | 23 | D | 38 | B |
+| 9 | B | 24 | C | 39 | C |
+| 10 | D | 25 | B | 40 | D |
+| 11 | C | 26 | B | 41 | D |
+| 12 | A | 27 | C | 42 | C |
+| 13 | A | 28 | A | 43 | C |
+| 14 | D | 29 | D | 44 | A |
+| 15 | C | 30 | A | 45 | B |
+
+## Lesson 14 · Introducing an Explanation or List
+
+**Try It Yourself** — C
+
+| Easy | Answer | Medium | Answer | Hard | Answer |
+|---:|:---:|---:|:---:|---:|:---:|
+| 1 | A | 16 | A | 31 | A |
+| 2 | D | 17 | B | 32 | D |
+| 3 | D | 18 | D | 33 | B |
+| 4 | A | 19 | A | 34 | B |
+| 5 | B | 20 | D | 35 | C |
+| 6 | C | 21 | B | 36 | C |
+| 7 | B | 22 | C | 37 | A |
+| 8 | C | 23 | B | 38 | A |
+| 9 | A | 24 | A | 39 | D |
+| 10 | B | 25 | B | 40 | D |
+| 11 | A | 26 | C | 41 | B |
+| 12 | C | 27 | C | 42 | C |
+| 13 | D | 28 | A | 43 | D |
+| 14 | D | 29 | C | 44 | B |
+| 15 | B | 30 | D | 45 | C |
+
 ## Lesson 16 · Transitions
 
 **Try It Yourself** — A

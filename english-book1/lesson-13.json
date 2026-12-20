@@ -1,0 +1,390 @@
+{
+  "title": "Separating Series Members",
+  "definition": "When several words, phrases, or clauses do the same job, find where each group ends. Check whether a mark belongs inside a group or between groups.",
+  "steps": [
+    "Bracket the members that do the same job. Keep each description with the thing it describes.",
+    "Use commas for a simple series. In a complex series with internal commas, match the outer semicolons. Check where the final “and” or “or” belongs."
+  ],
+  "notes": [
+    "The three members are Mina with her role, Salim with his role, and Lola with hers. “A painter” belongs with Mina.",
+    "Choose “painter;” to match the semicolon after “potter.” A comma would obscure the boundary between the first two members."
+  ],
+  "worked": [
+    "Each work in the gallery pairs a portrait of its creator with a sample of the artist’s chosen medium. The exhibition features three artists: **Mina, a** ___ Salim, a ~potter;~ and Lola, a photographer.",
+    "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "painter;",
+    "painter,",
+    "painter:",
+    "painter"
+  ],
+  "practice": [
+    [
+      "Each group of hikers must carry its own food and drinking water, but the organizers supply equipment for sleeping outdoors. The camp provides ___ blankets, and lanterns.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "tents,",
+      "tents",
+      "tents:",
+      "tents."
+    ],
+    [
+      "The client needed a jacket that matched an older one exactly, so the original garment served as a model. A tailor measured the ___ cut the cloth, and threaded a needle.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "sleeve,",
+      "sleeve",
+      "sleeve:",
+      "sleeve."
+    ],
+    [
+      "Students tracing a route through the central Andes can follow the red trail across several national borders. The wall map shows three countries: ___ Peru, and Bolivia.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "Chile,",
+      "Chile",
+      "Chile:",
+      "Chile."
+    ],
+    [
+      "Training for a triathlon requires athletes to learn how to switch between different forms of exercise without stopping for a long break. The three events in a triathlon are swimming, ___ running.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "cycling, and",
+      "cycling: and",
+      "cycling. And",
+      "cycling and,"
+    ],
+    [
+      "Readers can reconstruct the route the narrator takes each morning from the landmarks introduced at the start of the novel. The first chapter describes the village ___ the town square, and the river beyond it.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "school,",
+      "school",
+      "school:",
+      "school."
+    ],
+    [
+      "Judges will consider how closely the image and its description work together to tell a story about city life. To enter the contest, choose a ___ write a caption, and submit both online.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "photograph,",
+      "photograph",
+      "photograph:",
+      "photograph."
+    ],
+    [
+      "Because the moisture content of a field can change within days, the experiment required three readings per week. The researcher checked the soil on ___ Wednesday, and Friday.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "Monday,",
+      "Monday",
+      "Monday:",
+      "Monday."
+    ],
+    [
+      "The island has no bridge connecting it to the mainland, but travelers have a choice of routes depending on the weather. Visitors can reach the island by ___ by ferry, or by helicopter.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "canoe,",
+      "canoe",
+      "canoe:",
+      "canoe."
+    ],
+    [
+      "The cook adds a mixture of ground seeds and roots to the hot oil before stirring in the vegetables. The recipe calls for three spices: ___ cumin, and coriander.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "turmeric,",
+      "turmeric",
+      "turmeric:",
+      "turmeric."
+    ],
+    [
+      "The astronomy club had finished watching the eclipse, but evidence of the evening’s activities remained on the roof. A telescope, a ___ a star chart lay on the table.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "notebook, and",
+      "notebook. And",
+      "notebook: and",
+      "notebook and,"
+    ],
+    [
+      "The director wanted listeners in the back row to understand every word without losing the impression of a friendly conversation. The actors spoke ___ clearly, and warmly.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "slowly,",
+      "slowly",
+      "slowly:",
+      "slowly."
+    ],
+    [
+      "We had agreed to bring all the ingredients for a simple breakfast on the first morning of our camping trip. At the market, we bought a loaf of ___ a jar of honey, and a bag of rice.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "bread,",
+      "bread",
+      "bread:",
+      "bread."
+    ],
+    [
+      "The library’s new collection reflects the languages spoken by families who have recently settled in the district. The library accepts books in ___ English, and Korean.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "Uzbek,",
+      "Uzbek",
+      "Uzbek:",
+      "Uzbek."
+    ],
+    [
+      "A close game can place several demands on the official responsible for enforcing the rules at the same time. A referee must know the ___ watch the players, and keep track of time.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "rules,",
+      "rules",
+      "rules:",
+      "rules."
+    ],
+    [
+      "Students will work together in small groups so that people at different stages in their careers can exchange ideas. The course is open to beginning ___ and professional musicians.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "composers, experienced teachers,",
+      "composers experienced, teachers,",
+      "composers: experienced teachers,",
+      "composers experienced teachers,"
+    ],
+    [
+      "In the final round of an international debate competition, three students represented the capital cities of their respective countries. The three finalists were from Accra, ___ Dakar, Senegal; and Tunis, Tunisia.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "Ghana;",
+      "Ghana,",
+      "Ghana:",
+      "Ghana"
+    ],
+    [
+      "To find out whether the warning bell could be heard throughout the ship, the captain asked sailors to report from different levels. The crew tested the alarm in three places: in the engine ___ below the bridge, and on the upper deck.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "room,",
+      "room",
+      "room:",
+      "room."
+    ],
+    [
+      "The school needed a volunteer to prepare the grounds for spring before the gardening club resumed its weekly meetings. Amir maintained the school’s garden by clearing old branches from the ___ planting bulbs along the fence, and watering the young trees.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "path,",
+      "path",
+      "path:",
+      "path."
+    ],
+    [
+      "A proposal to reopen an old canal raised questions about the water supply, trade and the town’s past. The council invited a hydrologist, who studies ___ an economist, who studies markets; and a historian, who studies the past.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "water;",
+      "water,",
+      "water:",
+      "water"
+    ],
+    [
+      "To reconstruct daily life in the settlement, historians can draw on a variety of visual and spoken sources. The archive preserves not only letters but also hand-drawn ___ photographs of the camp, and audio recordings of interviews.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "maps,",
+      "maps",
+      "maps:",
+      "maps."
+    ],
+    [
+      "The organizers chose a series of summer dates so that families away on holiday could still attend at least one performance. The festival will take place on June 4, 2027; July ___ 2027; and August 6, 2027.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "9,",
+      "9",
+      "9;",
+      "9:"
+    ],
+    [
+      "In an audition, a short combination of steps can reveal several years of practice in controlling movement. A dancer’s training includes learning to balance on one ___ to land quietly after a leap, and to move in time with music.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "foot,",
+      "foot",
+      "foot:",
+      "foot."
+    ],
+    [
+      "A conference on urban river restoration drew representatives from municipalities on three continents. The delegates represented three cities: Lyon, France; Sendai, ___ and Cusco, Peru.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "Japan;",
+      "Japan,",
+      "Japan:",
+      "Japan"
+    ],
+    [
+      "To understand why athletes with similar finishing times followed different strategies, analysts divided the race into stages. The study considered how quickly the runners started, how long they maintained their ___ how much they slowed near the end.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "pace, and",
+      "pace and,",
+      "pace: and",
+      "pace. And"
+    ],
+    [
+      "A furniture exhibit grouped objects by the material used to build them rather than by their decorative finish. In the first room stood an oak table with brass ___ a desk painted pale green, and a cabinet made of walnut.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "handles,",
+      "handles",
+      "handles:",
+      "handles."
+    ],
+    [
+      "Each officer agreed to serve a single term so that other members could take on leadership roles the following year. The board appointed three officers: Malika, president; ___ and Bobur, treasurer.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "Jamshid, secretary;",
+      "Jamshid; secretary,",
+      "Jamshid; secretary;",
+      "Jamshid, secretary:"
+    ],
+    [
+      "The memory study used several senses to prompt participants to recall scenes from their early lives. Each participant was asked to describe a sound heard at ___ a scent associated with school, and a color recalled from childhood.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "home,",
+      "home",
+      "home:",
+      "home."
+    ],
+    [
+      "Responsibility in a skilled trade typically increases in stages as the learner acquires confidence. An apprenticeship may involve observing an expert at ___ working under supervision, and eventually training others.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "work,",
+      "work",
+      "work:",
+      "work."
+    ],
+    [
+      "To compare habitats used by migrating birds, the field team selected sites with different patterns of water flow. Three wetlands were surveyed: East Pool, a shallow ___ Reed Bend, a narrow channel; and West Marsh, a tidal flat.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "pond;",
+      "pond,",
+      "pond:",
+      "pond"
+    ],
+    [
+      "Before drawing a conclusion, the group discussed whether the sample was large ___ whether the measurements were reliable, and whether the results could be repeated.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "enough,",
+      "enough",
+      "enough:",
+      "enough."
+    ],
+    [
+      "The opening movements use smaller combinations of instruments than the closing movement does. The composer divided the suite into a prelude for ___ a duet for violin and cello, and a finale for the full orchestra.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "flute and harp,",
+      "flute, and harp",
+      "flute and harp:",
+      "flute and, harp"
+    ],
+    [
+      "Visitors to the maritime collection can compare several techniques for making a small boat. The catalog lists three vessels: a canoe, carved from a single trunk; a ___ from reeds; and a coracle, covered in hide.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "raft, woven",
+      "raft; woven",
+      "raft: woven",
+      "raft. Woven"
+    ],
+    [
+      "The writer used street names from her travels to organize an account of her time overseas. During a year abroad, the author lived in Córdoba, Argentina; Cuenca, ___ and Granada, Spain. All three cities appear in her memoir.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "Ecuador;",
+      "Ecuador,",
+      "Ecuador:",
+      "Ecuador"
+    ],
+    [
+      "The project required that the team record the number of birds arriving before ___ that it distinguish adults from young birds, and that it note any changes in the water level.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "sunrise,",
+      "sunrise",
+      "sunrise:",
+      "sunrise."
+    ],
+    [
+      "The telescope revealed three structures in the disk: an inner ring, nearly circular in shape; a dark ___ is especially wide on the western side; and a faint outer arc, barely visible in earlier images.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "gap, which",
+      "gap; which",
+      "gap: which",
+      "gap. Which"
+    ],
+    [
+      "The composer requested three changes to the score: a longer introduction, to give the soloist time to enter; a slower ___ to let the dancers regroup; and a quieter ending, to suggest the arrival of night.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "interlude,",
+      "interlude;",
+      "interlude:",
+      "interlude."
+    ],
+    [
+      "The foundation has announced a grant for community research but has yet to publish its terms. What the grant will cover, when the funds will become ___ who will evaluate the final reports remain matters for the board to decide.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "available, and",
+      "available and,",
+      "available: and",
+      "available. And"
+    ],
+    [
+      "In their final report, ecologists identified three locations where flocks gathered: in the north, near reservoirs; in the center, in fruit ___ and in the south, along the shore.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "orchards;",
+      "orchards,",
+      "orchards:",
+      "orchards"
+    ],
+    [
+      "Three features distinguish the second edition: a title page printed in two ___ an index arranged by topic and date, and an appendix reproducing the author’s correspondence.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "colors,",
+      "colors",
+      "colors:",
+      "colors."
+    ],
+    [
+      "A touring production brought together performers from three ensembles: the Quartet, founded in 1984 in ___ the Trio, founded in 1996 in Riga; and the Duo, founded in 2002 in Tallinn.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "Vilnius;",
+      "Vilnius,",
+      "Vilnius:",
+      "Vilnius"
+    ],
+    [
+      "The laboratory sorted the fragments into three sets: pieces of painted pottery, most of them blue; strips of ___ some still bearing tool marks; and glass beads, all of similar size.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "copper,",
+      "copper",
+      "copper;",
+      "copper:"
+    ],
+    [
+      "The panel examined the extent to which the rules applied to new firms, the circumstances under which a license could be ___ the conditions under which it could be restored.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "withdrawn, and",
+      "withdrawn and,",
+      "withdrawn: and",
+      "withdrawn. And"
+    ],
+    [
+      "For each survey site along the mountain pass, the report identifies the nearest town and river, the route taken by the ___ and the date and time of the first observation.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "surveyors and their guides,",
+      "surveyors, and their guides",
+      "surveyors and, their guides,",
+      "surveyors and their guides:"
+    ],
+    [
+      "The botanists recorded where the vines grew, including the altitude of each ___ when the first buds opened, down to the hour; and how long each flower lasted, measured in days.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "site;",
+      "site,",
+      "site:",
+      "site"
+    ],
+    [
+      "The three surviving manuscripts differ in their opening lines, which name different ___ their endings, which describe different journeys; and their illustrations, which depict different landscapes.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "kings;",
+      "kings,",
+      "kings:",
+      "kings"
+    ]
+  ],
+  "try": [
+    "Before attempting a still life of fruit in a bowl, the class broke the task into three basic skills. The students practiced drawing a straight ___ shading a sphere, and blending two colors.",
+    "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "line,",
+    "line",
+    "line:",
+    "line."
+  ]
+}

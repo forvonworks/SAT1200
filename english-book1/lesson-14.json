@@ -1,0 +1,392 @@
+{
+  "title": "Introducing an Explanation or List",
+  "definition": "When a list or explanation follows a possible colon or dash, check whether the sentence has already made a complete point. A pause alone does not justify a mark.",
+  "steps": [
+    "Cover the expansion. Does the lead-in work as a sentence on its own?",
+    "Restore the last part. Does it name, explain, or illustrate what came before?",
+    "Use a colon or an emphatic dash after a complete lead-in when the link fits. Keep a verb or preposition with the words that complete it."
+  ],
+  "notes": [
+    "“The studio needs just one thing” is complete. The object of “needs” is already present.",
+    "“A window facing north” identifies the one thing the studio needs.",
+    "Choose “thing:” to introduce the specific object. A semicolon cannot introduce this noun phrase."
+  ],
+  "worked": [
+    "The studio **needs just one** ___ ~a window facing north~. With steady light coming through that opening, painters can compare colors throughout the day without direct sun falling on their canvases.",
+    "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "thing:",
+    "thing;",
+    "thing.",
+    "thing"
+  ],
+  "practice": [
+    [
+      "We packed three ___ bread, cheese, and apples. All three could sit in a warm backpack for the entire hike without spoiling, and none required any preparation at the campsite.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "foods:",
+      "foods;",
+      "foods.",
+      "foods"
+    ],
+    [
+      "The bakery sells ___ rye bread and sesame rolls. In the display case, the loaves and rolls look remarkably similar, so the baker uses small wooden signs to help customers tell them apart.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "both",
+      "both:",
+      "both;",
+      "both,"
+    ],
+    [
+      "The search party needed one more ___ a flashlight. The volunteers could follow the tracks easily in daylight, but soon the sun would drop behind the mountain and the trail would disappear into shadow.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "tool:",
+      "tool;",
+      "tool.",
+      "tool"
+    ],
+    [
+      "The garden is home ___ bees, butterflies, and beetles. Each spring, students count the different insects that visit a single patch of flowers during the first hour after sunrise.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "to",
+      "to:",
+      "to;",
+      "to."
+    ],
+    [
+      "The room had a single ___ a heavy oak table. The family used it for meals during the day and spread out rolls of fabric on it in the evening to cut patterns for clothing.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "furnishing—",
+      "furnishing;",
+      "furnishing.",
+      "furnishing"
+    ],
+    [
+      "Only two colors appear on the ___ blue and white. The designer chose the first to represent the sea and the second to recall the sails of the fishing boats that once filled the harbor.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "flag:",
+      "flag;",
+      "flag.",
+      "flag"
+    ],
+    [
+      "Among the members of the band ___ a singer, a drummer, and a guitarist. When they play in small rooms, these three musicians perform without microphones so that the audience can hear the words clearly.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "are",
+      "are:",
+      "are;",
+      "are."
+    ],
+    [
+      "The game ended with an unexpected ___ a tie. Because neither side had ever finished a match with the same score as its opponent, the organizers had no rule for dividing the prize.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "result—",
+      "result;",
+      "result.",
+      "result"
+    ],
+    [
+      "The museum lent the school three ___ a vase, a coin, and a ring. Students used the designs on these objects to trace the spread of a pattern from one ancient port to another.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "objects:",
+      "objects;",
+      "objects.",
+      "objects"
+    ],
+    [
+      "The snow hid everything ___ the tips of the fence posts. The farmer used these few dark points to find his way across the field to the barn without stepping into the ditch beside the fence.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "except",
+      "except:",
+      "except;",
+      "except."
+    ],
+    [
+      "A small box contained the missing ___ the silver key. Without it, nobody had been able to open the cabinet containing the original plans for the theater’s elaborate stage machinery.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "item:",
+      "item;",
+      "item.",
+      "item"
+    ],
+    [
+      "The shelter needs supplies such ___ blankets and towels. After a week of heavy rain, the staff has nearly exhausted its supply of dry bedding for the dogs arriving from flooded neighborhoods.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "as",
+      "as:",
+      "as;",
+      "as,"
+    ],
+    [
+      "One sound broke the ___ a distant whistle. The workers on the platform looked down the tracks and saw the first train of the day rounding the bend in the valley below.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "silence—",
+      "silence;",
+      "silence.",
+      "silence"
+    ],
+    [
+      "The guide pointed ___ a bridge, a tower, and a market. From the hilltop, the students could see how all three landmarks fit together along the curve of the river in the oldest part of the city.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "to",
+      "to:",
+      "to;",
+      "to,"
+    ],
+    [
+      "The team set itself one ___ a victory in the final race of the season. A win that day would give the runners enough points to qualify for the national championships.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "goal:",
+      "goal;",
+      "goal.",
+      "goal"
+    ],
+    [
+      "The evening workshops focus ___ drawing from observation and mixing colors by hand. Participants sketch the same piece of fruit twice, first in pencil and then in paint mixed from just three pigments.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "on",
+      "on:",
+      "on;",
+      "on."
+    ],
+    [
+      "At the center of the painting stands an unlikely ___ a child wearing a paper crown. The adults around the child raise their shields as if waiting for a signal from the smallest figure in the scene.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "hero:",
+      "hero;",
+      "hero.",
+      "hero"
+    ],
+    [
+      "The first thing visitors notice about the reading room ___ the absence of windows. Instead of sunlight, rows of shaded lamps provide the soft light that protects the fragile manuscripts on display.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "is",
+      "is:",
+      "is;",
+      "is,"
+    ],
+    [
+      "The journey was delayed for a simple ___ the road had flooded overnight. Until the water receded, even the tallest truck in the convoy could not safely cross the valley.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "reason:",
+      "reason,",
+      "reason",
+      "reason?"
+    ],
+    [
+      "The editors decided to keep just two of the original ___ a map of the coast and a portrait of the captain. Together they introduce the setting and the central figure of the voyage.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "illustrations—",
+      "illustrations;",
+      "illustrations.",
+      "illustrations"
+    ],
+    [
+      "The program trains volunteers ___ record birdsong, identify species, and upload their observations. The recordings become part of an audio guide to the birds that live near the lake.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "to",
+      "to:",
+      "to;",
+      "to,"
+    ],
+    [
+      "The critics disagreed about the acting but agreed on one ___ the power of the final scene. Several reviewers who disliked the dialogue still praised the long stretch of silence that closes the play.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "point:",
+      "point;",
+      "point.",
+      "point"
+    ],
+    [
+      "The result of the experiment depended on whether the mixture ___ stirred, heated, or left undisturbed. To isolate those effects, the researchers prepared three identical batches of the liquid.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "was",
+      "was:",
+      "was;",
+      "was,"
+    ],
+    [
+      "Beneath the faded ink, the conservator discovered something quite ___ a sketch of a ship in a storm. None of the visible writing mentioned a voyage, so the image offered the first clue to the writer’s life at sea.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "unexpected—",
+      "unexpected;",
+      "unexpected.",
+      "unexpected"
+    ],
+    [
+      "The stone was valued for its resistance ___ water, frost, and sudden changes in temperature. These qualities made it a practical choice for the outer walls of buildings near the harbor.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "to",
+      "to:",
+      "to;",
+      "to."
+    ],
+    [
+      "The workers faced a problem they had never ___ the scaffold would not fit through the entrance. To get it into the hall, they had to take apart the frame and rebuild it indoors.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "encountered:",
+      "encountered,",
+      "encountered",
+      "encountered?"
+    ],
+    [
+      "The three major expenses in the budget ___ transportation, equipment rental, and insurance. Of these, only the cost of insurance remains the same regardless of how far the performers travel.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "are",
+      "are:",
+      "are;",
+      "are,"
+    ],
+    [
+      "The rules permit only one form of outside ___ a written translation of the instructions. Once the competition begins, participants must solve the problems independently.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "assistance:",
+      "assistance;",
+      "assistance.",
+      "assistance"
+    ],
+    [
+      "The film follows a group of students as they learn how ___ interview strangers, edit recordings, and produce a radio show. The final scene captures their reactions as their own voices come over the air.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "to",
+      "to:",
+      "to;",
+      "to,"
+    ],
+    [
+      "After several false starts, the engineer found a solution that required no new ___ a simple reversal of the existing bracket. In its new position, the bracket kept the moving belt clear of the frame.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "parts—",
+      "parts;",
+      "parts.",
+      "parts"
+    ],
+    [
+      "What made the site particularly valuable to historians studying the earliest stages of trade in the region ___ the presence of coins from three distant ports. This mix suggests that goods followed several routes inland.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "was",
+      "was:",
+      "was;",
+      "was."
+    ],
+    [
+      "The two methods, though developed on opposite sides of the world, rest on the same ___ a thin layer of moving air reduces friction. The layer keeps the solid surfaces from rubbing together.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "principle:",
+      "principle,",
+      "principle",
+      "principle?"
+    ],
+    [
+      "For much of the year the family relied for its income not on the sale of fruit but ___ the rental of beehives to nearby orchards. Farmers paid for access to the bees during the brief flowering season.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "on",
+      "on:",
+      "on;",
+      "on,"
+    ],
+    [
+      "The day the satellite passed over the valley, the research team recorded a combination of conditions rarely seen ___ cloudless skies, still air, and fresh snow. The lack of wind had left even the highest ridges evenly covered.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "together—",
+      "together;",
+      "together.",
+      "together"
+    ],
+    [
+      "The distinction the economist draws between a temporary shortage and a lasting decline in production hinges ___ the length of time it takes suppliers to respond. The longer the delay, the less useful last season’s figures become.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "on",
+      "on:",
+      "on;",
+      "on,"
+    ],
+    [
+      "The only detail common to all three accounts of the expedition was also the most puzzling ___ a reference to a road that appeared on no contemporary map. Even the most detailed charts showed only a stream at that location.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "one:",
+      "one;",
+      "one.",
+      "one"
+    ],
+    [
+      "Investigators ruled out every proposed explanation for the unexpected increase in ticket sales but ___ a change in the timing of the evening performances. The later start allowed commuters to attend after work.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "one—",
+      "one;",
+      "one.",
+      "one"
+    ],
+    [
+      "In the final movement, a melody previously heard only in the lower strings is taken up ___ two flutes, a clarinet, and a solo trumpet. The shift in tone makes a familiar theme sound almost new.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "by",
+      "by:",
+      "by;",
+      "by,"
+    ],
+    [
+      "The building’s designers had to reconcile two aims that at first seemed ___ keeping the galleries cool and admitting as much daylight as possible. A system of adjustable screens blocks direct sunlight at noon.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "incompatible:",
+      "incompatible;",
+      "incompatible.",
+      "incompatible"
+    ],
+    [
+      "Even before the first results of the survey became available, the team suspected what the main obstacle would ___ the difficulty of reaching families without permanent addresses. Many survey invitations would have to be delivered in person.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "be—",
+      "be;",
+      "be.",
+      "be"
+    ],
+    [
+      "The question the engineers had set out to answer concerned neither the cost of replacing the damaged sections nor the time required to do so but ___ the strength of the remaining supports. A weakness there could require rebuilding the entire bridge.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "rather",
+      "rather:",
+      "rather;",
+      "rather,"
+    ],
+    [
+      "The map, far from settling the dispute over the location of the boundary, exposed a deeper ___ each surveyor had used a different point of origin. The two sets of measurements could not be compared directly.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "problem:",
+      "problem,",
+      "problem",
+      "problem?"
+    ],
+    [
+      "The records preserved by the guild shed light on such matters ___ the wages paid to apprentices, the cost of tools, and the length of the working day. Together these details illuminate the daily lives of young workers.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "as",
+      "as:",
+      "as;",
+      "as."
+    ],
+    [
+      "At the heart of the system was a rule that applied even to the most experienced members of the ___ every observation had to be verified by a second reader. Seniority gave no one the right to skip that step.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "team:",
+      "team,",
+      "team",
+      "team?"
+    ],
+    [
+      "The figures on which the historian based her estimate were drawn from sources as varied ___ tax rolls, shipping registers, and the private letters of merchants. She cross-checked the dates in all three types of records.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "as",
+      "as:",
+      "as;",
+      "as,"
+    ]
+  ],
+  "try": [
+    "The carpenter’s basic kit consists ___ a saw, a plane, and a hammer. Most jobs at the boatyard require no other tools because the planks arrive with holes already drilled for the nails.",
+    "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "of",
+    "of:",
+    "of;",
+    "of."
+  ]
+}

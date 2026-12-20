@@ -1,0 +1,392 @@
+{
+  "title": "Supplementary Information",
+  "definition": "A name, phrase, or clause may identify a particular subject or simply add detail. When the choices move punctuation around that information, decide whether the reader needs it to know exactly who or what is meant.",
+  "steps": [
+    "Find the person, thing, or group being described.",
+    "Cover the description. Does the sentence still work and still refer to the same person or group?",
+    "Keep identifying information close to its noun. Mark both edges of an interruption, matching any existing mark. A detail at the beginning or end needs just one boundary."
+  ],
+  "notes": [
+    "The writer is describing the town’s only theater. There is no second theater to distinguish.",
+    "Removing “a former warehouse” leaves “The town’s only theater seats sixty people.” The place stays the same.",
+    "Choose “theater,” to open the extra detail. The comma after “warehouse” closes it."
+  ],
+  "worked": [
+    "The town’s **only** ___ ~a former warehouse~, seats sixty people. To show the new documentary to all ninety students in the film club, the manager will need to schedule a second screening.",
+    "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "theater,",
+    "theater;",
+    "theater:",
+    "theater"
+  ],
+  "practice": [
+    [
+      "My only ___ an avid swimmer, trains before breakfast. The pool opens to the public at seven, so the coach gives her a key to the side entrance for early practice sessions.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "sister,",
+      "sister",
+      "sister;",
+      "sister:"
+    ],
+    [
+      "The blue whale, the largest animal on ___ feeds mainly on krill. To gather enough of these tiny crustaceans in a single mouthful, the whale swims straight into a dense swarm with its jaws open.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "Earth,",
+      "Earth",
+      "Earth;",
+      "Earth:"
+    ],
+    [
+      "___ the capital of Uzbekistan—has an extensive metro system. Some visitors buy a ticket just to see how the artwork on the platforms reflects the names of the stations.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "Tashkent—",
+      "Tashkent,",
+      "Tashkent;",
+      "Tashkent"
+    ],
+    [
+      "Our school’s only bus, a yellow ___ has room for thirty students. When thirty-six students signed up for the class trip, the principal had to rent an additional vehicle for the day.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "minibus,",
+      "minibus",
+      "minibus;",
+      "minibus:"
+    ],
+    [
+      "The winning ___ a four-line poem, appears on the front cover. Although the cover artist had set aside space for a full page of text, the editors decided to leave the space below the verse empty.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "entry,",
+      "entry",
+      "entry;",
+      "entry:"
+    ],
+    [
+      "The Nile—one of the world’s longest ___ flows north toward the Mediterranean. Ancient sailors traveling in the opposite direction could often rely on winds from the north to carry their vessels upstream.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "rivers—",
+      "rivers,",
+      "rivers;",
+      "rivers"
+    ],
+    [
+      "Only ___ who submitted a form by Friday received tickets. The others joined a waiting list. The organizer used the dates recorded on the forms to settle several disputes about the order of names on the list.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "students",
+      "students,",
+      "students;",
+      "students—"
+    ],
+    [
+      "The park’s main ___ built in 1932, still has its original iron gates. During the restoration, workers removed dozens of layers of paint to reveal a pattern of interlocking leaves in the metal.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "entrance,",
+      "entrance",
+      "entrance;",
+      "entrance:"
+    ],
+    [
+      "Venus, the second planet from the ___ has a thick atmosphere. Clouds in the upper layers reflect much of the sunlight that reaches the planet, making Venus appear unusually bright from Earth.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "Sun,",
+      "Sun",
+      "Sun;",
+      "Sun:"
+    ],
+    [
+      "The last boat of the ___ a small wooden ferry—left at sunset. With no further crossings scheduled until morning, anyone arriving at the dock after dark had to spend the night on the island.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "day—",
+      "day,",
+      "day;",
+      "day"
+    ],
+    [
+      "A skilled violinist, Aziza also plays the ___ a two-stringed instrument. For her latest recording, she played the same melody on both instruments and combined the two tracks into a duet.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "dutar,",
+      "dutar",
+      "dutar;",
+      "dutar."
+    ],
+    [
+      "The city’s oldest tree, a giant ___ stands beside the fountain. To protect the roots, a landscape architect designed a curved footpath that passes well beyond the edge of the canopy.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "oak,",
+      "oak",
+      "oak;",
+      "oak:"
+    ],
+    [
+      "The expedition leader—an experienced ___ checked every rope. Even a small tear in the outer layer meant that a rope had to be set aside for a closer inspection before the ascent.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "climber—",
+      "climber,",
+      "climber;",
+      "climber"
+    ],
+    [
+      "Only the ___ that had fresh batteries stayed bright all night. The rest faded within an hour. The difference was obvious in a photograph taken at midnight, in which only the lights along the north wall were visible.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "lamps",
+      "lamps,",
+      "lamps;",
+      "lamps—"
+    ],
+    [
+      "The crew’s sole ___ a doctor from Bukhara, carried the first-aid kit. To make the supplies easy to find in the dark, she marked the pockets of the kit with strips of reflective tape.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "medic,",
+      "medic",
+      "medic;",
+      "medic:"
+    ],
+    [
+      "The recorder, which stores an entire day of sound on a single ___ weighs less than an apple. That combination of storage capacity and light weight makes the device useful for studying bird calls high in the canopy.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "chip,",
+      "chip",
+      "chip;",
+      "chip:"
+    ],
+    [
+      "The two artists collaborated on several projects, but only the ___ painted indoors have survived. Rain destroyed the outdoor ones. A conservator is now using old photographs to reconstruct the missing designs.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "murals",
+      "murals,",
+      "murals;",
+      "murals—"
+    ],
+    [
+      "The central staircase—a striking combination of steel and ___ curves around a column of glass. As visitors climb, they can look through the column and see the machinery that operates the lift.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "wood—",
+      "wood,",
+      "wood;",
+      "wood"
+    ],
+    [
+      "Once used by farmers from seven nearby villages to grind ___ the mill now houses a small gallery. The curators have incorporated the stone grinding wheels into an exhibition on the history of bread making in the valley.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "grain,",
+      "grain",
+      "grain;",
+      "grain:"
+    ],
+    [
+      "The play’s final scene, unlike its opening ___ contains no dialogue. The audience must follow the actors’ gestures to discover which character has found the missing letter.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "scene,",
+      "scene",
+      "scene;",
+      "scene:"
+    ],
+    [
+      "In her first collection, the poet returns to the place where she grew ___ a fishing village on the Caspian Sea. Although she never names the village, readers familiar with the coast can recognize the outlines of its harbor.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "up,",
+      "up",
+      "up;",
+      "up."
+    ],
+    [
+      "The council’s decision to close the ___ which came after months of debate, surprised nearby businesses. Many shopkeepers had already ordered extra supplies for the start of the fishing season.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "pier,",
+      "pier",
+      "pier;",
+      "pier:"
+    ],
+    [
+      "The report compares two groups of runners. ___ who trained at high altitude recorded the greatest improvement, while those at sea level improved only slightly. To see whether the difference persists, the coaches will time both groups again after a month at sea level.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "Those",
+      "Those,",
+      "Those;",
+      "Those—"
+    ],
+    [
+      "The guide led us to the last room on the tour—a former kitchen with a tiled ___ and opened a narrow door. Behind it lay a second, much smaller kitchen where the household staff once prepared their own meals.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "floor—",
+      "floor,",
+      "floor;",
+      "floor"
+    ],
+    [
+      "The concert, originally scheduled for the second Friday in ___ will take place in May instead. Ticket holders who cannot attend on the new date can exchange their seats for tickets to another performance.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "April,",
+      "April",
+      "April;",
+      "April:"
+    ],
+    [
+      "The award went to the youngest of the five ___ a pianist who had begun composing at age seven. The prize includes a week in a recording studio, where the winner intends to record an original work for piano.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "finalists,",
+      "finalists",
+      "finalists;",
+      "finalists."
+    ],
+    [
+      "The newly restored fountain, a gift from a family of local silk ___ now stands at the center of the courtyard. Water once again flows from the mouths of the three bronze fish around its rim.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "merchants,",
+      "merchants",
+      "merchants;",
+      "merchants:"
+    ],
+    [
+      "The photographer’s hometown—a port on the northern coast of ___ features in nearly every series she has produced. Even in portraits taken inside her studio, the harbor is visible through a window.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "Spain—",
+      "Spain,",
+      "Spain;",
+      "Spain"
+    ],
+    [
+      "The bakery sells both plain and filled rolls. Only ___ that contain walnuts carry a red sticker. Cheese rolls have a blue one. The color scheme allows customers to identify the filling without cutting into the bread.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "rolls",
+      "rolls,",
+      "rolls;",
+      "rolls—"
+    ],
+    [
+      "Open to anyone who can present a current library ___ the workshop attracts beginners and experienced printers alike. Participants carve a design into a block of wood and use the library’s press to transfer it to paper.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "card,",
+      "card",
+      "card;",
+      "card:"
+    ],
+    [
+      "The notes made by the second surveyor, whose initials alone appear on the inside ___ contradict several of the distances shown on the map. A torn page may explain why the mapmaker overlooked these later measurements.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "cover of the ledger,",
+      "cover of, the ledger",
+      "cover of the ledger",
+      "cover of the ledger—"
+    ],
+    [
+      "The wetland’s most frequent visitor—a small bird whose brown feathers make it difficult to ___ builds a nest just above the water. Surveyors therefore count the nests from boats rather than looking for adults from the shore.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "spot among the reeds—",
+      "spot among—the reeds",
+      "spot among the reeds",
+      "spot among the reeds,"
+    ],
+    [
+      "Each bowl has two bands of decoration. The ___ closest to the rim contains a row of cranes, whereas the lower band depicts reeds. The birds face in opposite directions on either side of a small gap where a handle was once attached.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "band",
+      "band,",
+      "band;",
+      "band—"
+    ],
+    [
+      "The technique that enabled the group to identify the dye, first described in a ___ requires only a single thread. This allows researchers to examine a fragile garment without cutting away a visible piece of cloth.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "journal devoted to textile conservation,",
+      "journal devoted to, textile conservation",
+      "journal devoted to textile conservation",
+      "journal devoted to textile conservation—"
+    ],
+    [
+      "The original copy of the charter—together with the wax seal and the ribbon that once held it in ___ occupies an entire case in the museum. A magnifying lens mounted above the case allows visitors to read the lettering on the seal.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "place—",
+      "place,",
+      "place;",
+      "place"
+    ],
+    [
+      "The museum has two entrances. The ___ that faces the canal is open only to staff, while the one facing the square admits the public. Several visitors who arrive by boat have asked for signs pointing the way to the public entrance.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "entrance",
+      "entrance,",
+      "entrance;",
+      "entrance—"
+    ],
+    [
+      "The final passage of the score, though shorter than the opening ___ demands the greatest precision from the orchestra. Even a slight delay in the strings can obscure the answer from the horns.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "movement by nearly twenty measures,",
+      "movement by nearly twenty, measures",
+      "movement by nearly twenty measures",
+      "movement by nearly twenty measures—"
+    ],
+    [
+      "The search revealed a previously unknown feature of the valley—a network of tunnels linking three abandoned ___ and prompted a second expedition. The explorers hoped to establish which of the mines had been worked first.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "mines—",
+      "mines,",
+      "mines;",
+      "mines"
+    ],
+    [
+      "The decision, reached only after a second inspection of the supporting ___ allowed the theater to reopen in June. The first performance took place just two days after the inspectors signed their report.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "beams beneath the main stage,",
+      "beams beneath, the main stage",
+      "beams beneath the main stage",
+      "beams beneath the main stage—"
+    ],
+    [
+      "The farmers planted four varieties of wheat in separate plots. Only the ___ grown in the westernmost plot produced grain before the drought began. The farmers saved seed from that plot for a trial in an even drier valley.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "variety",
+      "variety,",
+      "variety;",
+      "variety—"
+    ],
+    [
+      "The opening paragraph of the memoir, in which the author recalls the smell of bread ___ sets the tone for the chapters that follow. Each begins with a scent that the writer associates with a particular place.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "drifting from her grandmother’s kitchen,",
+      "drifting from, her grandmother’s kitchen",
+      "drifting from her grandmother’s kitchen",
+      "drifting from her grandmother’s kitchen—"
+    ],
+    [
+      "The astronomers recorded a brief dip in the star’s brightness—a change too small for an observer without instruments to ___ and calculated its duration. The length of the dip helped them estimate how long an orbiting planet took to cross the face of the star.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "detect—",
+      "detect,",
+      "detect;",
+      "detect"
+    ],
+    [
+      "One proposal, the only plan that preserved both the brick facade and the wooden ___ was selected for a second round of public discussion. Residents will now be able to compare that design with drawings of the original building.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "staircase,",
+      "staircase",
+      "staircase;",
+      "staircase:"
+    ],
+    [
+      "Of the six copies known to have survived the fire, the ___ bearing the printer’s handwritten corrections are kept in a separate case. The other four lack annotations. A small mirror behind the pair makes the notes on the back visible.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "two",
+      "two,",
+      "two;",
+      "two—"
+    ],
+    [
+      "The journal’s first editor, herself the author of a detailed study of early printing in Central ___ insisted that every illustration carry a source credit. The rule has made it possible to trace even unsigned engravings back to their workshops.",
+      "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "Asia,",
+      "Asia",
+      "Asia;",
+      "Asia:"
+    ]
+  ],
+  "try": [
+    "The hilltop observatory—once a private ___ now welcomes school groups. The original dining room now serves as a classroom where visitors learn to read star charts before viewing the night sky.",
+    "Which choice completes the text so that it conforms to the conventions of Standard English?",
+    "residence—",
+    "residence",
+    "residence,",
+    "residence;"
+  ]
+}
